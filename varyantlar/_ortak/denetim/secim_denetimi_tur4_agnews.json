@@ -1,0 +1,190 @@
+{
+ "R_rastgele": {
+  "s0_9_vs_baseline": {
+   "birebir": true,
+   "karsilastirilan": 10,
+   "kosum_kaydi_eksik_seed": []
+  },
+  "s10_19_vs_K0": {
+   "birebir": true,
+   "karsilastirilan": 10,
+   "kosum_kaydi_eksik_seed": []
+  }
+ },
+ "R_kmeans_s0_19": {
+  "birebir": true,
+  "karsilastirilan": 20,
+  "kosum_kaydi_eksik_seed": []
+ },
+ "R_kmeansrast_s10_19": {
+  "birebir": true,
+  "karsilastirilan": 10,
+  "kosum_kaydi_eksik_seed": []
+ },
+ "R_tipik8_s10_19_kosum_varsa": {
+  "birebir": true,
+  "karsilastirilan": 0,
+  "kosum_kaydi_eksik_seed": [
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ]
+ },
+ "R_kmeanstemiz_s10_19_kosum_varsa": {
+  "birebir": true,
+  "karsilastirilan": 0,
+  "kosum_kaydi_eksik_seed": [
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ]
+ },
+ "R_vekil8_s0_9": "ERTELENDİ (AG adayları önbellek dışı → anlık MPNet gömmesi; GPU kısıtı; vekil8 kodu değişmedi)",
+ "H12_kmeansvret_s0_19": {
+  "sinif_basina_n_tekrarsiz": true,
+  "secilen_kesisim_val_toplam": 0,
+  "secilen_kesisim_test_toplam": 0,
+  "R5_birebir_ayni_seed_cifti": [],
+  "jaccard_ikili_ort": 0.0243,
+  "secim_sure_sn_maks": 0.373,
+  "tau": 0.703,
+  "tetiklenen_s10_19": [],
+  "tetiklenen_s0_9": [],
+  "k_v_s10_19": 0,
+  "degisen_s10_19": [],
+  "n_takas": {},
+  "skor_once": {
+   "0": 0.806903,
+   "1": 0.831579,
+   "2": 0.803402,
+   "3": 0.814128,
+   "4": 0.791396,
+   "5": 0.821142,
+   "6": 0.8145,
+   "7": 0.817635,
+   "8": 0.8195,
+   "9": 0.828156,
+   "10": 0.817134,
+   "11": 0.812813,
+   "12": 0.824825,
+   "13": 0.81031,
+   "14": 0.817818,
+   "15": 0.795796,
+   "16": 0.812,
+   "17": 0.820641,
+   "18": 0.821911,
+   "19": 0.82023
+  },
+  "skor_sonra_tetiklenen": {},
+  "esik_alti_kalan_tetiklenen": [],
+  "kmeans_skor_rastgele_yuzdelik": {
+   "0": 100.0,
+   "1": 100.0,
+   "2": 100.0,
+   "3": 100.0,
+   "4": 98.75,
+   "5": 100.0,
+   "6": 100.0,
+   "7": 100.0,
+   "8": 100.0,
+   "9": 100.0,
+   "10": 100.0,
+   "11": 100.0,
+   "12": 100.0,
+   "13": 100.0,
+   "14": 100.0,
+   "15": 100.0,
+   "16": 100.0,
+   "17": 100.0,
+   "18": 100.0,
+   "19": 100.0
+  },
+  "kmeans_skor_yuzdelik_medyan": 100.0,
+  "kmeans_alt_1_8_orani_s0_19": 0.0,
+  "0c_tek_degisken": true,
+  "kume_boylari_ve_ebeveyn_kmeans_ile_ayni": true,
+  "tetiklenmeyen_seedler_kmeans_ile_birebir": true,
+  "skor_esdegerligi_vekil8": "ERTELENDİ (AG vekil8 adayları önbellek dışı; kmeans kümeleri ve R önbellekte → kmeansvret skoru gömme gerektirmez)",
+  "takaslar": {}
+ },
+ "H11_kmeanstam_s10_19": {
+  "sinif_basina_n_tekrarsiz": true,
+  "secilen_kesisim_val_toplam": 0,
+  "secilen_kesisim_test_toplam": 0,
+  "R5_birebir_ayni_seed_cifti": [],
+  "jaccard_ikili_ort": 0.3108,
+  "secim_sure_sn_maks": 5.434,
+  "m_eq_P": true,
+  "k_eq_8": true,
+  "P": {
+   "0": 4965,
+   "1": 5020,
+   "2": 4980,
+   "3": 5035
+  },
+  "kmeans_ayni_seed_kesisim": [
+   2,
+   2,
+   1,
+   6,
+   8,
+   4,
+   4,
+   1,
+   4,
+   1
+  ]
+ },
+ "H14_rastgele_n4_s10_19": {
+  "sinif_basina_n_tekrarsiz": true,
+  "secilen_kesisim_val_toplam": 0,
+  "secilen_kesisim_test_toplam": 0,
+  "R5_birebir_ayni_seed_cifti": [],
+  "jaccard_ikili_ort": 0.0,
+  "secim_sure_sn_maks": 0,
+  "icicelik_vs_N8_K0": "10/10 (⊆)"
+ },
+ "H14_kmeans_n4_s10_19": {
+  "sinif_basina_n_tekrarsiz": true,
+  "secilen_kesisim_val_toplam": 0,
+  "secilen_kesisim_test_toplam": 0,
+  "R5_birebir_ayni_seed_cifti": [],
+  "jaccard_ikili_ort": 0.0279,
+  "secim_sure_sn_maks": 0.239,
+  "alt_orneklem_N8_kmeans_ile_ayni": true,
+  "tani_k_eq_N": true
+ },
+ "H14_rastgele_n16_s10_19": {
+  "sinif_basina_n_tekrarsiz": true,
+  "secilen_kesisim_val_toplam": 0,
+  "secilen_kesisim_test_toplam": 0,
+  "R5_birebir_ayni_seed_cifti": [],
+  "jaccard_ikili_ort": 0.0,
+  "secim_sure_sn_maks": 0,
+  "icicelik_vs_N8_K0": "10/10 (⊇)"
+ },
+ "H14_kmeans_n16_s10_19": {
+  "sinif_basina_n_tekrarsiz": true,
+  "secilen_kesisim_val_toplam": 0,
+  "secilen_kesisim_test_toplam": 0,
+  "R5_birebir_ayni_seed_cifti": [],
+  "jaccard_ikili_ort": 0.0216,
+  "secim_sure_sn_maks": 0.485,
+  "alt_orneklem_N8_kmeans_ile_ayni": true,
+  "tani_k_eq_N": true
+ }
+}

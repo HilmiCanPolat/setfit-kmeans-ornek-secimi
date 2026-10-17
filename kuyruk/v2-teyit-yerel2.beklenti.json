@@ -1,0 +1,167 @@
+{
+ "metrik": "val_accuracy",
+ "yon": "max",
+ "_aciklama": "ÖN-KAYIT (v2-teyit-yerel: v2 A+ determinizm, v2-plan §2 sıra 5). Teyit koşumlarından ÖNCE, asıllar bittikten sonra yazıldı (v1 k5-teyit emsali). Komutlar asılla birebir (yalnız --out); varyant '<asıl>-test'. Kural: val_accuracy asılla BİT-BİT aynı ('aralik' alt=ust). Teyit asılla AYNI donanımda koşar.",
+ "_ek_denetim": "preds_val.csv SHA-256, val_macro_f1 bit-bit, secim.json havuz_idx ve preds_test_kilitli.csv SHA-256 (içerik okunmadan) eşitliği: scripts/v2_test_ac.py hash-teyit (v2-plan §6; açılış-1'den ÖNCE).",
+ "_asil": {
+  "baseline_emotion": {
+   "run_id": "20261008-091450_baseline_emotion_s10",
+   "val": 0.431,
+   "f1": 0.3872019216040152,
+   "kuyruk": "v2-rakip-yerel",
+   "donanim": "yerel GTX 1650",
+   "komut_asil": [
+    "<WS>/env/.venv/Scripts/python.exe",
+    "<WS>/scripts/rakip_kos.py",
+    "--veri",
+    "emotion",
+    "--seed",
+    "10",
+    "--n",
+    "8",
+    "--secim",
+    "rastgele",
+    "--grad-ckpt",
+    "--out",
+    "<WS>\\runs\\20261008-091450_baseline_emotion_s10/metrics.json"
+   ]
+  },
+  "kmeans_emotion": {
+   "run_id": "20261008-193043_kmeans_emotion_s10",
+   "val": 0.505,
+   "f1": 0.49468266786569787,
+   "kuyruk": "v2-k-yerel",
+   "donanim": "yerel GTX 1650",
+   "komut_asil": [
+    "<WS>/env/.venv/Scripts/python.exe",
+    "<WS>/scripts/rakip_kos.py",
+    "--veri",
+    "emotion",
+    "--seed",
+    "10",
+    "--n",
+    "8",
+    "--secim",
+    "kmeans",
+    "--grad-ckpt",
+    "--out",
+    "<WS>\\runs\\20261008-193043_kmeans_emotion_s10/metrics.json"
+   ]
+  },
+  "baseline_dbpedia14": {
+   "run_id": "20261008-091658_baseline_dbpedia14_s10",
+   "val": 0.966,
+   "f1": 0.9660380126879093,
+   "kuyruk": "v2-rakip-yerel",
+   "donanim": "yerel GTX 1650",
+   "komut_asil": [
+    "<WS>/env/.venv/Scripts/python.exe",
+    "<WS>/scripts/rakip_kos.py",
+    "--veri",
+    "dbpedia14",
+    "--seed",
+    "10",
+    "--n",
+    "8",
+    "--secim",
+    "rastgele",
+    "--grad-ckpt",
+    "--out",
+    "<WS>\\runs\\20261008-091658_baseline_dbpedia14_s10/metrics.json"
+   ]
+  },
+  "typiclust_ttc4900": {
+   "run_id": "20261009-211115_typiclust_ttc4900_s10",
+   "val": 0.6005509641873278,
+   "f1": 0.5986377108042558,
+   "kuyruk": "v2-t1-yerel",
+   "donanim": "yerel GTX 1650",
+   "komut_asil": [
+    "<WS>/env/.venv/Scripts/python.exe",
+    "<WS>/scripts/rakip_kos.py",
+    "--veri",
+    "ttc4900",
+    "--seed",
+    "10",
+    "--n",
+    "8",
+    "--secim",
+    "typiclust",
+    "--grad-ckpt",
+    "--out",
+    "<WS>\\runs\\20261009-211115_typiclust_ttc4900_s10/metrics.json"
+   ]
+  },
+  "kcenter_ttc4900": {
+   "run_id": "20261010-164803_kcenter_ttc4900_s10",
+   "val": 0.4986225895316804,
+   "f1": 0.5146522640324297,
+   "kuyruk": "v2-t2-yerel",
+   "donanim": "yerel GTX 1650",
+   "komut_asil": [
+    "<WS>/env/.venv/Scripts/python.exe",
+    "<WS>/scripts/rakip_kos.py",
+    "--veri",
+    "ttc4900",
+    "--seed",
+    "10",
+    "--n",
+    "8",
+    "--secim",
+    "kcenter",
+    "--grad-ckpt",
+    "--out",
+    "<WS>\\runs\\20261010-164803_kcenter_ttc4900_s10/metrics.json"
+   ]
+  }
+ },
+ "asama": {
+  "3": {
+   "aciklama": "A+ teyit — 5 koşum, val bit-bit eşitliği",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 5
+    },
+    {
+     "tur": "aralik",
+     "varyant": "baseline_emotion-test",
+     "alt": 0.431,
+     "ust": 0.431,
+     "kaynak": "asıl 20261008-091450_baseline_emotion_s10 val_accuracy (bit-bit eşitlik; JSON float round-trip kayıpsız)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "kmeans_emotion-test",
+     "alt": 0.505,
+     "ust": 0.505,
+     "kaynak": "asıl 20261008-193043_kmeans_emotion_s10 val_accuracy (bit-bit eşitlik; JSON float round-trip kayıpsız)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "baseline_dbpedia14-test",
+     "alt": 0.966,
+     "ust": 0.966,
+     "kaynak": "asıl 20261008-091658_baseline_dbpedia14_s10 val_accuracy (bit-bit eşitlik; JSON float round-trip kayıpsız)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "typiclust_ttc4900-test",
+     "alt": 0.6005509641873278,
+     "ust": 0.6005509641873278,
+     "kaynak": "asıl 20261009-211115_typiclust_ttc4900_s10 val_accuracy (bit-bit eşitlik; JSON float round-trip kayıpsız)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "kcenter_ttc4900-test",
+     "alt": 0.4986225895316804,
+     "ust": 0.4986225895316804,
+     "kaynak": "asıl 20261010-164803_kcenter_ttc4900_s10 val_accuracy (bit-bit eşitlik; JSON float round-trip kayıpsız)"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,1368 @@
+﻿{
+ "H10": {
+  "cr": {
+   "tipik8": 0.8946745562130178,
+   "kmeans": 0.8976331360946744,
+   "kmeansrast": 0.8819526627218934,
+   "K0": 0.8970414201183432,
+   "R20": 0.8901,
+   "T": -0.0029585798816567977,
+   "T_ga": [
+    -0.01834319526627217,
+    0.012721893491124247
+   ],
+   "T_ciftler": [
+    -0.0237,
+    0.0059,
+    -0.0325,
+    0.0178,
+    0.0414,
+    -0.0296,
+    -0.0355,
+    -0.0089,
+    0.0178,
+    0.0178
+   ],
+   "kazanan_t8": 5,
+   "esit": 0,
+   "p_t": 0.7346151782242933,
+   "p_w": 0.6953125,
+   "t8_eksi_K0": -0.0023668639053254447,
+   "t8_eksi_R20": 0.004574556213017833,
+   "G": 0.0005917159763313528,
+   "Rk": -0.015088757396449715,
+   "I": 0.018047337278106514,
+   "I_ga": [
+    -0.008875739644970404,
+    0.04733727810650884
+   ],
+   "p_I": 0.26222547306543237,
+   "std": {
+    "t8": 0.015667753142592094,
+    "k": 0.016035878993434192,
+    "K0": 0.01822724268583498,
+    "kr": 0.018786917537563213
+   },
+   "std_oran_k": 0.9770436125769704,
+   "min": {
+    "t8": 0.8727810650887574,
+    "k": 0.8698224852071006,
+    "K0": 0.8668639053254438,
+    "kr": 0.8520710059171598
+   },
+   "jaccard_t8": 0.26047365700605746,
+   "jaccard_t8_max": 0.45454545454545453,
+   "jaccard_k": 0.07436293118161862,
+   "ayni_seed_kesisim_kmeans": 1.7,
+   "n_sec": 16,
+   "cesitlilik_ic": {
+    "tipik8": 0.45025754570960996,
+    "kmeans": 0.636424046754837,
+    "kmeansrast": 0.7908356606960296,
+    "K0": 0.7658409655094147
+   },
+   "kapsama": {
+    "tipik8": 0.4620708793401718,
+    "kmeans": 0.4874624520540237,
+    "kmeansrast": 0.41299560368061067,
+    "K0": 0.39953450858592987
+   },
+   "K0_onbellek_disi": 0,
+   "merkez_cos_t8": 0.7111565000000001,
+   "merkez_cos_k": 0.7945200625,
+   "f1": {
+    "t8": 0.8894566932882011,
+    "k": 0.8905633897376269,
+    "K0": 0.8895464107829001
+   },
+   "ece": {
+    "tipik8": 0.03327986017839444,
+    "kmeans": 0.047121847769212445,
+    "K0": 0.04514446085726721
+   },
+   "tahmin_dagilimi": {
+    "tipik8": {
+     "neg": 0.417,
+     "poz": 0.583
+    },
+    "kmeans": {
+     "neg": 0.383,
+     "poz": 0.617
+    }
+   },
+   "val_dagilimi": {
+    "neg": 0.364,
+    "poz": 0.636
+   },
+   "sinif": {
+    "neg": {
+     "tipik8": 0.9284552845528455,
+     "kmeans": 0.8853658536585366,
+     "K0": 0.8731707317073172,
+     "kmeansrast": 0.8560975609756097,
+     "t_eksi_k": 0.043089430894308944,
+     "p_tk": 0.03125,
+     "t_eksi_K0": 0.05528455284552845
+    },
+    "poz": {
+     "tipik8": 0.8753488372093023,
+     "kmeans": 0.9046511627906977,
+     "K0": 0.9106976744186046,
+     "kmeansrast": 0.8967441860465117,
+     "t_eksi_k": -0.02930232558139533,
+     "p_tk": 0.201171875,
+     "t_eksi_K0": -0.03534883720930232
+    }
+   },
+   "egitim_sn": {
+    "t8": 29.968,
+    "k": 26.97
+   },
+   "secim_sn": {
+    "t8": 0.1192,
+    "k": 0.3637
+   },
+   "vram_max": 2119.2,
+   "ob": [
+    {
+     "seed": 10,
+     "alt_hash_eslesen": 2,
+     "sinif": 2,
+     "yeniden_ayni": true,
+     "kmeans_alt_icinde": "16/16"
+    },
+    {
+     "seed": 11,
+     "alt_hash_eslesen": 2,
+     "sinif": 2,
+     "yeniden_ayni": true,
+     "kmeans_alt_icinde": "16/16"
+    },
+    {
+     "seed": 12,
+     "alt_hash_eslesen": 2,
+     "sinif": 2,
+     "yeniden_ayni": true,
+     "kmeans_alt_icinde": "16/16"
+    },
+    {
+     "seed": 13,
+     "alt_hash_eslesen": 2,
+     "sinif": 2,
+     "yeniden_ayni": true,
+     "kmeans_alt_icinde": "16/16"
+    },
+    {
+     "seed": 14,
+     "alt_hash_eslesen": 2,
+     "sinif": 2,
+     "yeniden_ayni": true,
+     "kmeans_alt_icinde": "16/16"
+    },
+    {
+     "seed": 15,
+     "alt_hash_eslesen": 2,
+     "sinif": 2,
+     "yeniden_ayni": true,
+     "kmeans_alt_icinde": "16/16"
+    },
+    {
+     "seed": 16,
+     "alt_hash_eslesen": 2,
+     "sinif": 2,
+     "yeniden_ayni": true,
+     "kmeans_alt_icinde": "16/16"
+    },
+    {
+     "seed": 17,
+     "alt_hash_eslesen": 2,
+     "sinif": 2,
+     "yeniden_ayni": true,
+     "kmeans_alt_icinde": "16/16"
+    },
+    {
+     "seed": 18,
+     "alt_hash_eslesen": 2,
+     "sinif": 2,
+     "yeniden_ayni": true,
+     "kmeans_alt_icinde": "16/16"
+    },
+    {
+     "seed": 19,
+     "alt_hash_eslesen": 2,
+     "sinif": 2,
+     "yeniden_ayni": true,
+     "kmeans_alt_icinde": "16/16"
+    }
+   ],
+   "kod": [
+    {
+     "seed": 10,
+     "run": "20261004-232015_tipik8_cr_s10",
+     "yeni_kod": false,
+     "body_lr": null,
+     "baslangic": "2026-10-04T23:20:19",
+     "komut": "--veri cr --seed 10 --n 8 --secim tipik8 --out --grad-ckpt",
+     "govde_adim": 40,
+     "grad_ckpt": 1,
+     "govde_rev": "6cc9279",
+     "n_egitim": 16
+    },
+    {
+     "seed": 11,
+     "run": "20261004-232108_tipik8_cr_s11",
+     "yeni_kod": false,
+     "body_lr": null,
+     "baslangic": "2026-10-04T23:21:11",
+     "komut": "--veri cr --seed 11 --n 8 --secim tipik8 --out --grad-ckpt",
+     "govde_adim": 40,
+     "grad_ckpt": 1,
+     "govde_rev": "6cc9279",
+     "n_egitim": 16
+    },
+    {
+     "seed": 12,
+     "run": "20261004-232203_tipik8_cr_s12",
+     "yeni_kod": false,
+     "body_lr": null,
+     "baslangic": "2026-10-04T23:22:07",
+     "komut": "--veri cr --seed 12 --n 8 --secim tipik8 --out --grad-ckpt",
+     "govde_adim": 40,
+     "grad_ckpt": 1,
+     "govde_rev": "6cc9279",
+     "n_egitim": 16
+    },
+    {
+     "seed": 13,
+     "run": "20261004-232256_tipik8_cr_s13",
+     "yeni_kod": false,
+     "body_lr": null,
+     "baslangic": "2026-10-04T23:23:00",
+     "komut": "--veri cr --seed 13 --n 8 --secim tipik8 --out --grad-ckpt",
+     "govde_adim": 40,
+     "grad_ckpt": 1,
+     "govde_rev": "6cc9279",
+     "n_egitim": 16
+    },
+    {
+     "seed": 14,
+     "run": "20261004-232350_tipik8_cr_s14",
+     "yeni_kod": false,
+     "body_lr": null,
+     "baslangic": "2026-10-04T23:23:54",
+     "komut": "--veri cr --seed 14 --n 8 --secim tipik8 --out --grad-ckpt",
+     "govde_adim": 40,
+     "grad_ckpt": 1,
+     "govde_rev": "6cc9279",
+     "n_egitim": 16
+    },
+    {
+     "seed": 15,
+     "run": "20261004-232441_tipik8_cr_s15",
+     "yeni_kod": false,
+     "body_lr": null,
+     "baslangic": "2026-10-04T23:24:45",
+     "komut": "--veri cr --seed 15 --n 8 --secim tipik8 --out --grad-ckpt",
+     "govde_adim": 40,
+     "grad_ckpt": 1,
+     "govde_rev": "6cc9279",
+     "n_egitim": 16
+    },
+    {
+     "seed": 16,
+     "run": "20261004-232531_tipik8_cr_s16",
+     "yeni_kod": false,
+     "body_lr": null,
+     "baslangic": "2026-10-04T23:25:35",
+     "komut": "--veri cr --seed 16 --n 8 --secim tipik8 --out --grad-ckpt",
+     "govde_adim": 40,
+     "grad_ckpt": 1,
+     "govde_rev": "6cc9279",
+     "n_egitim": 16
+    },
+    {
+     "seed": 17,
+     "run": "20261004-232623_tipik8_cr_s17",
+     "yeni_kod": false,
+     "body_lr": null,
+     "baslangic": "2026-10-04T23:26:27",
+     "komut": "--veri cr --seed 17 --n 8 --secim tipik8 --out --grad-ckpt",
+     "govde_adim": 40,
+     "grad_ckpt": 1,
+     "govde_rev": "6cc9279",
+     "n_egitim": 16
+    },
+    {
+     "seed": 18,
+     "run": "20261004-232717_tipik8_cr_s18",
+     "yeni_kod": false,
+     "body_lr": null,
+     "baslangic": "2026-10-04T23:27:21",
+     "komut": "--veri cr --seed 18 --n 8 --secim tipik8 --out --grad-ckpt",
+     "govde_adim": 40,
+     "grad_ckpt": 1,
+     "govde_rev": "6cc9279",
+     "n_egitim": 16
+    },
+    {
+     "seed": 19,
+     "run": "20261004-232809_tipik8_cr_s19",
+     "yeni_kod": false,
+     "body_lr": null,
+     "baslangic": "2026-10-04T23:28:13",
+     "komut": "--veri cr --seed 19 --n 8 --secim tipik8 --out --grad-ckpt",
+     "govde_adim": 40,
+     "grad_ckpt": 1,
+     "govde_rev": "6cc9279",
+     "n_egitim": 16
+    }
+   ],
+   "p_t_holm": 0.7346151782242933,
+   "p_w_holm": 0.6953125
+  },
+  "trec": {
+   "tipik8": 0.708955223880597,
+   "kmeans": 0.8128731343283583,
+   "kmeansrast": 0.7858208955223881,
+   "K0": 0.7809701492537313,
+   "R20": 0.7838,
+   "T": -0.10391791044776119,
+   "T_ga": [
+    -0.11679104477611943,
+    -0.0914179104477612
+   ],
+   "T_ciftler": [
+    -0.0765,
+    -0.1287,
+    -0.1063,
+    -0.1306,
+    -0.0989,
+    -0.1045,
+    -0.084,
+    -0.0933,
+    -0.1362,
+    -0.0802
+   ],
+   "kazanan_t8": 0,
+   "esit": 0,
+   "p_t": 1.0256736600826633e-07,
+   "p_w": 0.001953125,
+   "t8_eksi_K0": -0.07201492537313434,
+   "t8_eksi_R20": -0.0748447761194031,
+   "G": 0.031902985074626855,
+   "Rk": 0.004850746268656692,
+   "I": 0.09906716417910451,
+   "I_ga": [
+    0.07108208955223884,
+    0.1272388059701493
+   ],
+   "p_I": 0.00011475450302639409,
+   "std": {
+    "t8": 0.02803340216314588,
+    "k": 0.017700407778742672,
+    "K0": 0.042563853697045885,
+    "kr": 0.029640115086918647
+   },
+   "std_oran_k": 1.5837715443376752,
+   "min": {
+    "t8": 0.667910447761194,
+    "k": 0.7873134328358209,
+    "K0": 0.707089552238806,
+    "kr": 0.746268656716418
+   },
+   "jaccard_t8": 0.2482873117322077,
+   "jaccard_t8_max": 0.352112676056338,
+   "jaccard_k": 0.07188178085051017,
+   "ayni_seed_kesisim_kmeans": 8.8,
+   "n_sec": 48,
+   "cesitlilik_ic": {
+    "tipik8": 0.5556106388568878,
+    "kmeans": 0.7359299123287201,
+    "kmeansrast": 0.8066213846206665,
+    "K0": 0.7896354913711547
+   },
+   "kapsama": {
+    "tipik8": 0.4062087635199229,
+    "kmeans": 0.42797568887472154,
+    "kmeansrast": 0.37873147527376816,
+    "K0": 0.3702508906523386
+   },
+   "K0_onbellek_disi": 0,
+   "merkez_cos_t8": 0.6331266041666667,
+   "merkez_cos_k": 0.7355938958333332,
+   "f1": {
+    "t8": 0.68242099623958,
+    "k": 0.7634168118278388,
+    "K0": 0.7356352249077893
+   },
+   "ece": {
+    "tipik8": 0.08331862773134636,
+    "kmeans": 0.061280277877378816,
+    "K0": 0.0788251471886439
+   },
+   "tahmin_dagilimi": {
+    "tipik8": {
+     "DESC": 0.251,
+     "ENTY": 0.213,
+     "ABBR": 0.045,
+     "HUM": 0.199,
+     "NUM": 0.143,
+     "LOC": 0.149
+    },
+    "kmeans": {
+     "DESC": 0.193,
+     "ENTY": 0.235,
+     "ABBR": 0.059,
+     "HUM": 0.197,
+     "NUM": 0.168,
+     "LOC": 0.148
+    }
+   },
+   "val_dagilimi": {
+    "DESC": 0.215,
+    "ENTY": 0.231,
+    "ABBR": 0.015,
+    "HUM": 0.226,
+    "NUM": 0.16,
+    "LOC": 0.153
+   },
+   "sinif": {
+    "DESC": {
+     "tipik8": 0.702608695652174,
+     "kmeans": 0.6956521739130435,
+     "K0": 0.6417391304347826,
+     "kmeansrast": 0.5782608695652174,
+     "t_eksi_k": 0.00695652173913045,
+     "p_tk": 0.826171875,
+     "t_eksi_K0": 0.06086956521739131
+    },
+    "ENTY": {
+     "tipik8": 0.5516129032258065,
+     "kmeans": 0.754032258064516,
+     "K0": 0.6516129032258065,
+     "kmeansrast": 0.7306451612903226,
+     "t_eksi_k": -0.20241935483870965,
+     "p_tk": 0.001953125,
+     "t_eksi_K0": -0.09999999999999999
+    },
+    "ABBR": {
+     "tipik8": 0.8625,
+     "kmeans": 0.9375,
+     "K0": 0.8875,
+     "kmeansrast": 0.925,
+     "t_eksi_k": -0.075,
+     "p_tk": 0.109375,
+     "t_eksi_K0": -0.025
+    },
+    "HUM": {
+     "tipik8": 0.7603305785123967,
+     "kmeans": 0.8239669421487603,
+     "K0": 0.8553719008264462,
+     "kmeansrast": 0.8446280991735537,
+     "t_eksi_k": -0.06363636363636363,
+     "p_tk": 0.0078125,
+     "t_eksi_K0": -0.09504132231404959
+    },
+    "NUM": {
+     "tipik8": 0.8046511627906977,
+     "kmeans": 0.9500000000000002,
+     "K0": 0.9302325581395351,
+     "kmeansrast": 0.9383720930232557,
+     "t_eksi_k": -0.14534883720930233,
+     "p_tk": 0.001953125,
+     "t_eksi_K0": -0.12558139534883722
+    },
+    "LOC": {
+     "tipik8": 0.7646341463414634,
+     "kmeans": 0.8939024390243903,
+     "K0": 0.8951219512195122,
+     "kmeansrast": 0.9,
+     "t_eksi_k": -0.12926829268292686,
+     "p_tk": 0.001953125,
+     "t_eksi_K0": -0.13048780487804876
+    }
+   },
+   "egitim_sn": {
+    "t8": 52.724000000000004,
+    "k": 51.772000000000006
+   },
+   "secim_sn": {
+    "t8": 0.14120000000000002,
+    "k": 0.4032
+   },
+   "vram_max": 2105.7,
+   "ob": [
+    {
+     "seed": 10,
+     "alt_hash_eslesen": 6,
+     "sinif": 6,
+     "yeniden_ayni": true,
+     "kmeans_alt_icinde": "48/48"
+    },
+    {
+     "seed": 11,
+     "alt_hash_eslesen": 6,
+     "sinif": 6,
+     "yeniden_ayni": true,
+     "kmeans_alt_icinde": "48/48"
+    },
+    {
+     "seed": 12,
+     "alt_hash_eslesen": 6,
+     "sinif": 6,
+     "yeniden_ayni": true,
+     "kmeans_alt_icinde": "48/48"
+    },
+    {
+     "seed": 13,
+     "alt_hash_eslesen": 6,
+     "sinif": 6,
+     "yeniden_ayni": true,
+     "kmeans_alt_icinde": "48/48"
+    },
+    {
+     "seed": 14,
+     "alt_hash_eslesen": 6,
+     "sinif": 6,
+     "yeniden_ayni": true,
+     "kmeans_alt_icinde": "48/48"
+    },
+    {
+     "seed": 15,
+     "alt_hash_eslesen": 6,
+     "sinif": 6,
+     "yeniden_ayni": true,
+     "kmeans_alt_icinde": "48/48"
+    },
+    {
+     "seed": 16,
+     "alt_hash_eslesen": 6,
+     "sinif": 6,
+     "yeniden_ayni": true,
+     "kmeans_alt_icinde": "48/48"
+    },
+    {
+     "seed": 17,
+     "alt_hash_eslesen": 6,
+     "sinif": 6,
+     "yeniden_ayni": true,
+     "kmeans_alt_icinde": "48/48"
+    },
+    {
+     "seed": 18,
+     "alt_hash_eslesen": 6,
+     "sinif": 6,
+     "yeniden_ayni": true,
+     "kmeans_alt_icinde": "48/48"
+    },
+    {
+     "seed": 19,
+     "alt_hash_eslesen": 6,
+     "sinif": 6,
+     "yeniden_ayni": true,
+     "kmeans_alt_icinde": "48/48"
+    }
+   ],
+   "kod": [
+    {
+     "seed": 10,
+     "run": "20261004-232903_tipik8_trec_s10",
+     "yeni_kod": false,
+     "body_lr": null,
+     "baslangic": "2026-10-04T23:29:06",
+     "komut": "--veri trec --seed 10 --n 8 --secim tipik8 --out --grad-ckpt",
+     "govde_adim": 120,
+     "grad_ckpt": 1,
+     "govde_rev": "6cc9279",
+     "n_egitim": 48
+    },
+    {
+     "seed": 11,
+     "run": "20261004-233018_tipik8_trec_s11",
+     "yeni_kod": false,
+     "body_lr": null,
+     "baslangic": "2026-10-04T23:30:22",
+     "komut": "--veri trec --seed 11 --n 8 --secim tipik8 --out --grad-ckpt",
+     "govde_adim": 120,
+     "grad_ckpt": 1,
+     "govde_rev": "6cc9279",
+     "n_egitim": 48
+    },
+    {
+     "seed": 12,
+     "run": "20261004-233133_tipik8_trec_s12",
+     "yeni_kod": true,
+     "body_lr": 2e-05,
+     "baslangic": "2026-10-04T23:31:36",
+     "komut": "--veri trec --seed 12 --n 8 --secim tipik8 --out --grad-ckpt",
+     "govde_adim": 120,
+     "grad_ckpt": 1,
+     "govde_rev": "6cc9279",
+     "n_egitim": 48
+    },
+    {
+     "seed": 13,
+     "run": "20261004-233250_tipik8_trec_s13",
+     "yeni_kod": true,
+     "body_lr": 2e-05,
+     "baslangic": "2026-10-04T23:32:54",
+     "komut": "--veri trec --seed 13 --n 8 --secim tipik8 --out --grad-ckpt",
+     "govde_adim": 120,
+     "grad_ckpt": 1,
+     "govde_rev": "6cc9279",
+     "n_egitim": 48
+    },
+    {
+     "seed": 14,
+     "run": "20261004-233407_tipik8_trec_s14",
+     "yeni_kod": true,
+     "body_lr": 2e-05,
+     "baslangic": "2026-10-04T23:34:11",
+     "komut": "--veri trec --seed 14 --n 8 --secim tipik8 --out --grad-ckpt",
+     "govde_adim": 120,
+     "grad_ckpt": 1,
+     "govde_rev": "6cc9279",
+     "n_egitim": 48
+    },
+    {
+     "seed": 15,
+     "run": "20261004-233523_tipik8_trec_s15",
+     "yeni_kod": true,
+     "body_lr": 2e-05,
+     "baslangic": "2026-10-04T23:35:27",
+     "komut": "--veri trec --seed 15 --n 8 --secim tipik8 --out --grad-ckpt",
+     "govde_adim": 120,
+     "grad_ckpt": 1,
+     "govde_rev": "6cc9279",
+     "n_egitim": 48
+    },
+    {
+     "seed": 16,
+     "run": "20261004-233639_tipik8_trec_s16",
+     "yeni_kod": true,
+     "body_lr": 2e-05,
+     "baslangic": "2026-10-04T23:36:43",
+     "komut": "--veri trec --seed 16 --n 8 --secim tipik8 --out --grad-ckpt",
+     "govde_adim": 120,
+     "grad_ckpt": 1,
+     "govde_rev": "6cc9279",
+     "n_egitim": 48
+    },
+    {
+     "seed": 17,
+     "run": "20261004-233754_tipik8_trec_s17",
+     "yeni_kod": true,
+     "body_lr": 2e-05,
+     "baslangic": "2026-10-04T23:37:58",
+     "komut": "--veri trec --seed 17 --n 8 --secim tipik8 --out --grad-ckpt",
+     "govde_adim": 120,
+     "grad_ckpt": 1,
+     "govde_rev": "6cc9279",
+     "n_egitim": 48
+    },
+    {
+     "seed": 18,
+     "run": "20261004-233909_tipik8_trec_s18",
+     "yeni_kod": true,
+     "body_lr": 2e-05,
+     "baslangic": "2026-10-04T23:39:13",
+     "komut": "--veri trec --seed 18 --n 8 --secim tipik8 --out --grad-ckpt",
+     "govde_adim": 120,
+     "grad_ckpt": 1,
+     "govde_rev": "6cc9279",
+     "n_egitim": 48
+    },
+    {
+     "seed": 19,
+     "run": "20261004-234025_tipik8_trec_s19",
+     "yeni_kod": true,
+     "body_lr": 2e-05,
+     "baslangic": "2026-10-04T23:40:29",
+     "komut": "--veri trec --seed 19 --n 8 --secim tipik8 --out --grad-ckpt",
+     "govde_adim": 120,
+     "grad_ckpt": 1,
+     "govde_rev": "6cc9279",
+     "n_egitim": 48
+    }
+   ],
+   "p_t_holm": 3.07702098024799e-07,
+   "p_w_holm": 0.005859375
+  },
+  "agnews": {
+   "tipik8": 0.8453999999999999,
+   "kmeans": 0.8614,
+   "kmeansrast": 0.8408,
+   "K0": 0.8216999999999999,
+   "R20": 0.829,
+   "T": -0.016000000000000014,
+   "T_ga": [
+    -0.02290000000000002,
+    -0.009500000000000008
+   ],
+   "T_ciftler": [
+    -0.017,
+    -0.006,
+    -0.02,
+    -0.013,
+    -0.032,
+    -0.006,
+    0.001,
+    -0.016,
+    -0.036,
+    -0.015
+   ],
+   "kazanan_t8": 1,
+   "esit": 0,
+   "p_t": 0.0016380893754487464,
+   "p_w": 0.00390625,
+   "t8_eksi_K0": 0.0237,
+   "t8_eksi_R20": 0.01639999999999997,
+   "G": 0.03970000000000001,
+   "Rk": 0.019100000000000006,
+   "I": -0.0030999999999999917,
+   "I_ga": [
+    -0.020099999999999972,
+    0.012999999999999989
+   ],
+   "p_I": 0.7362487168135183,
+   "std": {
+    "t8": 0.0072907856610625755,
+    "k": 0.011226951698677814,
+    "K0": 0.03025465987983411,
+    "kr": 0.017998765389758132
+   },
+   "std_oran_k": 0.6494002875171542,
+   "min": {
+    "t8": 0.833,
+    "k": 0.843,
+    "K0": 0.755,
+    "kr": 0.804
+   },
+   "jaccard_t8": 0.09190664683234141,
+   "jaccard_t8_max": 0.18518518518518517,
+   "jaccard_k": 0.022870670296116922,
+   "ayni_seed_kesisim_kmeans": 2.8,
+   "n_sec": 32,
+   "cesitlilik_ic": {
+    "tipik8": 0.6395576655864715,
+    "kmeans": 0.8339176714420319,
+    "kmeansrast": 0.9040885388851165,
+    "K0": NaN
+   },
+   "kapsama": {
+    "tipik8": 0.28718123584985733,
+    "kmeans": 0.3138097770512104,
+    "kmeansrast": 0.259623247385025,
+    "K0": NaN
+   },
+   "K0_onbellek_disi": 267,
+   "merkez_cos_t8": 0.5446246250000001,
+   "merkez_cos_k": 0.6602119375,
+   "f1": {
+    "t8": 0.8434799446904961,
+    "k": 0.8607988062469338,
+    "K0": 0.8194986125739641
+   },
+   "ece": {
+    "tipik8": 0.06413813062310218,
+    "kmeans": 0.029691235429048547,
+    "K0": 0.03551575224399567
+   },
+   "tahmin_dagilimi": {
+    "tipik8": {
+     "World": 0.251,
+     "Sports": 0.275,
+     "Business": 0.263,
+     "Sci/Tech": 0.211
+    },
+    "kmeans": {
+     "World": 0.257,
+     "Sports": 0.252,
+     "Business": 0.25,
+     "Sci/Tech": 0.241
+    }
+   },
+   "val_dagilimi": {
+    "World": 0.25,
+    "Sports": 0.25,
+    "Business": 0.25,
+    "Sci/Tech": 0.25
+   },
+   "sinif": {
+    "World": {
+     "tipik8": 0.8868,
+     "kmeans": 0.9012,
+     "K0": 0.8652,
+     "kmeansrast": 0.8991999999999999,
+     "t_eksi_k": -0.014400000000000013,
+     "p_tk": 0.24609375,
+     "t_eksi_K0": 0.021599999999999998
+    },
+    "Sports": {
+     "tipik8": 0.9715999999999999,
+     "kmeans": 0.9456000000000001,
+     "K0": 0.9596,
+     "kmeansrast": 0.9564,
+     "t_eksi_k": 0.026000000000000002,
+     "p_tk": 0.029296875,
+     "t_eksi_K0": 0.012
+    },
+    "Business": {
+     "tipik8": 0.8136000000000001,
+     "kmeans": 0.812,
+     "K0": 0.756,
+     "kmeansrast": 0.7748,
+     "t_eksi_k": 0.0015999999999999793,
+     "p_tk": 0.865234375,
+     "t_eksi_K0": 0.05760000000000002
+    },
+    "Sci/Tech": {
+     "tipik8": 0.7095999999999999,
+     "kmeans": 0.7868,
+     "K0": 0.7060000000000001,
+     "kmeansrast": 0.7327999999999999,
+     "t_eksi_k": -0.07720000000000002,
+     "p_tk": 0.001953125,
+     "t_eksi_K0": 0.0035999999999999587
+    }
+   },
+   "egitim_sn": {
+    "t8": 207.16800000000003,
+    "k": 150.33700000000002
+   },
+   "secim_sn": {
+    "t8": 0.29769999999999996,
+    "k": 0.6969999999999998
+   },
+   "vram_max": 2279.7,
+   "ob": [
+    {
+     "seed": 10,
+     "alt_hash_eslesen": 4,
+     "sinif": 4,
+     "yeniden_ayni": true,
+     "kmeans_alt_icinde": "32/32"
+    },
+    {
+     "seed": 11,
+     "alt_hash_eslesen": 4,
+     "sinif": 4,
+     "yeniden_ayni": true,
+     "kmeans_alt_icinde": "32/32"
+    },
+    {
+     "seed": 12,
+     "alt_hash_eslesen": 4,
+     "sinif": 4,
+     "yeniden_ayni": true,
+     "kmeans_alt_icinde": "32/32"
+    },
+    {
+     "seed": 13,
+     "alt_hash_eslesen": 4,
+     "sinif": 4,
+     "yeniden_ayni": true,
+     "kmeans_alt_icinde": "32/32"
+    },
+    {
+     "seed": 14,
+     "alt_hash_eslesen": 4,
+     "sinif": 4,
+     "yeniden_ayni": true,
+     "kmeans_alt_icinde": "32/32"
+    },
+    {
+     "seed": 15,
+     "alt_hash_eslesen": 4,
+     "sinif": 4,
+     "yeniden_ayni": true,
+     "kmeans_alt_icinde": "32/32"
+    },
+    {
+     "seed": 16,
+     "alt_hash_eslesen": 4,
+     "sinif": 4,
+     "yeniden_ayni": true,
+     "kmeans_alt_icinde": "32/32"
+    },
+    {
+     "seed": 17,
+     "alt_hash_eslesen": 4,
+     "sinif": 4,
+     "yeniden_ayni": true,
+     "kmeans_alt_icinde": "32/32"
+    },
+    {
+     "seed": 18,
+     "alt_hash_eslesen": 4,
+     "sinif": 4,
+     "yeniden_ayni": true,
+     "kmeans_alt_icinde": "32/32"
+    },
+    {
+     "seed": 19,
+     "alt_hash_eslesen": 4,
+     "sinif": 4,
+     "yeniden_ayni": true,
+     "kmeans_alt_icinde": "32/32"
+    }
+   ],
+   "kod": [
+    {
+     "seed": 10,
+     "run": "20261004-234142_tipik8_agnews_s10",
+     "yeni_kod": true,
+     "body_lr": 2e-05,
+     "baslangic": "2026-10-04T23:41:45",
+     "komut": "--veri agnews --seed 10 --n 8 --secim tipik8 --out --grad-ckpt",
+     "govde_adim": 80,
+     "grad_ckpt": 1,
+     "govde_rev": "6cc9279",
+     "n_egitim": 32
+    },
+    {
+     "seed": 11,
+     "run": "20261004-234639_tipik8_agnews_s11",
+     "yeni_kod": true,
+     "body_lr": 2e-05,
+     "baslangic": "2026-10-04T23:46:43",
+     "komut": "--veri agnews --seed 11 --n 8 --secim tipik8 --out --grad-ckpt",
+     "govde_adim": 80,
+     "grad_ckpt": 1,
+     "govde_rev": "6cc9279",
+     "n_egitim": 32
+    },
+    {
+     "seed": 12,
+     "run": "20261004-235100_tipik8_agnews_s12",
+     "yeni_kod": true,
+     "body_lr": 2e-05,
+     "baslangic": "2026-10-04T23:51:04",
+     "komut": "--veri agnews --seed 12 --n 8 --secim tipik8 --out --grad-ckpt",
+     "govde_adim": 80,
+     "grad_ckpt": 1,
+     "govde_rev": "6cc9279",
+     "n_egitim": 32
+    },
+    {
+     "seed": 13,
+     "run": "20261004-235650_tipik8_agnews_s13",
+     "yeni_kod": true,
+     "body_lr": 2e-05,
+     "baslangic": "2026-10-04T23:56:54",
+     "komut": "--veri agnews --seed 13 --n 8 --secim tipik8 --out --grad-ckpt",
+     "govde_adim": 80,
+     "grad_ckpt": 1,
+     "govde_rev": "6cc9279",
+     "n_egitim": 32
+    },
+    {
+     "seed": 14,
+     "run": "20261005-000154_tipik8_agnews_s14",
+     "yeni_kod": true,
+     "body_lr": 2e-05,
+     "baslangic": "2026-10-05T00:01:58",
+     "komut": "--veri agnews --seed 14 --n 8 --secim tipik8 --out --grad-ckpt",
+     "govde_adim": 80,
+     "grad_ckpt": 1,
+     "govde_rev": "6cc9279",
+     "n_egitim": 32
+    },
+    {
+     "seed": 15,
+     "run": "20261005-000741_tipik8_agnews_s15",
+     "yeni_kod": true,
+     "body_lr": 2e-05,
+     "baslangic": "2026-10-05T00:07:45",
+     "komut": "--veri agnews --seed 15 --n 8 --secim tipik8 --out --grad-ckpt",
+     "govde_adim": 80,
+     "grad_ckpt": 1,
+     "govde_rev": "6cc9279",
+     "n_egitim": 32
+    },
+    {
+     "seed": 16,
+     "run": "20261005-001407_tipik8_agnews_s16",
+     "yeni_kod": true,
+     "body_lr": 2e-05,
+     "baslangic": "2026-10-05T00:14:12",
+     "komut": "--veri agnews --seed 16 --n 8 --secim tipik8 --out --grad-ckpt",
+     "govde_adim": 80,
+     "grad_ckpt": 1,
+     "govde_rev": "6cc9279",
+     "n_egitim": 32
+    },
+    {
+     "seed": 17,
+     "run": "20261005-001932_tipik8_agnews_s17",
+     "yeni_kod": true,
+     "body_lr": 2e-05,
+     "baslangic": "2026-10-05T00:19:37",
+     "komut": "--veri agnews --seed 17 --n 8 --secim tipik8 --out --grad-ckpt",
+     "govde_adim": 80,
+     "grad_ckpt": 1,
+     "govde_rev": "6cc9279",
+     "n_egitim": 32
+    },
+    {
+     "seed": 18,
+     "run": "20261005-002420_tipik8_agnews_s18",
+     "yeni_kod": true,
+     "body_lr": 2e-05,
+     "baslangic": "2026-10-05T00:24:24",
+     "komut": "--veri agnews --seed 18 --n 8 --secim tipik8 --out --grad-ckpt",
+     "govde_adim": 80,
+     "grad_ckpt": 1,
+     "govde_rev": "6cc9279",
+     "n_egitim": 32
+    },
+    {
+     "seed": 19,
+     "run": "20261005-002827_tipik8_agnews_s19",
+     "yeni_kod": true,
+     "body_lr": 2e-05,
+     "baslangic": "2026-10-05T00:28:31",
+     "komut": "--veri agnews --seed 19 --n 8 --secim tipik8 --out --grad-ckpt",
+     "govde_adim": 80,
+     "grad_ckpt": 1,
+     "govde_rev": "6cc9279",
+     "n_egitim": 32
+    }
+   ],
+   "p_t_holm": 0.003276178750897493,
+   "p_w_holm": 0.0078125
+  },
+  "_toplu": {
+   "Tbar": -0.040958830109806,
+   "z_wilcoxon_p": 8.899580298070063e-05,
+   "z_wilcoxon_p_tek": 4.4497901490350316e-05,
+   "n": 30,
+   "Ibar": 0.03800483381907035
+  },
+  "_karar": {
+   "tavan": [],
+   "TUT": true,
+   "OLDUR": false,
+   "arti3": false
+  }
+ },
+ "H13b": {
+  "sst2": {
+   "lr_r": 0.6769495412844037,
+   "lr_k": 0.688302752293578,
+   "h13_r": 0.6763761467889908,
+   "h13_k": 0.704243119266055,
+   "mp_r": 0.8891055045871559,
+   "mp_k": 0.8855504587155962,
+   "G": 0.011353211009174302,
+   "G_ga": [
+    -0.014911123853211045,
+    0.038073394495412846
+   ],
+   "G_ciftler": [
+    0.0138,
+    0.0287,
+    0.0115,
+    -0.0206,
+    0.0631,
+    -0.0378,
+    0.0619,
+    -0.0275,
+    -0.055,
+    0.0757
+   ],
+   "kazanan": 6,
+   "Gm": 0.027866972477064232,
+   "dG": -0.01651376146788993,
+   "p_t": 0.45511788910980033,
+   "p_w": 0.4921875,
+   "B_r": 0.0005733944954128712,
+   "B_k": -0.01594036697247706,
+   "B_r_ga": [
+    -0.012614678899082566,
+    0.01341743119266059
+   ],
+   "B_k_ga": [
+    -0.03279816513761467,
+    -0.000344036697247718
+   ],
+   "p_B_r": 0.9374249154393305,
+   "p_B_k": 0.10449386010832419,
+   "std": {
+    "lr_r": 0.0360749754274174,
+    "lr_k": 0.03326698500234822,
+    "h13_r": 0.037386806346862714,
+    "h13_k": 0.03518668075558107
+   },
+   "min": {
+    "lr_r": 0.6089449541284404,
+    "lr_k": 0.6353211009174312,
+    "h13_r": 0.6192660550458715,
+    "h13_k": 0.6158256880733946
+   },
+   "f1": {
+    "rastgele": 0.6728743834183026,
+    "kmeans": 0.6809683180771433
+   },
+   "ece": {
+    "rastgele": 0.05210448032535544,
+    "kmeans": 0.05413610441012118,
+    "h13_rastgele": 0.12205379407066816,
+    "h13_kmeans": 0.14176424268052118
+   },
+   "son_loss": {
+    "rastgele": [
+     0.004446317963302136,
+     0.007323132455348968
+    ],
+    "kmeans": [
+     0.0029288463480770586,
+     0.003703271970152855
+    ]
+   },
+   "son_loss_h13": {
+    "rastgele": [
+     0.16197299999999998,
+     0.1883
+    ],
+    "kmeans": [
+     0.14640999999999998,
+     0.1765
+    ]
+   },
+   "cokus": {
+    "rastgele": 0,
+    "kmeans": 0
+   },
+   "sinif": {
+    "neg": {
+     "lr_rastgele": 0.6432242990654204,
+     "lr_kmeans": 0.8207943925233645,
+     "h13_rastgele": 0.6352803738317757,
+     "h13_kmeans": 0.7920560747663552
+    },
+    "poz": {
+     "lr_rastgele": 0.7094594594594594,
+     "lr_kmeans": 0.5605855855855856,
+     "h13_rastgele": 0.715990990990991,
+     "h13_kmeans": 0.6195945945945946
+    }
+   },
+   "uc": {},
+   "ob_ozet": {
+    "havuz_ayni": 20,
+    "body_lr": [
+     0.0001
+    ],
+    "rev": [
+     "1110a24"
+    ],
+    "param": [
+     22713216
+    ],
+    "adim": [
+     [
+      40,
+      40
+     ]
+    ],
+    "komut_fark": [
+     "--body-lr 0.0001"
+    ]
+   },
+   "sure": 20.771499999999996,
+   "p_t_holm": 0.9102357782196007,
+   "p_w_holm": 0.984375
+  },
+  "cr": {
+   "lr_r": 0.7523668639053255,
+   "lr_k": 0.7479289940828403,
+   "h13_r": 0.7316568047337277,
+   "h13_k": 0.7372781065088757,
+   "mp_r": 0.8970414201183432,
+   "mp_k": 0.8976331360946744,
+   "G": -0.00443786982248523,
+   "G_ga": [
+    -0.059171597633136105,
+    0.03550295857988165
+   ],
+   "G_ciftler": [
+    -0.003,
+    -0.0118,
+    0.0533,
+    0.0237,
+    -0.2219,
+    0.0325,
+    0.0207,
+    -0.0178,
+    0.0888,
+    -0.0089
+   ],
+   "kazanan": 5,
+   "Gm": 0.005621301775147925,
+   "dG": -0.010059171597633153,
+   "p_t": 0.8698280301164747,
+   "p_w": 0.4921875,
+   "B_r": 0.02071005917159765,
+   "B_k": 0.010650887573964495,
+   "B_r_ga": [
+    -0.0005917159763313418,
+    0.03964497041420121
+   ],
+   "B_k_ga": [
+    -0.010650887573964495,
+    0.029881656804733713
+   ],
+   "p_B_r": 0.08993205395422879,
+   "p_B_k": 0.3519199665332285,
+   "std": {
+    "lr_r": 0.04390609631587472,
+    "lr_k": 0.0651753652470286,
+    "h13_r": 0.04495678709758671,
+    "h13_k": 0.05422807816011328
+   },
+   "min": {
+    "lr_r": 0.665680473372781,
+    "lr_k": 0.5680473372781065,
+    "h13_r": 0.6153846153846154,
+    "h13_k": 0.621301775147929
+   },
+   "f1": {
+    "rastgele": 0.7430388404656887,
+    "kmeans": 0.7445759588293019
+   },
+   "ece": {
+    "rastgele": 0.07631292008083954,
+    "kmeans": 0.08203646060983102,
+    "h13_rastgele": 0.13916646138098115,
+    "h13_kmeans": 0.11924715318976069
+   },
+   "son_loss": {
+    "rastgele": [
+     0.001831342233344912,
+     0.004475528001785278
+    ],
+    "kmeans": [
+     0.0008909947425127029,
+     0.0013467267155647278
+    ]
+   },
+   "son_loss_h13": {
+    "rastgele": [
+     0.11017999999999999,
+     0.1767
+    ],
+    "kmeans": [
+     0.054828,
+     0.09332
+    ]
+   },
+   "cokus": {
+    "rastgele": 0,
+    "kmeans": 0
+   },
+   "sinif": {
+    "neg": {
+     "lr_rastgele": 0.7829268292682927,
+     "lr_kmeans": 0.9243902439024391,
+     "h13_rastgele": 0.7178861788617887,
+     "h13_kmeans": 0.8723577235772358
+    },
+    "poz": {
+     "lr_rastgele": 0.7348837209302326,
+     "lr_kmeans": 0.6469767441860464,
+     "h13_rastgele": 0.7395348837209303,
+     "h13_kmeans": 0.66
+    }
+   },
+   "uc": {
+    "kmeans_s14": {
+     "val": 0.5680473372781065,
+     "alt_grup": {
+      "sinif_0": 0.991869918699187,
+      "sinif_1": 0.32558139534883723
+     },
+     "son_loss": 0.0009672390297055244,
+     "poz_tahmin_orani": 0.21005917159763313,
+     "sabit": false,
+     "h13_ayni_seed": 0.621301775147929
+    }
+   },
+   "ob_ozet": {
+    "havuz_ayni": 20,
+    "body_lr": [
+     0.0001
+    ],
+    "rev": [
+     "1110a24"
+    ],
+    "param": [
+     22713216
+    ],
+    "adim": [
+     [
+      40,
+      40
+     ]
+    ],
+    "komut_fark": [
+     "--body-lr 0.0001"
+    ]
+   },
+   "sure": 19.478999999999996,
+   "p_t_holm": 0.9102357782196007,
+   "p_w_holm": 0.984375
+  },
+  "_toplu": {
+   "Bbar": 0.0039984935671244885,
+   "Gbar": 0.003457670593344536,
+   "Gbar_h13": 0.01674413712610608,
+   "z_wilcoxon_p": 0.36827659606933594,
+   "n": 20
+  },
+  "_karar": {
+   "A": false,
+   "TEYIT": false,
+   "ZAYIFLATIR": false,
+   "AYAR_BASARISIZ": true,
+   "tavan": []
+  }
+ },
+ "H07_onay": {
+  "temizrast10_ort": 0.8236000000000001,
+  "temizrast10_min": 0.754,
+  "temizrast10_min_seed": 14,
+  "temiz10_min": 0.812,
+  "K0_min": 0.755,
+  "m_t10": 5.700000000000005,
+  "m_tr": -0.10000000000000009,
+  "fark": 5.800000000000005,
+  "olcut_0792": true,
+  "tr_eksi_K0": 0.19000000000000017,
+  "tr_degerleri": [
+   0.839,
+   0.826,
+   0.857,
+   0.839,
+   0.754,
+   0.84,
+   0.821,
+   0.817,
+   0.846,
+   0.797
+  ],
+  "K0_degerleri": [
+   0.848,
+   0.797,
+   0.857,
+   0.838,
+   0.755,
+   0.823,
+   0.819,
+   0.816,
+   0.851,
+   0.813
+  ],
+  "r_tr": 0.9834947222200827
+ }
+}

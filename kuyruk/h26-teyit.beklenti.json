@@ -1,0 +1,139 @@
+{
+  "metrik": "val_accuracy",
+  "yon": "max",
+  "_aciklama": "ÖN-KAYIT h26-teyit (H26 A+ determinizm; kart 'Test açma kuralı'). Asıl kuyruklar h26-r/h26-k'dan SONRA koşulur; komutlar asıl satırla birebir (yalnız --out). test_kilitli.json / preds_test_kilitli.csv yazılır ama OKUNMAZ; eşitlik yalnız bayt SHA-256 ile (scripts/v2_test_ac_h26.py hash-teyit). Yazan: scripts/kuyruk_h26_yaz.py --teyit.",
+  "_kart_sha256": "2c9d98f463183ccfc88d3b18dc144e792157854c0410c64994850c9e1180f9d3",
+  "_donanim": "yerel GTX 1650 (asılla aynı)",
+  "_teyit": {
+    "baseline_enron-test/s10": "baseline_enron/s10",
+    "kmeans_amzcf-test/s10": "kmeans_amzcf/s10"
+  },
+  "_teyit_kuyruk": {
+    "baseline_enron/s10": "h26-r",
+    "kmeans_amzcf/s10": "h26-k"
+  },
+  "_teyit_notu": "Bağlayıcı eşitlik: val_accuracy, val_macro_f1, val_mcc bit-bit; preds_val.csv SHA-256; secim.json havuz_idx; komut (--out hariç); donanım; preds_test_kilitli.csv bayt SHA-256 (içerik okunmaz) → v2_test_ac_h26.py hash-teyit. 'kollar_farkli' KONMADI (iki teyit farklı veri). 'aralik' alt=ust konmadı: asıl kmeans_amzcf s10 bu dosya yazılırken yoktu.",
+  "_tek_kosum": {
+    "baseline_enron-test": {
+      "alt": 0.469,
+      "ust": 0.99,
+      "kaynak": "alt: val çoğunluk 519/1000 − 0.05 (Ek A kuralı, data_manifest_v3); üst: KIRMIZI tam veri FT 0.990 (T2)"
+    },
+    "kmeans_amzcf-test": {
+      "alt": 0.0,
+      "ust": 0.995,
+      "val_macro_f1_alt": 0.45,
+      "val_macro_f1_ust": 0.95,
+      "kaynak": "Ek A; val_macro_f1 [0.45, 0.95] Ek A 'ikincil_aralik' satırından taşındı (sabit tahmin makro-F1 ≈ 0.474 → teşhis; ölçüm geçerli)"
+    }
+  },
+  "_alan": {
+    "baseline_enron-test": {
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 16,
+      "govde_adim": 40,
+      "max_seq_length": 256,
+      "num_iterations": 20,
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "egitim_sure_sn": [
+        1,
+        400
+      ]
+    },
+    "kmeans_amzcf-test": {
+      "tani.strateji": "kmeans",
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 16,
+      "govde_adim": 40,
+      "max_seq_length": 256,
+      "num_iterations": 20,
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "egitim_sure_sn": [
+        1,
+        80
+      ]
+    }
+  },
+  "asama": {
+    "3": {
+      "aciklama": "A+ teyit — 2 koşum (baseline_enron-test s10, kmeans_amzcf-test s10)",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 2
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_enron-test",
+          "alt": 0.469,
+          "ust": 0.99,
+          "kaynak": "mekanik: asıl baseline_enron '_tek_kosum' sınırı (h26-r.beklenti.json); bit-bit eşitlik hash-teyit + denetim (g)'de"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "kmeans_amzcf-test",
+          "alt": 0.0,
+          "ust": 0.995,
+          "kaynak": "mekanik: asıl kmeans_amzcf '_tek_kosum' sınırı (h26-k.beklenti.json); bit-bit eşitlik hash-teyit + denetim (g)'de"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "grad_ckpt",
+          "alt": 1,
+          "ust": 1
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "max_vram_mb",
+          "alt": 100,
+          "ust": 4096,
+          "kaynak": "v2-plan §3 genel"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "max_seq_length",
+          "alt": 256,
+          "ust": 256
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "hizli",
+          "alt": 0,
+          "ust": 0
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "n_shot",
+          "alt": 8,
+          "ust": 8
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "govde_adim",
+          "alt": 40,
+          "ust": 40
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "secim_sure_sn",
+          "alt": 0,
+          "ust": 120,
+          "kaynak": "v2-plan §3"
+        }
+      ]
+    }
+  }
+}

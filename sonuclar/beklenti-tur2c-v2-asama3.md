@@ -1,0 +1,266 @@
+﻿# Beklenti Kapısı — kuyruk `tur2c-v2` aşama 3 → **GEÇTİ**
+*2026-10-04 17:35* · metrik `val_accuracy` (max) · beklenti: `tur2c-v2.beklenti.json` · 40 koşum
+
+| varyant | n | ort | seed değerleri | ort süre (s) |
+|---|---|---|---|---|
+| vekil8min_sst2 | 10 | 0.8599 | 0.7982, 0.8624, 0.8704, 0.8589, 0.8911, 0.8475, 0.8119, 0.9037, 0.883, 0.8716 | 59.2 |
+| vekil8min_cr | 10 | 0.8701 | 0.8609, 0.8787, 0.8314, 0.8846, 0.8432, 0.8521, 0.8994, 0.9024, 0.8669, 0.8817 | 45.3 |
+| vekil8min_trec | 10 | 0.7323 | 0.6828, 0.7239, 0.6884, 0.7201, 0.7612, 0.7388, 0.7201, 0.7463, 0.7687, 0.7724 | 72.0 |
+| vekil8min_agnews | 10 | 0.7885 | 0.815, 0.841, 0.779, 0.704, 0.768, 0.785, 0.82, 0.786, 0.756, 0.831 | 212.3 |
+
+## Kurallar
+| seviye | kural | bulgu |
+|---|---|---|
+| 🟢 OK | sonlu | tüm değerler sonlu |
+| 🟢 OK | farkli_seedler_farkli | vekil8min_sst2: seed'ler farklı |
+| 🟢 OK | farkli_seedler_farkli | vekil8min_cr: seed'ler farklı |
+| 🟢 OK | farkli_seedler_farkli | vekil8min_trec: seed'ler farklı |
+| 🟢 OK | farkli_seedler_farkli | vekil8min_agnews: seed'ler farklı |
+| 🟢 OK | kollar_farkli | kollar birbirinden farklı |
+| 🟢 OK | min_kosum | 40 başarılı koşum (en az 40) |
+| 🟢 OK | aralik | vekil8min_sst2: ort 0.8599 ∈ [0.803, 0.9158] (alt: H06 (baseline min − 5; CR şans 0.736); ust: R20 0.8858 + 3.0 (H06: SST-2 Q_v > +3.0)) |
+| 🟢 OK | aralik | vekil8min_cr: ort 0.8701 ∈ [0.736, 0.909] (CR val-kalibre tavanı = _CR_VAL_TAVANI.deger (0.909; KULLANICI ONAYI BEKLİYOR; red → 0.904); alt: H06 (baseline min − 5; CR şans 0.736); ust: CR_VAL_TAVANI (H06 görülmemiş eşiği)) |
+| 🟢 OK | aralik | vekil8min_trec: ort 0.7323 ∈ [0.709, 0.8138] (alt: H06 (baseline min − 5; CR şans 0.736); ust: R20 0.7838 + 3.0 (H06: TREC Q_v > +3.0)) |
+| 🟢 OK | aralik | vekil8min_agnews: ort 0.7885 ∈ [0.753, 0.88] (alt: H06 (baseline min − 5; CR şans 0.736); ust: AG 0.880 val-kalibre (R20 + 5.1)) |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s0 max_vram_mb=2105 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s0 max_vram_mb=2105 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s0 max_vram_mb=2105 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s0 max_vram_mb=2131 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s1 max_vram_mb=2111 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s1 max_vram_mb=2104 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s1 max_vram_mb=2103 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s1 max_vram_mb=2127 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s2 max_vram_mb=2103 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s2 max_vram_mb=2102 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s2 max_vram_mb=2100 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s2 max_vram_mb=2133 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s3 max_vram_mb=2123 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s3 max_vram_mb=2108 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s3 max_vram_mb=2104 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s3 max_vram_mb=2128 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s4 max_vram_mb=2111 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s4 max_vram_mb=2126 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s4 max_vram_mb=2103 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s4 max_vram_mb=2130 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s5 max_vram_mb=2104 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s5 max_vram_mb=2114 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s5 max_vram_mb=2102 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s5 max_vram_mb=2125 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s6 max_vram_mb=2110 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s6 max_vram_mb=2105 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s6 max_vram_mb=2104 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s6 max_vram_mb=2133 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s7 max_vram_mb=2106 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s7 max_vram_mb=2105 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s7 max_vram_mb=2102 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s7 max_vram_mb=2117 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s8 max_vram_mb=2126 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s8 max_vram_mb=2105 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s8 max_vram_mb=2104 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s8 max_vram_mb=2126 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s9 max_vram_mb=2104 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s9 max_vram_mb=2106 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s9 max_vram_mb=2105 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s9 max_vram_mb=2139 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s0 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s0 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s0 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s0 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s1 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s1 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s1 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s1 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s2 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s2 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s2 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s2 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s3 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s3 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s3 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s3 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s4 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s4 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s4 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s4 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s5 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s5 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s5 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s5 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s6 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s6 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s6 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s6 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s7 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s7 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s7 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s7 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s8 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s8 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s8 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s8 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s9 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s9 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s9 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s9 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s0 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s0 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s0 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s0 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s1 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s1 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s1 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s1 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s2 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s2 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s2 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s2 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s3 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s3 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s3 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s3 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s4 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s4 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s4 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s4 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s5 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s5 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s5 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s5 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s6 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s6 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s6 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s6 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s7 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s7 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s7 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s7 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s8 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s8 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s8 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s8 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s9 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s9 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s9 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s9 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s0 n_egitim=16 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s0 n_egitim=16 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s0 n_egitim=48 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s0 n_egitim=32 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s1 n_egitim=16 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s1 n_egitim=16 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s1 n_egitim=48 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s1 n_egitim=32 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s2 n_egitim=16 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s2 n_egitim=16 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s2 n_egitim=48 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s2 n_egitim=32 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s3 n_egitim=16 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s3 n_egitim=16 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s3 n_egitim=48 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s3 n_egitim=32 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s4 n_egitim=16 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s4 n_egitim=16 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s4 n_egitim=48 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s4 n_egitim=32 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s5 n_egitim=16 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s5 n_egitim=16 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s5 n_egitim=48 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s5 n_egitim=32 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s6 n_egitim=16 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s6 n_egitim=16 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s6 n_egitim=48 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s6 n_egitim=32 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s7 n_egitim=16 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s7 n_egitim=16 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s7 n_egitim=48 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s7 n_egitim=32 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s8 n_egitim=16 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s8 n_egitim=16 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s8 n_egitim=48 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s8 n_egitim=32 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s9 n_egitim=16 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s9 n_egitim=16 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s9 n_egitim=48 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s9 n_egitim=32 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s0 egitim_sure_sn=29.17 ∈ [1,333.4] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s0 egitim_sure_sn=26.94 ∈ [1,333.4] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s0 egitim_sure_sn=53.57 ∈ [1,333.4] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s0 egitim_sure_sn=124.2 ∈ [1,333.4] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s1 egitim_sure_sn=32.12 ∈ [1,333.4] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s1 egitim_sure_sn=29.9 ∈ [1,333.4] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s1 egitim_sure_sn=52.35 ∈ [1,333.4] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s1 egitim_sure_sn=103.9 ∈ [1,333.4] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s2 egitim_sure_sn=25.55 ∈ [1,333.4] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s2 egitim_sure_sn=26.05 ∈ [1,333.4] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s2 egitim_sure_sn=51.65 ∈ [1,333.4] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s2 egitim_sure_sn=109.9 ∈ [1,333.4] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s3 egitim_sure_sn=35.28 ∈ [1,333.4] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s3 egitim_sure_sn=27.16 ∈ [1,333.4] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s3 egitim_sure_sn=59.36 ∈ [1,333.4] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s3 egitim_sure_sn=116 ∈ [1,333.4] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s4 egitim_sure_sn=33.26 ∈ [1,333.4] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s4 egitim_sure_sn=35.05 ∈ [1,333.4] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s4 egitim_sure_sn=51.89 ∈ [1,333.4] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s4 egitim_sure_sn=121.8 ∈ [1,333.4] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s5 egitim_sure_sn=28.1 ∈ [1,333.4] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s5 egitim_sure_sn=32.28 ∈ [1,333.4] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s5 egitim_sure_sn=55.91 ∈ [1,333.4] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s5 egitim_sure_sn=108.8 ∈ [1,333.4] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s6 egitim_sure_sn=32.51 ∈ [1,333.4] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s6 egitim_sure_sn=23.16 ∈ [1,333.4] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s6 egitim_sure_sn=53.28 ∈ [1,333.4] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s6 egitim_sure_sn=102.2 ∈ [1,333.4] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s7 egitim_sure_sn=35.72 ∈ [1,333.4] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s7 egitim_sure_sn=22.26 ∈ [1,333.4] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s7 egitim_sure_sn=52.18 ∈ [1,333.4] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s7 egitim_sure_sn=113.9 ∈ [1,333.4] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s8 egitim_sure_sn=34.85 ∈ [1,333.4] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s8 egitim_sure_sn=21.79 ∈ [1,333.4] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s8 egitim_sure_sn=52.53 ∈ [1,333.4] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s8 egitim_sure_sn=123.1 ∈ [1,333.4] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s9 egitim_sure_sn=30.13 ∈ [1,333.4] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s9 egitim_sure_sn=28.16 ∈ [1,333.4] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s9 egitim_sure_sn=55.82 ∈ [1,333.4] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s9 egitim_sure_sn=84.28 ∈ [1,333.4] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s0 secim_sure_sn=0.174 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s0 secim_sure_sn=0.147 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s0 secim_sure_sn=0.262 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s0 secim_sure_sn=6.627 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s1 secim_sure_sn=0.169 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s1 secim_sure_sn=0.148 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s1 secim_sure_sn=0.268 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s1 secim_sure_sn=6.826 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s2 secim_sure_sn=0.164 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s2 secim_sure_sn=0.148 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s2 secim_sure_sn=0.262 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s2 secim_sure_sn=6.417 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s3 secim_sure_sn=0.167 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s3 secim_sure_sn=0.159 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s3 secim_sure_sn=0.261 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s3 secim_sure_sn=7.425 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s4 secim_sure_sn=0.162 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s4 secim_sure_sn=0.144 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s4 secim_sure_sn=0.254 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s4 secim_sure_sn=6.047 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s5 secim_sure_sn=0.166 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s5 secim_sure_sn=0.155 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s5 secim_sure_sn=0.256 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s5 secim_sure_sn=7.664 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s6 secim_sure_sn=0.171 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s6 secim_sure_sn=0.147 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s6 secim_sure_sn=0.254 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s6 secim_sure_sn=6.478 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s7 secim_sure_sn=0.26 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s7 secim_sure_sn=0.156 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s7 secim_sure_sn=0.279 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s7 secim_sure_sn=7.539 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s8 secim_sure_sn=0.162 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s8 secim_sure_sn=0.149 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s8 secim_sure_sn=0.259 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s8 secim_sure_sn=7.181 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | vekil8min_sst2/s9 secim_sure_sn=0.164 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | vekil8min_cr/s9 secim_sure_sn=0.151 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | vekil8min_trec/s9 secim_sure_sn=0.257 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | vekil8min_agnews/s9 secim_sure_sn=6.671 ∈ [0,120] |
+
+yazıldı: <WS>\sonuclar\beklenti-tur2c-v2-asama3.md

@@ -1,0 +1,114 @@
+{
+  "zaman": "2026-10-09T19:17:03",
+  "ortam": {
+    "makine": "DESKTOP-8JQSS5K",
+    "python": "3.11.9",
+    "numpy": "2.4.6",
+    "pandas": "3.0.6",
+    "sklearn": "1.9.1",
+    "cpu": "AMD64 Family 23 Model 24 Stepping 1, AuthenticAMD",
+    "OMP_NUM_THREADS": "2",
+    "CUDA_VISIBLE_DEVICES": "",
+    "rakip_kos_sha256": "71d1621b0d4fd0dbdfd1e474aa7c3cab6653008540da74d4784de0233852a0de",
+    "secim_kodu_sha256": {
+      "kmeans": "8e26e62585766f7512bbe08628f738066f9ba32de8b7d033320d5a12e5905b4e",
+      "typiclust": "f4de5469da7f35933c2545a2c67912ec58c41ffca3a4e0aceea02aa8d1ee7df5",
+      "kcenter": "14ff5ca5fc37cfaacccf8a6b24a131819f02ee3a453cb9c3437d628d787ca8e5"
+    },
+    "gomme_onbellek_sha256": {
+      "emotion": "c60da3a90ccf9b81db533e7c668e1e1403a4aeae27d025dc87eab8a359299f01",
+      "ttc4900": "888d42633ca87eb39b0eb38c530cabce31054d956c903fd12248747c50eb035a",
+      "dbpedia14": "0fab6b9c0a1c1fea2da693e100fec11b83a63737bfbcb96dfbf5b81166e60b69"
+    }
+  },
+  "sonuc": {
+    "typiclust_emotion_s0": {
+      "eslesme": true,
+      "farkli_alanlar": [],
+      "kesisim": 48,
+      "n": 48,
+      "yerel_havuz_idx_sha256": "4b9371d1747ab6bbb3290dbca872df04196ed60c62d0832e7357e027b5fd5080",
+      "setfit_havuz_idx_sha256": "4b9371d1747ab6bbb3290dbca872df04196ed60c62d0832e7357e027b5fd5080",
+      "dosya_sha_esit": false,
+      "setfit_run": "20261009-145400_typiclust_emotion_s0",
+      "yerel_sure_sn": 0.82
+    },
+    "typiclust_emotion_s7": {
+      "eslesme": true,
+      "farkli_alanlar": [],
+      "kesisim": 48,
+      "n": 48,
+      "yerel_havuz_idx_sha256": "7a610932e0205a182eae7a089eab6d3d8cbb42279ef3dd08e695d90dd2badab5",
+      "setfit_havuz_idx_sha256": "7a610932e0205a182eae7a089eab6d3d8cbb42279ef3dd08e695d90dd2badab5",
+      "dosya_sha_esit": false,
+      "setfit_run": "20261009-150518_typiclust_emotion_s7",
+      "yerel_sure_sn": 0.39
+    },
+    "kmeans_ttc4900_s0": {
+      "eslesme": true,
+      "farkli_alanlar": [],
+      "kesisim": 56,
+      "n": 56,
+      "yerel_havuz_idx_sha256": "9583bd112e5addd7f9abd0f319e530b7718f53961bbf589582886e192165fe6a",
+      "setfit_havuz_idx_sha256": "9583bd112e5addd7f9abd0f319e530b7718f53961bbf589582886e192165fe6a",
+      "dosya_sha_esit": false,
+      "setfit_run": "20261008-232916_kmeans_ttc4900_s0",
+      "yerel_sure_sn": 0.13
+    },
+    "kmeans_ttc4900_s5": {
+      "eslesme": true,
+      "farkli_alanlar": [],
+      "kesisim": 56,
+      "n": 56,
+      "yerel_havuz_idx_sha256": "5344354afe8c03da7df85974257ef02ee5b8a2dd749217f5a6055051e9f6fe20",
+      "setfit_havuz_idx_sha256": "5344354afe8c03da7df85974257ef02ee5b8a2dd749217f5a6055051e9f6fe20",
+      "dosya_sha_esit": false,
+      "setfit_run": "20261009-002953_kmeans_ttc4900_s5",
+      "yerel_sure_sn": 0.12
+    },
+    "typiclust_dbpedia14_s0": {
+      "eslesme": true,
+      "farkli_alanlar": [],
+      "kesisim": 112,
+      "n": 112,
+      "yerel_havuz_idx_sha256": "6b1988dba58eea30598ad2683957329928e974d677c329df701080054e57c02e",
+      "setfit_havuz_idx_sha256": "6b1988dba58eea30598ad2683957329928e974d677c329df701080054e57c02e",
+      "dosya_sha_esit": false,
+      "setfit_run": "20261009-152526_typiclust_dbpedia14_s0",
+      "yerel_sure_sn": 1.04
+    },
+    "kmeans_dbpedia14_s3": {
+      "eslesme": true,
+      "farkli_alanlar": [],
+      "kesisim": 112,
+      "n": 112,
+      "yerel_havuz_idx_sha256": "b01df2f4b43c26f38300a3499521dafe5d5bdc63f26f83110fc46564cd79498e",
+      "setfit_havuz_idx_sha256": "b01df2f4b43c26f38300a3499521dafe5d5bdc63f26f83110fc46564cd79498e",
+      "dosya_sha_esit": false,
+      "setfit_run": "20261008-202131_kmeans_dbpedia14_s3",
+      "yerel_sure_sn": 0.66
+    },
+    "baseline_emotion_s1": {
+      "eslesme": true,
+      "farkli_alanlar": [],
+      "kesisim": 48,
+      "n": 48,
+      "yerel_havuz_idx_sha256": "e8d13c7de0cc7d6e4e9c0ed7b519a233756ebf63114a863fdae632e41b1de27c",
+      "setfit_havuz_idx_sha256": "e8d13c7de0cc7d6e4e9c0ed7b519a233756ebf63114a863fdae632e41b1de27c",
+      "dosya_sha_esit": false,
+      "setfit_run": "20261008-003014_baseline_emotion_s1",
+      "yerel_sure_sn": 9.99
+    },
+    "kmeans_emotion_s2": {
+      "eslesme": true,
+      "farkli_alanlar": [],
+      "kesisim": 48,
+      "n": 48,
+      "yerel_havuz_idx_sha256": "924aa0e767f03c5b73e2dfd82e479bca39cfc7c9dff5478928b217b9bb4447ad",
+      "setfit_havuz_idx_sha256": "924aa0e767f03c5b73e2dfd82e479bca39cfc7c9dff5478928b217b9bb4447ad",
+      "dosya_sha_esit": false,
+      "setfit_run": "20261008-191751_kmeans_emotion_s2",
+      "yerel_sure_sn": 0.31
+    }
+  }
+}

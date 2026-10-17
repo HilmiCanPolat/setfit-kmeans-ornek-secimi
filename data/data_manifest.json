@@ -1,0 +1,878 @@
+{
+ "tarih": "2026-10-03T15:24:26+03:00",
+ "makine": "DESKTOP-8JQSS5K",
+ "os": "Windows-10-10.0.19045-SP0",
+ "python": "3.11.9",
+ "surumler": {
+  "datasets": "5.0.1",
+  "huggingface_hub": "1.33.0",
+  "pandas": "3.0.6",
+  "pyarrow": "25.0.1",
+  "sklearn": "1.9.1",
+  "numpy": "2.4.6"
+ },
+ "HF_HOME": "~\\hf17",
+ "seed": 1234,
+ "val_kurali": "min(1000, floor(0.1*n_aday))",
+ "normalizasyon": "lowercase + \\s+ -> ' ' + strip",
+ "veri": {
+  "sst2": {
+   "hf_id": "SetFit/sst2",
+   "revision": "00ea8ccb7a54b4e3780a3e51aa3f80361ff849c0",
+   "hub_last_modified": "2021-12-25 06:16:15+00:00",
+   "hub_kart_lisans": null,
+   "kaynak_repo": "stanfordnlp/sst2",
+   "kaynak_repo_sha": "8d51e7e4887a4caaa95b3fbebbf53c0490b58bbb",
+   "kaynak_kart_lisans": [
+    "unknown"
+   ],
+   "lisans_not": "SetFit/sst2 kartinda lisans beyani yok; kaynak stanfordnlp/sst2 HF karti 'unknown'. Atif: Socher vd. 2013 (EMNLP). Ticari kullanim icin acik izin yok.",
+   "ham_dosyalar": {
+    "train.jsonl": {
+     "boyut_bayt": 1071431,
+     "hub_boyut": 1071431,
+     "sha256": "7a4b1cfdd65be1dc48339404db86528bb2427e1d8772860ef838b76b8c38c4a8",
+     "git_blob_sha1": "1bcff62f9b49de0fcc6d3a333b5089560516b3d4",
+     "resmi_ref": "LFS sha256",
+     "resmi_deger": "7a4b1cfdd65be1dc48339404db86528bb2427e1d8772860ef838b76b8c38c4a8",
+     "eslesme": true
+    },
+    "dev.jsonl": {
+     "boyut_bayt": 136292,
+     "hub_boyut": 136292,
+     "sha256": "573c3ed18d96aa0a79a6e5980a544b80543317a319f18bd4f1660c16b2f6b939",
+     "git_blob_sha1": "d9a45fa24ce7084be19ce672f38dea3a4826374a",
+     "resmi_ref": "LFS sha256",
+     "resmi_deger": "573c3ed18d96aa0a79a6e5980a544b80543317a319f18bd4f1660c16b2f6b939",
+     "eslesme": true
+    },
+    "test.jsonl": {
+     "boyut_bayt": 281037,
+     "hub_boyut": 281037,
+     "sha256": "08c1dbec23b2a6f5752158463da7e31b4376cb51997ef63a95abd75f0a29f67e",
+     "git_blob_sha1": "53b4f55917836113ce01748612087f01fd7453b1",
+     "resmi_ref": "LFS sha256",
+     "resmi_deger": "08c1dbec23b2a6f5752158463da7e31b4376cb51997ef63a95abd75f0a29f67e",
+     "eslesme": true
+    }
+   },
+   "etiket_tutarsizligi": {},
+   "etiket_adlari": {
+    "0": "negative",
+    "1": "positive"
+   },
+   "ham_satir": {
+    "train": 6920,
+    "validation": 872,
+    "test": 1821
+   },
+   "bos_metin": {
+    "train": 0,
+    "validation": 0,
+    "test": 0
+   },
+   "sizinti_ham": {
+    "train_kesisim_test": {
+     "satir": 3,
+     "benzersiz": 2
+    },
+    "train_kesisim_test_gevsek": {
+     "satir": 3,
+     "benzersiz": 2
+    },
+    "train_kesisim_val": {
+     "satir": 0,
+     "benzersiz": 0
+    },
+    "val_kesisim_test": {
+     "satir": 0,
+     "benzersiz": 0
+    },
+    "train_ic_yinelenen_satir": 9,
+    "train_ic_etiket_catismali_metin": 0,
+    "validation_ic_yinelenen_satir": 0,
+    "validation_ic_etiket_catismali_metin": 0,
+    "test_ic_yinelenen_satir": 0,
+    "test_ic_etiket_catismali_metin": 0,
+    "train_test_ayni_metin_farkli_etiket": 0
+   },
+   "sizinti_son": {
+    "havuz_kesisim_test": 0,
+    "havuz_kesisim_val": 0,
+    "val_kesisim_test": 0,
+    "havuz_ic_yinelenen": 0,
+    "val_ic_yinelenen": 0,
+    "test_ic_yinelenen_dokunulmadi": 0,
+    "gevsek_havuz_kesisim_test_bilgi": 0
+   },
+   "cikarilan_sayilar": {
+    "train_ici_yinelenen": 9,
+    "test_ile_cakisan": 2,
+    "val_test_ile_cakisan_val_idx": 0,
+    "val_ile_cakisan": 0
+   },
+   "dosyalar": {
+    "pool": {
+     "dosya": "data/sst2/pool.parquet",
+     "satir": 6909,
+     "sha256": "9438d9b4e1e259e8e188972296dbb664415fdb3146c374ec39d49c7e8ef2f403",
+     "icerik_sha256": "82743ceae212181d736bfb927365a4d257aa9362d8841adb63253e84ce2e80c2",
+     "boyut_bayt": 502890
+    },
+    "val": {
+     "dosya": "data/sst2/val.parquet",
+     "satir": 872,
+     "sha256": "45c78c582dadf0784cdc2df5480b9a124ab7693e883f51564fde71b2442e0f40",
+     "icerik_sha256": "ecff64a246f7527d9222f044a6b704a0f1480df8bd1335467356c80a93549a0c",
+     "boyut_bayt": 66641
+    },
+    "test": {
+     "dosya": "data/sst2/test.parquet",
+     "satir": 1821,
+     "sha256": "3eae519bde810a7b59161748dc31dc1ed485ac9fee735091526371734b5e3606",
+     "icerik_sha256": "899e95cf02d91ad0577f133dc68567edfa994bfb18c72cfd9dd4a08e6aae11b6",
+     "boyut_bayt": 133189
+    }
+   },
+   "dagilim": {
+    "pool": {
+     "sinif": {
+      "0": {
+       "ad": "negative",
+       "n": 3304
+      },
+      "1": {
+       "ad": "positive",
+       "n": 3605
+      }
+     },
+     "dengesizlik_orani_max_min": 1.091,
+     "uzunluk": {
+      "kelime_ort": 19.32,
+      "kelime_medyan": 19.0,
+      "kelime_p95": 36.0,
+      "kelime_min": 2,
+      "kelime_max": 52,
+      "karakter_ort": 103.87,
+      "karakter_max": 283
+     }
+    },
+    "val": {
+     "sinif": {
+      "0": {
+       "ad": "negative",
+       "n": 428
+      },
+      "1": {
+       "ad": "positive",
+       "n": 444
+      }
+     },
+     "dengesizlik_orani_max_min": 1.037,
+     "uzunluk": {
+      "kelime_ort": 19.55,
+      "kelime_medyan": 19.0,
+      "kelime_p95": 34.44999999999993,
+      "kelime_min": 2,
+      "kelime_max": 47,
+      "karakter_ort": 105.25,
+      "karakter_max": 252
+     }
+    },
+    "test": {
+     "sinif": {
+      "0": {
+       "ad": "negative",
+       "n": 912
+      },
+      "1": {
+       "ad": "positive",
+       "n": 909
+      }
+     },
+     "dengesizlik_orani_max_min": 1.003,
+     "uzunluk": {
+      "kelime_ort": 19.23,
+      "kelime_medyan": 18.0,
+      "kelime_p95": 35.0,
+      "kelime_min": 2,
+      "kelime_max": 56,
+      "karakter_ort": 103.29,
+      "karakter_max": 256
+     }
+    }
+   },
+   "val_kaynagi": "resmi (dev.jsonl); test ile cakisan val satirlari cikarildi",
+   "splits_json_sha256": "9f011c768cdab85dab3c8fbb38d777d992fe558660e001b0d200e3f187861cb4",
+   "literatur_uyum": {
+    "kaynak": "Socher vd. 2013 (SST, cumle duzeyi ikili; SentEval/SetFit surumu)",
+    "train": {
+     "literatur": 6920,
+     "hf_ham": 6920,
+     "fark": 0
+    },
+    "validation": {
+     "literatur": 872,
+     "hf_ham": 872,
+     "fark": 0
+    },
+    "test": {
+     "literatur": 1821,
+     "hf_ham": 1821,
+     "fark": 0
+    },
+    "sinif_sayisi": {
+     "literatur": 2,
+     "olculen": 2
+    }
+   }
+  },
+  "cr": {
+   "hf_id": "SetFit/CR",
+   "revision": "01e427e689e9d3a9097f85eab7a91ce937cf5f98",
+   "hub_last_modified": "2022-06-21 09:04:33+00:00",
+   "hub_kart_lisans": null,
+   "lisans_not": "SetFit/CR kartinda lisans beyani yok; orijinal veri Hu & Liu 2004 (KDD) -- acik lisans bulunamadi. Atif zorunlu kabul edilir. Ticari kullanim icin acik izin yok.",
+   "ham_dosyalar": {
+    "train.jsonl": {
+     "boyut_bayt": 493095,
+     "hub_boyut": 493095,
+     "sha256": "d3dd784ef9d13e296439b7ccbabee5eb52590805fe3dd2a2ae24d265c0acd080",
+     "git_blob_sha1": "4ea0b7ac9037d7990eb40492994e24f4a6e8124d",
+     "resmi_ref": "git blob sha1",
+     "resmi_deger": "4ea0b7ac9037d7990eb40492994e24f4a6e8124d",
+     "eslesme": true
+    },
+    "test.jsonl": {
+     "boyut_bayt": 52095,
+     "hub_boyut": 52095,
+     "sha256": "d50ecbeafbb9f29bdb7fb36c1d5a3583680949cd94b6897ce2a631289e91908b",
+     "git_blob_sha1": "2f440fea2fd9012f556598e60d280bc24325d59f",
+     "resmi_ref": "git blob sha1",
+     "resmi_deger": "2f440fea2fd9012f556598e60d280bc24325d59f",
+     "eslesme": true
+    }
+   },
+   "etiket_tutarsizligi": {},
+   "etiket_adlari": {
+    "0": "negative",
+    "1": "positive"
+   },
+   "ham_satir": {
+    "train": 3394,
+    "test": 376
+   },
+   "bos_metin": {
+    "train": 0,
+    "test": 0
+   },
+   "sizinti_ham": {
+    "train_kesisim_test": {
+     "satir": 0,
+     "benzersiz": 0
+    },
+    "train_kesisim_test_gevsek": {
+     "satir": 1,
+     "benzersiz": 1
+    },
+    "train_ic_yinelenen_satir": 5,
+    "train_ic_etiket_catismali_metin": 0,
+    "test_ic_yinelenen_satir": 0,
+    "test_ic_etiket_catismali_metin": 0,
+    "train_test_ayni_metin_farkli_etiket": 0
+   },
+   "sizinti_son": {
+    "havuz_kesisim_test": 0,
+    "havuz_kesisim_val": 0,
+    "val_kesisim_test": 0,
+    "havuz_ic_yinelenen": 0,
+    "val_ic_yinelenen": 0,
+    "test_ic_yinelenen_dokunulmadi": 0,
+    "gevsek_havuz_kesisim_test_bilgi": 1
+   },
+   "cikarilan_sayilar": {
+    "train_ici_yinelenen": 5,
+    "test_ile_cakisan": 0,
+    "val_ile_cakisan": 0
+   },
+   "dosyalar": {
+    "pool": {
+     "dosya": "data/cr/pool.parquet",
+     "satir": 3051,
+     "sha256": "8d6f9ed973f2179b105d874a78367212e2182f576163b486c46e3af0d5b9e25e",
+     "icerik_sha256": "61039e4ee6ddfd3376fbfc27dd1b7ca1df279668170644e82b7429e5b4c1f1c4",
+     "boyut_bayt": 187361
+    },
+    "val": {
+     "dosya": "data/cr/val.parquet",
+     "satir": 338,
+     "sha256": "d3fca7fd6489d5ddf76d989693f8bf621d442e82d5b94d3906b4863acfd7b957",
+     "icerik_sha256": "288e39fa0bf304c4b537818bbdd8015ff18c610724eea8ac76636a0c6480b568",
+     "boyut_bayt": 23210
+    },
+    "test": {
+     "dosya": "data/cr/test.parquet",
+     "satir": 376,
+     "sha256": "ff5bd3745d2257f318815fc59bb925d3ff9ec19ec1c1e2f3ba7918237534e7e2",
+     "icerik_sha256": "234082846ce128a792cb9d89ede04440b2483957aea067bf6f7454bbd21496d3",
+     "boyut_bayt": 23983
+    }
+   },
+   "dagilim": {
+    "pool": {
+     "sinif": {
+      "0": {
+       "ad": "negative",
+       "n": 1106
+      },
+      "1": {
+       "ad": "positive",
+       "n": 1945
+      }
+     },
+     "dengesizlik_orani_max_min": 1.759,
+     "uzunluk": {
+      "kelime_ort": 19.31,
+      "kelime_medyan": 17.0,
+      "kelime_p95": 42.0,
+      "kelime_min": 1,
+      "kelime_max": 105,
+      "karakter_ort": 94.37,
+      "karakter_max": 533
+     }
+    },
+    "val": {
+     "sinif": {
+      "0": {
+       "ad": "negative",
+       "n": 123
+      },
+      "1": {
+       "ad": "positive",
+       "n": 215
+      }
+     },
+     "dengesizlik_orani_max_min": 1.748,
+     "uzunluk": {
+      "kelime_ort": 19.4,
+      "kelime_medyan": 17.0,
+      "kelime_p95": 42.299999999999955,
+      "kelime_min": 2,
+      "kelime_max": 83,
+      "karakter_ort": 94.25,
+      "karakter_max": 410
+     }
+    },
+    "test": {
+     "sinif": {
+      "0": {
+       "ad": "negative",
+       "n": 136
+      },
+      "1": {
+       "ad": "positive",
+       "n": 240
+      }
+     },
+     "dengesizlik_orani_max_min": 1.765,
+     "uzunluk": {
+      "kelime_ort": 17.5,
+      "kelime_medyan": 15.0,
+      "kelime_p95": 35.0,
+      "kelime_min": 2,
+      "kelime_max": 95,
+      "karakter_ort": 87.55,
+      "karakter_max": 496
+     }
+    }
+   },
+   "val_kaynagi": "train'den sinif-katmanli ayrildi: seed=1234, n_val=min(1000, floor(0.1*3389))=338 (aday = tekil + testle cakismayan train)",
+   "splits_json_sha256": "58c63b2a18c9182f22231db85bec5e870faa1ec4e74481c0662c449883f80998",
+   "literatur_uyum": {
+    "kaynak": "Hu & Liu 2004 (KDD); SentEval CR toplam 3775 cumle, resmi bolunme yok",
+    "toplam": {
+     "literatur": 3775,
+     "hf_ham": 3770,
+     "fark": -5
+    },
+    "sinif_sayisi": {
+     "literatur": 2,
+     "olculen": 2
+    }
+   }
+  },
+  "trec": {
+   "hf_id": "SetFit/TREC-QC",
+   "revision": "0a34640b3cac3affef6f0abdfb81e3d0ecffcf92",
+   "hub_last_modified": "2022-01-15 22:42:56+00:00",
+   "hub_kart_lisans": null,
+   "kaynak_repo": "CogComp/trec",
+   "kaynak_repo_sha": "eb1e45c1ba990fecca7cf84b67ce845edbcf49bf",
+   "kaynak_kart_lisans": [
+    "unknown"
+   ],
+   "lisans_not": "SetFit/TREC-QC kartinda lisans beyani yok; CogComp/trec HF karti 'unknown'. Atif: Li & Roth 2002. Ticari kullanim icin acik izin yok.",
+   "ham_dosyalar": {
+    "train.jsonl": {
+     "boyut_bayt": 1272405,
+     "hub_boyut": 1272405,
+     "sha256": "2ccf359da160a8e461c4d85cc4b20aafe5defc3175489fc4f93e9ede20f0f215",
+     "git_blob_sha1": "ec1ccaceccfd9d2e19c82f7be83a1595406bbbe0",
+     "resmi_ref": "LFS sha256",
+     "resmi_deger": "2ccf359da160a8e461c4d85cc4b20aafe5defc3175489fc4f93e9ede20f0f215",
+     "eslesme": true
+    },
+    "test.jsonl": {
+     "boyut_bayt": 109385,
+     "hub_boyut": 109385,
+     "sha256": "fafc3f4576ccfb08a8d8e95a3a93041ebf61deaa8a020e26963617f171bdc6e6",
+     "git_blob_sha1": "d4e6cd57c5e291bd12ef9ae3adc4a406bfef8c0a",
+     "resmi_ref": "LFS sha256",
+     "resmi_deger": "fafc3f4576ccfb08a8d8e95a3a93041ebf61deaa8a020e26963617f171bdc6e6",
+     "eslesme": true
+    }
+   },
+   "etiket_tutarsizligi": {},
+   "etiket_adlari": {
+    "0": "description and abstract concepts",
+    "1": "entities",
+    "2": "abbreviation",
+    "3": "human beings",
+    "4": "numeric values",
+    "5": "locations"
+   },
+   "ham_satir": {
+    "train": 5452,
+    "test": 500
+   },
+   "bos_metin": {
+    "train": 0,
+    "test": 0
+   },
+   "sizinti_ham": {
+    "train_kesisim_test": {
+     "satir": 11,
+     "benzersiz": 11
+    },
+    "train_kesisim_test_gevsek": {
+     "satir": 11,
+     "benzersiz": 11
+    },
+    "train_ic_yinelenen_satir": 72,
+    "train_ic_etiket_catismali_metin": 0,
+    "test_ic_yinelenen_satir": 0,
+    "test_ic_etiket_catismali_metin": 0,
+    "train_test_ayni_metin_farkli_etiket": 1
+   },
+   "sizinti_son": {
+    "havuz_kesisim_test": 0,
+    "havuz_kesisim_val": 0,
+    "val_kesisim_test": 0,
+    "havuz_ic_yinelenen": 0,
+    "val_ic_yinelenen": 0,
+    "test_ic_yinelenen_dokunulmadi": 0,
+    "gevsek_havuz_kesisim_test_bilgi": 0
+   },
+   "cikarilan_sayilar": {
+    "train_ici_yinelenen": 72,
+    "test_ile_cakisan": 11,
+    "val_ile_cakisan": 0
+   },
+   "dosyalar": {
+    "pool": {
+     "dosya": "data/trec/pool.parquet",
+     "satir": 4833,
+     "sha256": "2bc7d391c9f8e04e4fc2276fbf9a9b8fa5c78c31ed105e8f2c60d751c2adc8ac",
+     "icerik_sha256": "a96f37411f9bcf5854b76ed2a6fc3584113ad77b71dcc94f7d8e94dcb11b54d1",
+     "boyut_bayt": 176277
+    },
+    "val": {
+     "dosya": "data/trec/val.parquet",
+     "satir": 536,
+     "sha256": "e47d3caaa6086fcb50d7dfee6a25bb981add98b61568bc259ad5eb658405db81",
+     "icerik_sha256": "9ed975220e2933cf97b17f1e8c91143719dfe3349d7d7e65dae6426a28b25615",
+     "boyut_bayt": 22180
+    },
+    "test": {
+     "dosya": "data/trec/test.parquet",
+     "satir": 500,
+     "sha256": "71491be57704940f1a0f309f8727ef684f6a5c2044b6898b1bde3879bac45a97",
+     "icerik_sha256": "3fd4448cca441c216805c0bdd8954f1c89de909db01953b64196b86a3262f03a",
+     "boyut_bayt": 14541
+    }
+   },
+   "dagilim": {
+    "pool": {
+     "sinif": {
+      "0": {
+       "ad": "description and abstract concepts",
+       "n": 1031
+      },
+      "1": {
+       "ad": "entities",
+       "n": 1121
+      },
+      "2": {
+       "ad": "abbreviation",
+       "n": 76
+      },
+      "3": {
+       "ad": "human beings",
+       "n": 1094
+      },
+      "4": {
+       "ad": "numeric values",
+       "n": 770
+      },
+      "5": {
+       "ad": "locations",
+       "n": 741
+      }
+     },
+     "dengesizlik_orani_max_min": 14.75,
+     "uzunluk": {
+      "kelime_ort": 10.23,
+      "kelime_medyan": 10.0,
+      "kelime_p95": 17.0,
+      "kelime_min": 3,
+      "kelime_max": 37,
+      "karakter_ort": 50.76,
+      "karakter_max": 196
+     }
+    },
+    "val": {
+     "sinif": {
+      "0": {
+       "ad": "description and abstract concepts",
+       "n": 115
+      },
+      "1": {
+       "ad": "entities",
+       "n": 124
+      },
+      "2": {
+       "ad": "abbreviation",
+       "n": 8
+      },
+      "3": {
+       "ad": "human beings",
+       "n": 121
+      },
+      "4": {
+       "ad": "numeric values",
+       "n": 86
+      },
+      "5": {
+       "ad": "locations",
+       "n": 82
+      }
+     },
+     "dengesizlik_orani_max_min": 15.5,
+     "uzunluk": {
+      "kelime_ort": 10.15,
+      "kelime_medyan": 10.0,
+      "kelime_p95": 18.0,
+      "kelime_min": 4,
+      "kelime_max": 27,
+      "karakter_ort": 50.42,
+      "karakter_max": 138
+     }
+    },
+    "test": {
+     "sinif": {
+      "0": {
+       "ad": "description and abstract concepts",
+       "n": 138
+      },
+      "1": {
+       "ad": "entities",
+       "n": 94
+      },
+      "2": {
+       "ad": "abbreviation",
+       "n": 9
+      },
+      "3": {
+       "ad": "human beings",
+       "n": 65
+      },
+      "4": {
+       "ad": "numeric values",
+       "n": 113
+      },
+      "5": {
+       "ad": "locations",
+       "n": 81
+      }
+     },
+     "dengesizlik_orani_max_min": 15.333,
+     "uzunluk": {
+      "kelime_ort": 7.52,
+      "kelime_medyan": 7.0,
+      "kelime_p95": 13.0,
+      "kelime_min": 4,
+      "kelime_max": 17,
+      "karakter_ort": 35.96,
+      "karakter_max": 91
+     }
+    }
+   },
+   "val_kaynagi": "train'den sinif-katmanli ayrildi: seed=1234, n_val=min(1000, floor(0.1*5369))=536 (aday = tekil + testle cakismayan train)",
+   "splits_json_sha256": "bd3f12b69351cc0c7d6f26ebaca3d52f9ab4ff4d5065ced6b2b099f1ce960104",
+   "literatur_uyum": {
+    "kaynak": "Li & Roth 2002 (COLING), TREC-6 kaba etiket",
+    "train": {
+     "literatur": 5452,
+     "hf_ham": 5452,
+     "fark": 0
+    },
+    "test": {
+     "literatur": 500,
+     "hf_ham": 500,
+     "fark": 0
+    },
+    "sinif_sayisi": {
+     "literatur": 6,
+     "olculen": 6
+    }
+   }
+  },
+  "agnews": {
+   "hf_id": "SetFit/ag_news",
+   "revision": "ca5ba619eb034211db5f70932b6702efd21e7c73",
+   "hub_last_modified": "2022-01-19 21:21:07+00:00",
+   "hub_kart_lisans": null,
+   "kaynak_repo": "fancyzhx/ag_news",
+   "kaynak_repo_sha": "eb185aade064a813bc0b7f42de02595523103ca4",
+   "kaynak_kart_lisans": [
+    "unknown"
+   ],
+   "lisans_not": "SetFit/ag_news kartinda lisans beyani yok; fancyzhx/ag_news karti 'unknown' ve ozet: 'provided by the academic comunity for research purposes ... and any other non-commercial activity' -> yalniz arastirma/ticari olmayan kullanim. Atif: Zhang vd. 2015; AG corpus (Gulli).",
+   "ham_dosyalar": {
+    "train.jsonl": {
+     "boyut_bayt": 33838305,
+     "hub_boyut": 33838305,
+     "sha256": "ea432c816ef5219d8bd1e049d63f5e05ad76b35e5efd15420d48a96f15ddaa94",
+     "git_blob_sha1": "8aee7294775ca0bf584cf0d28db466cd22775212",
+     "resmi_ref": "LFS sha256",
+     "resmi_deger": "ea432c816ef5219d8bd1e049d63f5e05ad76b35e5efd15420d48a96f15ddaa94",
+     "eslesme": true
+    },
+    "test.jsonl": {
+     "boyut_bayt": 2133843,
+     "hub_boyut": 2133843,
+     "sha256": "68290dee715edcb5a28ff1f3fc933ea7649fb0f01263af94411cfec255c55284",
+     "git_blob_sha1": "c022d292b34d9823c1ebdb6d9f382cfd90627ade",
+     "resmi_ref": "LFS sha256",
+     "resmi_deger": "68290dee715edcb5a28ff1f3fc933ea7649fb0f01263af94411cfec255c55284",
+     "eslesme": true
+    }
+   },
+   "etiket_tutarsizligi": {},
+   "etiket_adlari": {
+    "0": "World",
+    "1": "Sports",
+    "2": "Business",
+    "3": "Sci/Tech"
+   },
+   "ham_satir": {
+    "train": 120000,
+    "test": 7600
+   },
+   "bos_metin": {
+    "train": 0,
+    "test": 0
+   },
+   "sizinti_ham": {
+    "train_kesisim_test": {
+     "satir": 10,
+     "benzersiz": 10
+    },
+    "train_kesisim_test_gevsek": {
+     "satir": 19,
+     "benzersiz": 19
+    },
+    "train_ic_yinelenen_satir": 151,
+    "train_ic_etiket_catismali_metin": 22,
+    "test_ic_yinelenen_satir": 0,
+    "test_ic_etiket_catismali_metin": 0,
+    "train_test_ayni_metin_farkli_etiket": 0
+   },
+   "sizinti_son": {
+    "havuz_kesisim_test": 0,
+    "havuz_kesisim_val": 0,
+    "val_kesisim_test": 0,
+    "havuz_ic_yinelenen": 0,
+    "val_ic_yinelenen": 0,
+    "test_ic_yinelenen_dokunulmadi": 0,
+    "gevsek_havuz_kesisim_test_bilgi": 9
+   },
+   "cikarilan_sayilar": {
+    "train_ici_yinelenen": 151,
+    "test_ile_cakisan": 10,
+    "val_ile_cakisan": 0
+   },
+   "dosyalar": {
+    "pool": {
+     "dosya": "data/agnews/pool.parquet",
+     "satir": 118839,
+     "sha256": "c2624a6b8334fa714d5e4835f35f0c2a58138fa5243a3add88672cd97fe3ad10",
+     "icerik_sha256": "af7c8148a1b05d4df081d275ebdc24ba2f0914cf8cec7c0bdb0bae89b0256df2",
+     "boyut_bayt": 17663764
+    },
+    "val": {
+     "dosya": "data/agnews/val.parquet",
+     "satir": 1000,
+     "sha256": "fcae443fa71cb39dd4c540d0a20bb8efd2225c44a93c8a6699cc3e98c60933eb",
+     "icerik_sha256": "56f1fc69e66e7e2644931f3cf8f9d7909d459dc4f2515dc50af76cb7bad43c99",
+     "boyut_bayt": 162644
+    },
+    "test": {
+     "dosya": "data/agnews/test.parquet",
+     "satir": 7600,
+     "sha256": "936a969ac67242befe245e022612b03d9d2814f7999a70d1d8f1260ee7239786",
+     "icerik_sha256": "8e15073022edc0b748e5720f5ad6026817b5734ab18475aa2887c95aeae499ad",
+     "boyut_bayt": 1199733
+    }
+   },
+   "dagilim": {
+    "pool": {
+     "sinif": {
+      "0": {
+       "ad": "World",
+       "n": 29731
+      },
+      "1": {
+       "ad": "Sports",
+       "n": 29724
+      },
+      "2": {
+       "ad": "Business",
+       "n": 29715
+      },
+      "3": {
+       "ad": "Sci/Tech",
+       "n": 29669
+      }
+     },
+     "dengesizlik_orani_max_min": 1.002,
+     "uzunluk": {
+      "kelime_ort": 37.85,
+      "kelime_medyan": 37.0,
+      "kelime_p95": 53.0,
+      "kelime_min": 8,
+      "kelime_max": 177,
+      "karakter_ort": 236.5,
+      "karakter_max": 1012
+     }
+    },
+    "val": {
+     "sinif": {
+      "0": {
+       "ad": "World",
+       "n": 250
+      },
+      "1": {
+       "ad": "Sports",
+       "n": 250
+      },
+      "2": {
+       "ad": "Business",
+       "n": 250
+      },
+      "3": {
+       "ad": "Sci/Tech",
+       "n": 250
+      }
+     },
+     "dengesizlik_orani_max_min": 1.0,
+     "uzunluk": {
+      "kelime_ort": 37.61,
+      "kelime_medyan": 37.0,
+      "kelime_p95": 54.0,
+      "kelime_min": 9,
+      "kelime_max": 133,
+      "karakter_ort": 234.1,
+      "karakter_max": 827
+     }
+    },
+    "test": {
+     "sinif": {
+      "0": {
+       "ad": "World",
+       "n": 1900
+      },
+      "1": {
+       "ad": "Sports",
+       "n": 1900
+      },
+      "2": {
+       "ad": "Business",
+       "n": 1900
+      },
+      "3": {
+       "ad": "Sci/Tech",
+       "n": 1900
+      }
+     },
+     "dengesizlik_orani_max_min": 1.0,
+     "uzunluk": {
+      "kelime_ort": 37.72,
+      "kelime_medyan": 37.0,
+      "kelime_p95": 52.0,
+      "kelime_min": 11,
+      "kelime_max": 137,
+      "karakter_ort": 235.3,
+      "karakter_max": 892
+     }
+    }
+   },
+   "val_kaynagi": "train'den sinif-katmanli ayrildi: seed=1234, n_val=min(1000, floor(0.1*119839))=1000 (aday = tekil + testle cakismayan train)",
+   "splits_json_sha256": "290ceb3d6479a77fd0e81a1bc1897c573bc3d3c78ae75ff598f8c57b3b90eb82",
+   "literatur_uyum": {
+    "kaynak": "Zhang vd. 2015 (NeurIPS), AG News",
+    "train": {
+     "literatur": 120000,
+     "hf_ham": 120000,
+     "fark": 0
+    },
+    "test": {
+     "literatur": 7600,
+     "hf_ham": 7600,
+     "fark": 0
+    },
+    "sinif_sayisi": {
+     "literatur": 4,
+     "olculen": 4
+    }
+   }
+  }
+ },
+ "hf_onbellek": {
+  "yol": "~\\hf17",
+  "dosya": 76,
+  "bayt": 513858396,
+  "alt": {
+   "hub": {
+    "dosya": 46,
+    "bayt": 478065961
+   },
+   "datasets": {
+    "dosya": 13,
+    "bayt": 35574611
+   },
+   "modules": {
+    "dosya": 12,
+    "bayt": 9828
+   },
+   "xet": {
+    "dosya": 2,
+    "bayt": 197867
+   }
+  }
+ },
+ "ws_data": {
+  "dosya": 18,
+  "bayt": 21206629
+ }
+}

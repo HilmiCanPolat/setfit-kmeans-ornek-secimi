@@ -1,0 +1,185 @@
+{
+ "_aciklama": "Tur 3 seçim denetimi (eğitimsiz; GPU gerekmez — CUDA_VISIBLE_DEVICES=\"\" ile CPU'da koşulur,\nAG News'te yalnız birkaç önbellek dışı örnek CPU'da anında gömülür).\n\n(R) Regresyon (kod değişikliği kmeans/secim.py'de): kmeans s0–19, kmeansrast s10–19 (CR/TREC/AG), temiz10 s0–9,\n    vekil8 s0–9, rastgele s0–19 → koşumların secim.json havuz_idx'i ile BİREBİR.\nH07 temiz10 s10–19 (4 veri): 8/sınıf, tekrarsız, ∩val=∩test=∅, seed'ler farklı küme, ebeveyn_havuz_idx = K0 aynı seed,\n    değişen konumlar = işaretli konumlar.\nH09 belirsiz4 s10–19 (4 veri): + her sınıfta ilk 4 konum = K0 aynı seed; BT seçimleri ∉ B; BT seçimleri bağımsız\n    yeniden hesapta sınıfın en küçük 4 BT'si; işaretli oranı (temiz10 τ_c; mekanizma tanısı).\nH08 kmeanstemiz s10–19 (4 veri): + (0c) küme boyları = kmeans koşumu tani, işaretsiz konumlar kmeans ile aynı,\n    değişen = işaretli (− yedeksiz), yeni üye aynı kümede ve işaretsiz; işaret=0 seed'lerde kmeans ile birebir;\n    ön-tanı: işaret oranı, değişen seed'ler.\nH10 tipik8 s10–19 (CR/TREC/AG): + alt örneklem = aynı seed kmeans alt örneklemi (alt_hash), seçilen = alt örneklem\n    merkezine en yakın 8; ikili Jaccard, kmeans ile aynı seed kesişimi; iki seed birebir aynı küme yok (R5).\nKullanım: CUDA_VISIBLE_DEVICES= python denetim_tur3.py [veri ...] → denetim/secim_denetimi_tur3_<veri>.json\nVal/test YALNIZ kesişim denetimi için okunur (seçimde kullanılmaz).",
+ "trec": {
+  "R_rastgele": {
+   "s0_9_vs_baseline": {
+    "birebir": true,
+    "karsilastirilan": 10,
+    "koşum_kaydi_eksik_seed": []
+   },
+   "s10_19_vs_K0": {
+    "birebir": true,
+    "karsilastirilan": 10,
+    "koşum_kaydi_eksik_seed": []
+   }
+  },
+  "R_kmeans_s0_19": {
+   "birebir": true,
+   "karsilastirilan": 20,
+   "koşum_kaydi_eksik_seed": []
+  },
+  "R_kmeansrast_s10_19": {
+   "birebir": true,
+   "karsilastirilan": 10,
+   "koşum_kaydi_eksik_seed": []
+  },
+  "R_vekil8_s0_9": {
+   "birebir": true,
+   "karsilastirilan": 10,
+   "koşum_kaydi_eksik_seed": []
+  },
+  "R_temiz10_s0_9": {
+   "birebir": true,
+   "karsilastirilan": 10,
+   "koşum_kaydi_eksik_seed": []
+  },
+  "H07_temiz10_s10_19": {
+   "sinif_basina_8_tekrarsiz": true,
+   "secilen_kesisim_val_toplam": 0,
+   "secilen_kesisim_test_toplam": 0,
+   "farkli_seed_farkli_kume": true,
+   "jaccard_ikili_ort": 0.0179,
+   "secim_sure_sn_maks": 0.05,
+   "ebeveyn_K0_ile_ayni": true,
+   "degisen_eq_isaretli": true,
+   "n_isaretli": [
+    7,
+    5,
+    3,
+    1,
+    4,
+    5,
+    11,
+    10,
+    12,
+    5
+   ],
+   "isaretli0_seedler_K0_ile_birebir": true,
+   "anlik_gomulen_toplam": 0
+  },
+  "H09_belirsiz4_s10_19": {
+   "sinif_basina_8_tekrarsiz": true,
+   "secilen_kesisim_val_toplam": 0,
+   "secilen_kesisim_test_toplam": 0,
+   "farkli_seed_farkli_kume": true,
+   "jaccard_ikili_ort": 0.0161,
+   "secim_sure_sn_maks": 0.064,
+   "onyukleme_K0_ile_ayni": true,
+   "bt_secimleri_B_disinda": true,
+   "bt_en_kucuk4_bagimsiz_hesapla_ayni": true,
+   "bt_isaretli_orani_ort": 0.2542,
+   "bt_isaretli_orani": [
+    0.25,
+    0.292,
+    0.5,
+    0.25,
+    0.25,
+    0.125,
+    0.292,
+    0.208,
+    0.167,
+    0.208
+   ],
+   "lr_R_dogruluk": [
+    0.476598,
+    0.49498,
+    0.509054,
+    0.549925,
+    0.475327,
+    0.523355,
+    0.467539,
+    0.485183,
+    0.452944,
+    0.500753
+   ],
+   "jaccard_vs_K0_ort": 0.3352,
+   "anlik_gomulen_toplam": 0
+  },
+  "H08_kmeanstemiz_s10_19": {
+   "sinif_basina_8_tekrarsiz": true,
+   "secilen_kesisim_val_toplam": 0,
+   "secilen_kesisim_test_toplam": 0,
+   "farkli_seed_farkli_kume": true,
+   "jaccard_ikili_ort": 0.0736,
+   "secim_sure_sn_maks": 0.373,
+   "kume_boylari_ve_ebeveyn_kmeans_ile_ayni": true,
+   "isaretsiz_konumlar_kmeans_ile_ayni": true,
+   "degisen_eq_isaretli_eksi_yedeksiz": true,
+   "yeni_uye_ayni_kumede_isaretsiz": true,
+   "isaretli0_seedler_kmeans_ile_birebir": true,
+   "n_isaretli": [
+    6,
+    6,
+    8,
+    4,
+    5,
+    6,
+    5,
+    5,
+    4,
+    4
+   ],
+   "n_degisen": [
+    6,
+    5,
+    8,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4
+   ],
+   "yedeksiz_toplam": 7,
+   "isaret_orani_ort": 0.1104,
+   "degisen_seedler": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ],
+   "kmeansten_farkli_kume": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "H10_tipik8_s10_19": {
+   "sinif_basina_8_tekrarsiz": true,
+   "secilen_kesisim_val_toplam": 0,
+   "secilen_kesisim_test_toplam": 0,
+   "farkli_seed_farkli_kume": true,
+   "jaccard_ikili_ort": 0.2483,
+   "secim_sure_sn_maks": 0.018,
+   "alt_orneklem_kmeans_ile_ayni": true,
+   "secilen_alt_merkezine_en_yakin8": true,
+   "kmeans_ayni_seed_kesisim": [
+    7,
+    8,
+    11,
+    10,
+    8,
+    12,
+    10,
+    6,
+    5,
+    11
+   ],
+   "R5_birebir_ayni_seed_cifti": []
+  }
+ }
+}

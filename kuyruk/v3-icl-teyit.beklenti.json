@@ -1,0 +1,29 @@
+{
+  "kart": "hipotezler/H24.md",
+  "olusturma": "2026-10-12T23:12:43",
+  "metrik": "val_accuracy",
+  "yon": "max",
+  "kuyruk": "v3-icl-teyit",
+  "not": "kart (0e) A+ determinizm: icl_kmeans_emotion s3 + icl_baseline_ttc4900 s7 aynı oturumda yeniden; teyit.py val tahmin uyuşması ≥ 0.995 (aksi İNCELE, rc=3). Ayrı kuyruk: asılla birebir aynı değer beklendiği için ana kuyruğun kollar_farkli kuralını tetiklemesin.",
+  "asama": {
+    "3": {
+      "aciklama": "teyit koşumları",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 2
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "tek_degisken_yerel_ok",
+          "alt": 1.0,
+          "ust": 1.0,
+          "kaynak": "kart (0c): önek/etiket dizisi/demo havuz_idx/şablon sha = yerel ön-hesap (beklenen_onek.json)"
+        }
+      ]
+    }
+  }
+}

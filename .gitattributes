@@ -1,0 +1,2 @@
+# store every file byte-for-byte (SHA-256 pins in PREREG_MANIFEST.tsv and in scripts depend on exact bytes)
+* -text

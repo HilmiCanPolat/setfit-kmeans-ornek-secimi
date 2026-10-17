@@ -1,0 +1,4728 @@
+{
+ "tarih": "2026-10-07T20:53:00+03:00",
+ "makine": "DESKTOP-8JQSS5K",
+ "os": "Windows-10-10.0.19045-SP0",
+ "python": "3.11.9",
+ "surumler": {
+  "datasets": "5.0.1",
+  "huggingface_hub": "1.33.0",
+  "pandas": "3.0.6",
+  "pyarrow": "25.0.1",
+  "sklearn": "1.9.1",
+  "numpy": "2.4.6"
+ },
+ "HF_HOME": "~\\hf17",
+ "seed": 1234,
+ "val_kurali": "resmi val (>1000 ise katmanli 1000 alt orneklem) yoksa min(1000, floor(0.1*n_aday))",
+ "test_kurali": "test > 5000 ise seed=1234 katmanli 5000",
+ "normalizasyon": "lowercase + \\s+ -> ' ' + strip",
+ "veri": {
+  "banking77": {
+   "hf_id": "legacy-datasets/banking77",
+   "revision": "f54121560de48f2852f90be299010d1d6dc612ec",
+   "secim_gerekce": "`PolyAI/banking77` yalniz yukleme betigi (banking77.py) iceriyor; datasets 5.x betikli veri yuklemiyor ve depoda refs/convert/parquet yok. `legacy-datasets/banking77`, HF'nin eski kanonik `banking77` kopyasinin parquet donusumudur (ayni ClassLabel listesi, cc-by-4.0). Icerik, PolyAI GitHub ham CSV'leriyle karsilastirildi (asagida 'kaynak capraz denetim'). SetFit org'unda banking77 yok.",
+   "hub_last_modified": "2024-01-10 08:23:17+00:00",
+   "hub_kart_lisans": [
+    "cc-by-4.0"
+   ],
+   "kaynak_repo": "PolyAI/banking77",
+   "kaynak_repo_sha": "90d4e2ee5521c04fc1488f065b8b083658768c57",
+   "kaynak_kart_lisans": [
+    "cc-by-4.0"
+   ],
+   "lisans_not": "CC BY 4.0 (Hub karti + PolyAI deposu). Atif: Casanueva vd. 2020. Ticari kullanim atifla serbest. Musteri hizmeti sorgulari sentetik/derlenmis; kisisel veri beyani yok.",
+   "ham_dosyalar": {
+    "data/train-00000-of-00001.parquet": {
+     "boyut_bayt": 298170,
+     "hub_boyut": 298170,
+     "sha256": "3c648a31689f4ab3acbd4f4f4d120944bb521cf6ba57da77aa87c57e8979be81",
+     "git_blob_sha1": "103bd0d97e5f224840a27fc3419317f14ac334c6",
+     "resmi_ref": "LFS sha256",
+     "resmi_deger": "3c648a31689f4ab3acbd4f4f4d120944bb521cf6ba57da77aa87c57e8979be81",
+     "eslesme": true
+    },
+    "data/test-00000-of-00001.parquet": {
+     "boyut_bayt": 93870,
+     "hub_boyut": 93870,
+     "sha256": "318da70fb77a0e01bcfaecc97ef6e3645313aab98c429f0f0630c9d48e703ecc",
+     "git_blob_sha1": "56d27cea8881cbd2ea3528255fc7115ebbcab334",
+     "resmi_ref": "LFS sha256",
+     "resmi_deger": "318da70fb77a0e01bcfaecc97ef6e3645313aab98c429f0f0630c9d48e703ecc",
+     "eslesme": true
+    }
+   },
+   "ham_satir": {
+    "train": 10003,
+    "test": 3080
+   },
+   "ham_sinif_sayisi": 77,
+   "kaynak_capraz_denetim": {
+    "train": {
+     "github_satir": 10003,
+     "hub_satir": 10003,
+     "github_sha256": "b06e26ac675513959a63135f11b94ea7786ed02da65db93a5650d8838cbc664b",
+     "coklu_kume_esit": true,
+     "yalniz_github": 0,
+     "yalniz_hub": 0
+    },
+    "test": {
+     "github_satir": 3080,
+     "hub_satir": 3080,
+     "github_sha256": "d12d6e3bc4c3103966ae786dc435913c0c563dfa328f5a3646d0e62cfeeb474d",
+     "coklu_kume_esit": true,
+     "yalniz_github": 0,
+     "yalniz_hub": 0
+    }
+   },
+   "etiket_adlari": {
+    "0": "activate_my_card",
+    "1": "age_limit",
+    "2": "apple_pay_or_google_pay",
+    "3": "atm_support",
+    "4": "automatic_top_up",
+    "5": "balance_not_updated_after_bank_transfer",
+    "6": "balance_not_updated_after_cheque_or_cash_deposit",
+    "7": "beneficiary_not_allowed",
+    "8": "cancel_transfer",
+    "9": "card_about_to_expire",
+    "10": "card_acceptance",
+    "11": "card_arrival",
+    "12": "card_delivery_estimate",
+    "13": "card_linking",
+    "14": "card_not_working",
+    "15": "card_payment_fee_charged",
+    "16": "card_payment_not_recognised",
+    "17": "card_payment_wrong_exchange_rate",
+    "18": "card_swallowed",
+    "19": "cash_withdrawal_charge",
+    "20": "cash_withdrawal_not_recognised",
+    "21": "change_pin",
+    "22": "compromised_card",
+    "23": "contactless_not_working",
+    "24": "country_support",
+    "25": "declined_card_payment",
+    "26": "declined_cash_withdrawal",
+    "27": "declined_transfer",
+    "28": "direct_debit_payment_not_recognised",
+    "29": "disposable_card_limits",
+    "30": "edit_personal_details",
+    "31": "exchange_charge",
+    "32": "exchange_rate",
+    "33": "exchange_via_app",
+    "34": "extra_charge_on_statement",
+    "35": "failed_transfer",
+    "36": "fiat_currency_support",
+    "37": "get_disposable_virtual_card",
+    "38": "get_physical_card",
+    "39": "getting_spare_card",
+    "40": "getting_virtual_card",
+    "41": "lost_or_stolen_card",
+    "42": "lost_or_stolen_phone",
+    "43": "order_physical_card",
+    "44": "passcode_forgotten",
+    "45": "pending_card_payment",
+    "46": "pending_cash_withdrawal",
+    "47": "pending_top_up",
+    "48": "pending_transfer",
+    "49": "pin_blocked",
+    "50": "receiving_money",
+    "51": "Refund_not_showing_up",
+    "52": "request_refund",
+    "53": "reverted_card_payment?",
+    "54": "supported_cards_and_currencies",
+    "55": "terminate_account",
+    "56": "top_up_by_bank_transfer_charge",
+    "57": "top_up_by_card_charge",
+    "58": "top_up_by_cash_or_cheque",
+    "59": "top_up_failed",
+    "60": "top_up_limits",
+    "61": "top_up_reverted",
+    "62": "topping_up_by_card",
+    "63": "transaction_charged_twice",
+    "64": "transfer_fee_charged",
+    "65": "transfer_into_account",
+    "66": "transfer_not_received_by_recipient",
+    "67": "transfer_timing",
+    "68": "unable_to_verify_identity",
+    "69": "verify_my_identity",
+    "70": "verify_source_of_funds",
+    "71": "verify_top_up",
+    "72": "virtual_card_not_working",
+    "73": "visa_or_mastercard",
+    "74": "why_verify_identity",
+    "75": "wrong_amount_of_cash_received",
+    "76": "wrong_exchange_rate_for_cash_withdrawal"
+   },
+   "bos_metin": {
+    "train": 0,
+    "test": 0
+   },
+   "sizinti_ham": {
+    "train_kesisim_test": {
+     "satir": 7,
+     "benzersiz": 7
+    },
+    "train_kesisim_test_gevsek": {
+     "satir": 29,
+     "benzersiz": 29
+    },
+    "train_ic_yinelenen_satir": 4,
+    "train_ic_etiket_catismali_metin": 0,
+    "test_ic_yinelenen_satir": 1,
+    "test_ic_etiket_catismali_metin": 0,
+    "train_test_ayni_metin_farkli_etiket": 0
+   },
+   "test_alt_orneklem": {
+    "uygulandi": false,
+    "tam": 3080,
+    "alt": 3080
+   },
+   "sizinti_son": {
+    "havuz_kesisim_test": 0,
+    "havuz_kesisim_test_tam": 0,
+    "havuz_kesisim_val": 0,
+    "val_kesisim_test": 0,
+    "havuz_ic_yinelenen": 0,
+    "val_ic_yinelenen": 0,
+    "test_ic_yinelenen_dokunulmadi": 1,
+    "test_bos_metin_dokunulmadi": 0,
+    "gevsek_havuz_kesisim_test_bilgi": 19
+   },
+   "cikarilan_sayilar": {
+    "bos_metin": 0,
+    "train_ici_yinelenen": 4,
+    "test_ile_cakisan": 7,
+    "val_ile_cakisan": 0
+   },
+   "val_sinif_min": 4,
+   "val_sinif_sayisi": 77,
+   "havuz_sinif_sayisi": 77,
+   "test_sinif_sayisi": 77,
+   "dosyalar": {
+    "pool": {
+     "dosya": "data/banking77/pool.parquet",
+     "satir": 8993,
+     "sha256": "e064f470630816e70e47d96f7344f512f51026c19fa6e95504747ffe35547f9c",
+     "icerik_sha256": "b6c26c3b673d06badd12bc7ffe6eebb3e8077646bc287d6efcbf2eceb82dbc4d",
+     "boyut_bayt": 259807
+    },
+    "val": {
+     "dosya": "data/banking77/val.parquet",
+     "satir": 999,
+     "sha256": "19a7c0b69bac848bc4d7cbb7e698f12ff1564332e55a9294cd65161b896d88ef",
+     "icerik_sha256": "ea76c978a7c6d2cfd0906d37f1ac35526f7e78a69d7f81c7c92d2bba2822738c",
+     "boyut_bayt": 34978
+    },
+    "test": {
+     "dosya": "data/banking77/test.parquet",
+     "satir": 3080,
+     "sha256": "bd78d8e9bbfa07331945c36a6ea598bdf5b3b587fd42066290fd776bd11c6a61",
+     "icerik_sha256": "4e2c39668233155262e80dd24d908cb9fd4bfc34302f50b20f291c82742bb3f7",
+     "boyut_bayt": 87735
+    }
+   },
+   "dagilim": {
+    "pool": {
+     "sinif": {
+      "0": {
+       "ad": "activate_my_card",
+       "n": 143
+      },
+      "1": {
+       "ad": "age_limit",
+       "n": 99
+      },
+      "2": {
+       "ad": "apple_pay_or_google_pay",
+       "n": 113
+      },
+      "3": {
+       "ad": "atm_support",
+       "n": 76
+      },
+      "4": {
+       "ad": "automatic_top_up",
+       "n": 114
+      },
+      "5": {
+       "ad": "balance_not_updated_after_bank_transfer",
+       "n": 154
+      },
+      "6": {
+       "ad": "balance_not_updated_after_cheque_or_cash_deposit",
+       "n": 163
+      },
+      "7": {
+       "ad": "beneficiary_not_allowed",
+       "n": 140
+      },
+      "8": {
+       "ad": "cancel_transfer",
+       "n": 141
+      },
+      "9": {
+       "ad": "card_about_to_expire",
+       "n": 116
+      },
+      "10": {
+       "ad": "card_acceptance",
+       "n": 51
+      },
+      "11": {
+       "ad": "card_arrival",
+       "n": 138
+      },
+      "12": {
+       "ad": "card_delivery_estimate",
+       "n": 101
+      },
+      "13": {
+       "ad": "card_linking",
+       "n": 125
+      },
+      "14": {
+       "ad": "card_not_working",
+       "n": 100
+      },
+      "15": {
+       "ad": "card_payment_fee_charged",
+       "n": 168
+      },
+      "16": {
+       "ad": "card_payment_not_recognised",
+       "n": 151
+      },
+      "17": {
+       "ad": "card_payment_wrong_exchange_rate",
+       "n": 150
+      },
+      "18": {
+       "ad": "card_swallowed",
+       "n": 55
+      },
+      "19": {
+       "ad": "cash_withdrawal_charge",
+       "n": 159
+      },
+      "20": {
+       "ad": "cash_withdrawal_not_recognised",
+       "n": 144
+      },
+      "21": {
+       "ad": "change_pin",
+       "n": 108
+      },
+      "22": {
+       "ad": "compromised_card",
+       "n": 76
+      },
+      "23": {
+       "ad": "contactless_not_working",
+       "n": 31
+      },
+      "24": {
+       "ad": "country_support",
+       "n": 115
+      },
+      "25": {
+       "ad": "declined_card_payment",
+       "n": 138
+      },
+      "26": {
+       "ad": "declined_cash_withdrawal",
+       "n": 156
+      },
+      "27": {
+       "ad": "declined_transfer",
+       "n": 120
+      },
+      "28": {
+       "ad": "direct_debit_payment_not_recognised",
+       "n": 164
+      },
+      "29": {
+       "ad": "disposable_card_limits",
+       "n": 109
+      },
+      "30": {
+       "ad": "edit_personal_details",
+       "n": 109
+      },
+      "31": {
+       "ad": "exchange_charge",
+       "n": 109
+      },
+      "32": {
+       "ad": "exchange_rate",
+       "n": 101
+      },
+      "33": {
+       "ad": "exchange_via_app",
+       "n": 106
+      },
+      "34": {
+       "ad": "extra_charge_on_statement",
+       "n": 149
+      },
+      "35": {
+       "ad": "failed_transfer",
+       "n": 123
+      },
+      "36": {
+       "ad": "fiat_currency_support",
+       "n": 113
+      },
+      "37": {
+       "ad": "get_disposable_virtual_card",
+       "n": 87
+      },
+      "38": {
+       "ad": "get_physical_card",
+       "n": 95
+      },
+      "39": {
+       "ad": "getting_spare_card",
+       "n": 116
+      },
+      "40": {
+       "ad": "getting_virtual_card",
+       "n": 88
+      },
+      "41": {
+       "ad": "lost_or_stolen_card",
+       "n": 74
+      },
+      "42": {
+       "ad": "lost_or_stolen_phone",
+       "n": 109
+      },
+      "43": {
+       "ad": "order_physical_card",
+       "n": 108
+      },
+      "44": {
+       "ad": "passcode_forgotten",
+       "n": 95
+      },
+      "45": {
+       "ad": "pending_card_payment",
+       "n": 143
+      },
+      "46": {
+       "ad": "pending_cash_withdrawal",
+       "n": 129
+      },
+      "47": {
+       "ad": "pending_top_up",
+       "n": 134
+      },
+      "48": {
+       "ad": "pending_transfer",
+       "n": 133
+      },
+      "49": {
+       "ad": "pin_blocked",
+       "n": 102
+      },
+      "50": {
+       "ad": "receiving_money",
+       "n": 86
+      },
+      "51": {
+       "ad": "Refund_not_showing_up",
+       "n": 146
+      },
+      "52": {
+       "ad": "request_refund",
+       "n": 152
+      },
+      "53": {
+       "ad": "reverted_card_payment?",
+       "n": 145
+      },
+      "54": {
+       "ad": "supported_cards_and_currencies",
+       "n": 116
+      },
+      "55": {
+       "ad": "terminate_account",
+       "n": 97
+      },
+      "56": {
+       "ad": "top_up_by_bank_transfer_charge",
+       "n": 100
+      },
+      "57": {
+       "ad": "top_up_by_card_charge",
+       "n": 103
+      },
+      "58": {
+       "ad": "top_up_by_cash_or_cheque",
+       "n": 103
+      },
+      "59": {
+       "ad": "top_up_failed",
+       "n": 131
+      },
+      "60": {
+       "ad": "top_up_limits",
+       "n": 87
+      },
+      "61": {
+       "ad": "top_up_reverted",
+       "n": 131
+      },
+      "62": {
+       "ad": "topping_up_by_card",
+       "n": 93
+      },
+      "63": {
+       "ad": "transaction_charged_twice",
+       "n": 158
+      },
+      "64": {
+       "ad": "transfer_fee_charged",
+       "n": 155
+      },
+      "65": {
+       "ad": "transfer_into_account",
+       "n": 102
+      },
+      "66": {
+       "ad": "transfer_not_received_by_recipient",
+       "n": 154
+      },
+      "67": {
+       "ad": "transfer_timing",
+       "n": 115
+      },
+      "68": {
+       "ad": "unable_to_verify_identity",
+       "n": 92
+      },
+      "69": {
+       "ad": "verify_my_identity",
+       "n": 94
+      },
+      "70": {
+       "ad": "verify_source_of_funds",
+       "n": 102
+      },
+      "71": {
+       "ad": "verify_top_up",
+       "n": 113
+      },
+      "72": {
+       "ad": "virtual_card_not_working",
+       "n": 37
+      },
+      "73": {
+       "ad": "visa_or_mastercard",
+       "n": 122
+      },
+      "74": {
+       "ad": "why_verify_identity",
+       "n": 109
+      },
+      "75": {
+       "ad": "wrong_amount_of_cash_received",
+       "n": 162
+      },
+      "76": {
+       "ad": "wrong_exchange_rate_for_cash_withdrawal",
+       "n": 147
+      }
+     },
+     "dengesizlik_orani_max_min": 5.419,
+     "uzunluk": {
+      "kelime_ort": 11.95,
+      "kelime_medyan": 10.0,
+      "kelime_p95": 30.0,
+      "kelime_min": 2,
+      "kelime_max": 79,
+      "karakter_ort": 59.49,
+      "karakter_max": 433
+     }
+    },
+    "val": {
+     "sinif": {
+      "0": {
+       "ad": "activate_my_card",
+       "n": 16
+      },
+      "1": {
+       "ad": "age_limit",
+       "n": 11
+      },
+      "2": {
+       "ad": "apple_pay_or_google_pay",
+       "n": 13
+      },
+      "3": {
+       "ad": "atm_support",
+       "n": 9
+      },
+      "4": {
+       "ad": "automatic_top_up",
+       "n": 13
+      },
+      "5": {
+       "ad": "balance_not_updated_after_bank_transfer",
+       "n": 17
+      },
+      "6": {
+       "ad": "balance_not_updated_after_cheque_or_cash_deposit",
+       "n": 18
+      },
+      "7": {
+       "ad": "beneficiary_not_allowed",
+       "n": 16
+      },
+      "8": {
+       "ad": "cancel_transfer",
+       "n": 16
+      },
+      "9": {
+       "ad": "card_about_to_expire",
+       "n": 13
+      },
+      "10": {
+       "ad": "card_acceptance",
+       "n": 6
+      },
+      "11": {
+       "ad": "card_arrival",
+       "n": 15
+      },
+      "12": {
+       "ad": "card_delivery_estimate",
+       "n": 11
+      },
+      "13": {
+       "ad": "card_linking",
+       "n": 14
+      },
+      "14": {
+       "ad": "card_not_working",
+       "n": 11
+      },
+      "15": {
+       "ad": "card_payment_fee_charged",
+       "n": 19
+      },
+      "16": {
+       "ad": "card_payment_not_recognised",
+       "n": 17
+      },
+      "17": {
+       "ad": "card_payment_wrong_exchange_rate",
+       "n": 17
+      },
+      "18": {
+       "ad": "card_swallowed",
+       "n": 6
+      },
+      "19": {
+       "ad": "cash_withdrawal_charge",
+       "n": 18
+      },
+      "20": {
+       "ad": "cash_withdrawal_not_recognised",
+       "n": 16
+      },
+      "21": {
+       "ad": "change_pin",
+       "n": 12
+      },
+      "22": {
+       "ad": "compromised_card",
+       "n": 9
+      },
+      "23": {
+       "ad": "contactless_not_working",
+       "n": 4
+      },
+      "24": {
+       "ad": "country_support",
+       "n": 13
+      },
+      "25": {
+       "ad": "declined_card_payment",
+       "n": 15
+      },
+      "26": {
+       "ad": "declined_cash_withdrawal",
+       "n": 17
+      },
+      "27": {
+       "ad": "declined_transfer",
+       "n": 13
+      },
+      "28": {
+       "ad": "direct_debit_payment_not_recognised",
+       "n": 18
+      },
+      "29": {
+       "ad": "disposable_card_limits",
+       "n": 12
+      },
+      "30": {
+       "ad": "edit_personal_details",
+       "n": 12
+      },
+      "31": {
+       "ad": "exchange_charge",
+       "n": 12
+      },
+      "32": {
+       "ad": "exchange_rate",
+       "n": 11
+      },
+      "33": {
+       "ad": "exchange_via_app",
+       "n": 12
+      },
+      "34": {
+       "ad": "extra_charge_on_statement",
+       "n": 17
+      },
+      "35": {
+       "ad": "failed_transfer",
+       "n": 14
+      },
+      "36": {
+       "ad": "fiat_currency_support",
+       "n": 13
+      },
+      "37": {
+       "ad": "get_disposable_virtual_card",
+       "n": 10
+      },
+      "38": {
+       "ad": "get_physical_card",
+       "n": 11
+      },
+      "39": {
+       "ad": "getting_spare_card",
+       "n": 13
+      },
+      "40": {
+       "ad": "getting_virtual_card",
+       "n": 10
+      },
+      "41": {
+       "ad": "lost_or_stolen_card",
+       "n": 8
+      },
+      "42": {
+       "ad": "lost_or_stolen_phone",
+       "n": 12
+      },
+      "43": {
+       "ad": "order_physical_card",
+       "n": 12
+      },
+      "44": {
+       "ad": "passcode_forgotten",
+       "n": 10
+      },
+      "45": {
+       "ad": "pending_card_payment",
+       "n": 16
+      },
+      "46": {
+       "ad": "pending_cash_withdrawal",
+       "n": 14
+      },
+      "47": {
+       "ad": "pending_top_up",
+       "n": 15
+      },
+      "48": {
+       "ad": "pending_transfer",
+       "n": 15
+      },
+      "49": {
+       "ad": "pin_blocked",
+       "n": 11
+      },
+      "50": {
+       "ad": "receiving_money",
+       "n": 9
+      },
+      "51": {
+       "ad": "Refund_not_showing_up",
+       "n": 16
+      },
+      "52": {
+       "ad": "request_refund",
+       "n": 17
+      },
+      "53": {
+       "ad": "reverted_card_payment?",
+       "n": 16
+      },
+      "54": {
+       "ad": "supported_cards_and_currencies",
+       "n": 13
+      },
+      "55": {
+       "ad": "terminate_account",
+       "n": 11
+      },
+      "56": {
+       "ad": "top_up_by_bank_transfer_charge",
+       "n": 11
+      },
+      "57": {
+       "ad": "top_up_by_card_charge",
+       "n": 11
+      },
+      "58": {
+       "ad": "top_up_by_cash_or_cheque",
+       "n": 11
+      },
+      "59": {
+       "ad": "top_up_failed",
+       "n": 14
+      },
+      "60": {
+       "ad": "top_up_limits",
+       "n": 10
+      },
+      "61": {
+       "ad": "top_up_reverted",
+       "n": 15
+      },
+      "62": {
+       "ad": "topping_up_by_card",
+       "n": 10
+      },
+      "63": {
+       "ad": "transaction_charged_twice",
+       "n": 17
+      },
+      "64": {
+       "ad": "transfer_fee_charged",
+       "n": 17
+      },
+      "65": {
+       "ad": "transfer_into_account",
+       "n": 11
+      },
+      "66": {
+       "ad": "transfer_not_received_by_recipient",
+       "n": 17
+      },
+      "67": {
+       "ad": "transfer_timing",
+       "n": 13
+      },
+      "68": {
+       "ad": "unable_to_verify_identity",
+       "n": 10
+      },
+      "69": {
+       "ad": "verify_my_identity",
+       "n": 10
+      },
+      "70": {
+       "ad": "verify_source_of_funds",
+       "n": 11
+      },
+      "71": {
+       "ad": "verify_top_up",
+       "n": 13
+      },
+      "72": {
+       "ad": "virtual_card_not_working",
+       "n": 4
+      },
+      "73": {
+       "ad": "visa_or_mastercard",
+       "n": 13
+      },
+      "74": {
+       "ad": "why_verify_identity",
+       "n": 12
+      },
+      "75": {
+       "ad": "wrong_amount_of_cash_received",
+       "n": 18
+      },
+      "76": {
+       "ad": "wrong_exchange_rate_for_cash_withdrawal",
+       "n": 16
+      }
+     },
+     "dengesizlik_orani_max_min": 4.75,
+     "uzunluk": {
+      "kelime_ort": 11.91,
+      "kelime_medyan": 10.0,
+      "kelime_p95": 29.0,
+      "kelime_min": 3,
+      "kelime_max": 59,
+      "karakter_ort": 59.42,
+      "karakter_max": 284
+     }
+    },
+    "test": {
+     "sinif": {
+      "0": {
+       "ad": "activate_my_card",
+       "n": 40
+      },
+      "1": {
+       "ad": "age_limit",
+       "n": 40
+      },
+      "2": {
+       "ad": "apple_pay_or_google_pay",
+       "n": 40
+      },
+      "3": {
+       "ad": "atm_support",
+       "n": 40
+      },
+      "4": {
+       "ad": "automatic_top_up",
+       "n": 40
+      },
+      "5": {
+       "ad": "balance_not_updated_after_bank_transfer",
+       "n": 40
+      },
+      "6": {
+       "ad": "balance_not_updated_after_cheque_or_cash_deposit",
+       "n": 40
+      },
+      "7": {
+       "ad": "beneficiary_not_allowed",
+       "n": 40
+      },
+      "8": {
+       "ad": "cancel_transfer",
+       "n": 40
+      },
+      "9": {
+       "ad": "card_about_to_expire",
+       "n": 40
+      },
+      "10": {
+       "ad": "card_acceptance",
+       "n": 40
+      },
+      "11": {
+       "ad": "card_arrival",
+       "n": 40
+      },
+      "12": {
+       "ad": "card_delivery_estimate",
+       "n": 40
+      },
+      "13": {
+       "ad": "card_linking",
+       "n": 40
+      },
+      "14": {
+       "ad": "card_not_working",
+       "n": 40
+      },
+      "15": {
+       "ad": "card_payment_fee_charged",
+       "n": 40
+      },
+      "16": {
+       "ad": "card_payment_not_recognised",
+       "n": 40
+      },
+      "17": {
+       "ad": "card_payment_wrong_exchange_rate",
+       "n": 40
+      },
+      "18": {
+       "ad": "card_swallowed",
+       "n": 40
+      },
+      "19": {
+       "ad": "cash_withdrawal_charge",
+       "n": 40
+      },
+      "20": {
+       "ad": "cash_withdrawal_not_recognised",
+       "n": 40
+      },
+      "21": {
+       "ad": "change_pin",
+       "n": 40
+      },
+      "22": {
+       "ad": "compromised_card",
+       "n": 40
+      },
+      "23": {
+       "ad": "contactless_not_working",
+       "n": 40
+      },
+      "24": {
+       "ad": "country_support",
+       "n": 40
+      },
+      "25": {
+       "ad": "declined_card_payment",
+       "n": 40
+      },
+      "26": {
+       "ad": "declined_cash_withdrawal",
+       "n": 40
+      },
+      "27": {
+       "ad": "declined_transfer",
+       "n": 40
+      },
+      "28": {
+       "ad": "direct_debit_payment_not_recognised",
+       "n": 40
+      },
+      "29": {
+       "ad": "disposable_card_limits",
+       "n": 40
+      },
+      "30": {
+       "ad": "edit_personal_details",
+       "n": 40
+      },
+      "31": {
+       "ad": "exchange_charge",
+       "n": 40
+      },
+      "32": {
+       "ad": "exchange_rate",
+       "n": 40
+      },
+      "33": {
+       "ad": "exchange_via_app",
+       "n": 40
+      },
+      "34": {
+       "ad": "extra_charge_on_statement",
+       "n": 40
+      },
+      "35": {
+       "ad": "failed_transfer",
+       "n": 40
+      },
+      "36": {
+       "ad": "fiat_currency_support",
+       "n": 40
+      },
+      "37": {
+       "ad": "get_disposable_virtual_card",
+       "n": 40
+      },
+      "38": {
+       "ad": "get_physical_card",
+       "n": 40
+      },
+      "39": {
+       "ad": "getting_spare_card",
+       "n": 40
+      },
+      "40": {
+       "ad": "getting_virtual_card",
+       "n": 40
+      },
+      "41": {
+       "ad": "lost_or_stolen_card",
+       "n": 40
+      },
+      "42": {
+       "ad": "lost_or_stolen_phone",
+       "n": 40
+      },
+      "43": {
+       "ad": "order_physical_card",
+       "n": 40
+      },
+      "44": {
+       "ad": "passcode_forgotten",
+       "n": 40
+      },
+      "45": {
+       "ad": "pending_card_payment",
+       "n": 40
+      },
+      "46": {
+       "ad": "pending_cash_withdrawal",
+       "n": 40
+      },
+      "47": {
+       "ad": "pending_top_up",
+       "n": 40
+      },
+      "48": {
+       "ad": "pending_transfer",
+       "n": 40
+      },
+      "49": {
+       "ad": "pin_blocked",
+       "n": 40
+      },
+      "50": {
+       "ad": "receiving_money",
+       "n": 40
+      },
+      "51": {
+       "ad": "Refund_not_showing_up",
+       "n": 40
+      },
+      "52": {
+       "ad": "request_refund",
+       "n": 40
+      },
+      "53": {
+       "ad": "reverted_card_payment?",
+       "n": 40
+      },
+      "54": {
+       "ad": "supported_cards_and_currencies",
+       "n": 40
+      },
+      "55": {
+       "ad": "terminate_account",
+       "n": 40
+      },
+      "56": {
+       "ad": "top_up_by_bank_transfer_charge",
+       "n": 40
+      },
+      "57": {
+       "ad": "top_up_by_card_charge",
+       "n": 40
+      },
+      "58": {
+       "ad": "top_up_by_cash_or_cheque",
+       "n": 40
+      },
+      "59": {
+       "ad": "top_up_failed",
+       "n": 40
+      },
+      "60": {
+       "ad": "top_up_limits",
+       "n": 40
+      },
+      "61": {
+       "ad": "top_up_reverted",
+       "n": 40
+      },
+      "62": {
+       "ad": "topping_up_by_card",
+       "n": 40
+      },
+      "63": {
+       "ad": "transaction_charged_twice",
+       "n": 40
+      },
+      "64": {
+       "ad": "transfer_fee_charged",
+       "n": 40
+      },
+      "65": {
+       "ad": "transfer_into_account",
+       "n": 40
+      },
+      "66": {
+       "ad": "transfer_not_received_by_recipient",
+       "n": 40
+      },
+      "67": {
+       "ad": "transfer_timing",
+       "n": 40
+      },
+      "68": {
+       "ad": "unable_to_verify_identity",
+       "n": 40
+      },
+      "69": {
+       "ad": "verify_my_identity",
+       "n": 40
+      },
+      "70": {
+       "ad": "verify_source_of_funds",
+       "n": 40
+      },
+      "71": {
+       "ad": "verify_top_up",
+       "n": 40
+      },
+      "72": {
+       "ad": "virtual_card_not_working",
+       "n": 40
+      },
+      "73": {
+       "ad": "visa_or_mastercard",
+       "n": 40
+      },
+      "74": {
+       "ad": "why_verify_identity",
+       "n": 40
+      },
+      "75": {
+       "ad": "wrong_amount_of_cash_received",
+       "n": 40
+      },
+      "76": {
+       "ad": "wrong_exchange_rate_for_cash_withdrawal",
+       "n": 40
+      }
+     },
+     "dengesizlik_orani_max_min": 1.0,
+     "uzunluk": {
+      "kelime_ort": 10.95,
+      "kelime_medyan": 9.0,
+      "kelime_p95": 24.0,
+      "kelime_min": 2,
+      "kelime_max": 69,
+      "karakter_ort": 54.23,
+      "karakter_max": 368
+     }
+    }
+   },
+   "val_kaynagi": "train'den sinif-katmanli ayrildi: seed=1234, n_val=min(1000, floor(0.1*9992))=999 (aday = bos-olmayan tekil + testle cakismayan train)",
+   "splits_json_sha256": "48cce37f986aa689909abda8fd8c9389ae3c4c5a9c380de25c08f0862e7e9d21",
+   "literatur_uyum": {
+    "kaynak": "Casanueva vd. 2020 (NLP4ConvAI), BANKING77",
+    "train": {
+     "literatur": 10003,
+     "hf_ham": 10003,
+     "fark": 0
+    },
+    "test": {
+     "literatur": 3080,
+     "hf_ham": 3080,
+     "fark": 0
+    },
+    "sinif_sayisi": {
+     "literatur": 77,
+     "olculen": 77
+    }
+   },
+   "v1_havuz_boyu_cakismasi": []
+  },
+  "clinc150": {
+   "hf_id": "clinc/clinc_oos",
+   "revision": "155b9c710419136e17307b80d0a13e68cd46b4ec",
+   "secim_gerekce": "`clinc_oos` kimligi `clinc/clinc_oos`'a yonleniyor; 'plus' yapilandirmasi (resmi; oos egitim orneklerinin arttirildigi surum). Out-of-scope ('oos') sinifi TUM bolunmelerden CIKARILDI -> 150 in-scope niyet; gorev kapali kume siniflandirma.",
+   "hub_last_modified": "2024-01-18 14:33:10+00:00",
+   "hub_kart_lisans": [
+    "cc-by-3.0"
+   ],
+   "lisans_not": "Hub kartinda 'cc-by-3.0' (Lisans bolumu 'More Information Needed'); kaynak depo clinc/oos-eval CC BY 3.0. Atif: Larson vd. 2019. Kitle kaynakli (crowdsourced) sorgular; kisisel veri beyani yok.",
+   "ham_dosyalar": {
+    "plus/train-00000-of-00001.parquet": {
+     "boyut_bayt": 312096,
+     "hub_boyut": 312096,
+     "sha256": "30188119cf9f86fc9db27e1c22442d091cb5cb0913c9496f945fe11e7a02a28f",
+     "git_blob_sha1": "7df6745c365eb76c27e5c2eee83fa1f1a9f78f53",
+     "resmi_ref": "LFS sha256",
+     "resmi_deger": "30188119cf9f86fc9db27e1c22442d091cb5cb0913c9496f945fe11e7a02a28f",
+     "eslesme": true
+    },
+    "plus/validation-00000-of-00001.parquet": {
+     "boyut_bayt": 77789,
+     "hub_boyut": 77789,
+     "sha256": "fbd545b46c611c4a7ba4b48cae6c7f09bb5b59f33ff56206ad1cd366c85cdfaa",
+     "git_blob_sha1": "d8a51a07a5d9d7de36a47559843849cc021bbd66",
+     "resmi_ref": "LFS sha256",
+     "resmi_deger": "fbd545b46c611c4a7ba4b48cae6c7f09bb5b59f33ff56206ad1cd366c85cdfaa",
+     "eslesme": true
+    },
+    "plus/test-00000-of-00001.parquet": {
+     "boyut_bayt": 135844,
+     "hub_boyut": 135844,
+     "sha256": "3e60e45b25bf86543aa5df8ba4fcc674114164e6184f0197690648c2908d0102",
+     "git_blob_sha1": "3a57ee645228c11872ebefd9c33c0e630500bf05",
+     "resmi_ref": "LFS sha256",
+     "resmi_deger": "3e60e45b25bf86543aa5df8ba4fcc674114164e6184f0197690648c2908d0102",
+     "eslesme": true
+    }
+   },
+   "ham_satir": {
+    "train": 15250,
+    "validation": 3100,
+    "test": 5500
+   },
+   "ham_sinif_sayisi": 151,
+   "cikarilan_sinif": {
+    "ad": "oos",
+    "id": 42,
+    "satir": {
+     "train": 250,
+     "validation": 100,
+     "test": 1000
+    }
+   },
+   "etiket_yeniden_numara": "orijinal id -> yeni id: sirali in-scope (150 sinif), 'oos' (id 42) cikarildi",
+   "sinif_cikarma_sonrasi_satir": {
+    "train": 15000,
+    "validation": 3000,
+    "test": 4500
+   },
+   "etiket_adlari": {
+    "0": "restaurant_reviews",
+    "1": "nutrition_info",
+    "2": "account_blocked",
+    "3": "oil_change_how",
+    "4": "time",
+    "5": "weather",
+    "6": "redeem_rewards",
+    "7": "interest_rate",
+    "8": "gas_type",
+    "9": "accept_reservations",
+    "10": "smart_home",
+    "11": "user_name",
+    "12": "report_lost_card",
+    "13": "repeat",
+    "14": "whisper_mode",
+    "15": "what_are_your_hobbies",
+    "16": "order",
+    "17": "jump_start",
+    "18": "schedule_meeting",
+    "19": "meeting_schedule",
+    "20": "freeze_account",
+    "21": "what_song",
+    "22": "meaning_of_life",
+    "23": "restaurant_reservation",
+    "24": "traffic",
+    "25": "make_call",
+    "26": "text",
+    "27": "bill_balance",
+    "28": "improve_credit_score",
+    "29": "change_language",
+    "30": "no",
+    "31": "measurement_conversion",
+    "32": "timer",
+    "33": "flip_coin",
+    "34": "do_you_have_pets",
+    "35": "balance",
+    "36": "tell_joke",
+    "37": "last_maintenance",
+    "38": "exchange_rate",
+    "39": "uber",
+    "40": "car_rental",
+    "41": "credit_limit",
+    "42": "shopping_list",
+    "43": "expiration_date",
+    "44": "routing",
+    "45": "meal_suggestion",
+    "46": "tire_change",
+    "47": "todo_list",
+    "48": "card_declined",
+    "49": "rewards_balance",
+    "50": "change_accent",
+    "51": "vaccines",
+    "52": "reminder_update",
+    "53": "food_last",
+    "54": "change_ai_name",
+    "55": "bill_due",
+    "56": "who_do_you_work_for",
+    "57": "share_location",
+    "58": "international_visa",
+    "59": "calendar",
+    "60": "translate",
+    "61": "carry_on",
+    "62": "book_flight",
+    "63": "insurance_change",
+    "64": "todo_list_update",
+    "65": "timezone",
+    "66": "cancel_reservation",
+    "67": "transactions",
+    "68": "credit_score",
+    "69": "report_fraud",
+    "70": "spending_history",
+    "71": "directions",
+    "72": "spelling",
+    "73": "insurance",
+    "74": "what_is_your_name",
+    "75": "reminder",
+    "76": "where_are_you_from",
+    "77": "distance",
+    "78": "payday",
+    "79": "flight_status",
+    "80": "find_phone",
+    "81": "greeting",
+    "82": "alarm",
+    "83": "order_status",
+    "84": "confirm_reservation",
+    "85": "cook_time",
+    "86": "damaged_card",
+    "87": "reset_settings",
+    "88": "pin_change",
+    "89": "replacement_card_duration",
+    "90": "new_card",
+    "91": "roll_dice",
+    "92": "income",
+    "93": "taxes",
+    "94": "date",
+    "95": "who_made_you",
+    "96": "pto_request",
+    "97": "tire_pressure",
+    "98": "how_old_are_you",
+    "99": "rollover_401k",
+    "100": "pto_request_status",
+    "101": "how_busy",
+    "102": "application_status",
+    "103": "recipe",
+    "104": "calendar_update",
+    "105": "play_music",
+    "106": "yes",
+    "107": "direct_deposit",
+    "108": "credit_limit_change",
+    "109": "gas",
+    "110": "pay_bill",
+    "111": "ingredients_list",
+    "112": "lost_luggage",
+    "113": "goodbye",
+    "114": "what_can_i_ask_you",
+    "115": "book_hotel",
+    "116": "are_you_a_bot",
+    "117": "next_song",
+    "118": "change_speed",
+    "119": "plug_type",
+    "120": "maybe",
+    "121": "w2",
+    "122": "oil_change_when",
+    "123": "thank_you",
+    "124": "shopping_list_update",
+    "125": "pto_balance",
+    "126": "order_checks",
+    "127": "travel_alert",
+    "128": "fun_fact",
+    "129": "sync_device",
+    "130": "schedule_maintenance",
+    "131": "apr",
+    "132": "transfer",
+    "133": "ingredient_substitution",
+    "134": "calories",
+    "135": "current_location",
+    "136": "international_fees",
+    "137": "calculator",
+    "138": "definition",
+    "139": "next_holiday",
+    "140": "update_playlist",
+    "141": "mpg",
+    "142": "min_payment",
+    "143": "change_user_name",
+    "144": "restaurant_suggestion",
+    "145": "travel_notification",
+    "146": "cancel",
+    "147": "pto_used",
+    "148": "travel_suggestion",
+    "149": "change_volume"
+   },
+   "bos_metin": {
+    "train": 0,
+    "validation": 0,
+    "test": 0
+   },
+   "sizinti_ham": {
+    "train_kesisim_test": {
+     "satir": 2,
+     "benzersiz": 2
+    },
+    "train_kesisim_test_gevsek": {
+     "satir": 33,
+     "benzersiz": 32
+    },
+    "train_kesisim_val": {
+     "satir": 3,
+     "benzersiz": 3
+    },
+    "val_kesisim_test": {
+     "satir": 0,
+     "benzersiz": 0
+    },
+    "train_ic_yinelenen_satir": 0,
+    "train_ic_etiket_catismali_metin": 0,
+    "validation_ic_yinelenen_satir": 0,
+    "validation_ic_etiket_catismali_metin": 0,
+    "test_ic_yinelenen_satir": 0,
+    "test_ic_etiket_catismali_metin": 0,
+    "train_test_ayni_metin_farkli_etiket": 2
+   },
+   "test_alt_orneklem": {
+    "uygulandi": false,
+    "tam": 4500,
+    "alt": 4500
+   },
+   "sizinti_son": {
+    "havuz_kesisim_test": 0,
+    "havuz_kesisim_test_tam": 0,
+    "havuz_kesisim_val": 0,
+    "val_kesisim_test": 0,
+    "havuz_ic_yinelenen": 0,
+    "val_ic_yinelenen": 0,
+    "test_ic_yinelenen_dokunulmadi": 0,
+    "test_bos_metin_dokunulmadi": 0,
+    "gevsek_havuz_kesisim_test_bilgi": 31
+   },
+   "cikarilan_sayilar": {
+    "bos_metin": 0,
+    "train_ici_yinelenen": 0,
+    "test_ile_cakisan": 2,
+    "val_bos_metin_val_idx": 0,
+    "val_test_ile_cakisan_val_idx": 0,
+    "val_ile_cakisan": 0
+   },
+   "val_sinif_min": 6,
+   "val_sinif_sayisi": 150,
+   "havuz_sinif_sayisi": 150,
+   "test_sinif_sayisi": 150,
+   "dosyalar": {
+    "pool": {
+     "dosya": "data/clinc150/pool.parquet",
+     "satir": 14998,
+     "sha256": "789dd68b53d282a1f2ef881258cdda86a0d7525885ba95e2f227829d04cdf384",
+     "icerik_sha256": "204c5f89e216f1144e3084fa9b9ce930b49b15eec7433e859a7702f6d77bee38",
+     "boyut_bayt": 293878
+    },
+    "val": {
+     "dosya": "data/clinc150/val.parquet",
+     "satir": 1000,
+     "sha256": "028f9f8c03e37c690fd799721895a4cc6c7100c807acb4742829613a6849818c",
+     "icerik_sha256": "1246e301d79e96fc5144647060e64ea7ee02d735b5f486717383af727995b979",
+     "boyut_bayt": 27610
+    },
+    "test": {
+     "dosya": "data/clinc150/test.parquet",
+     "satir": 4500,
+     "sha256": "e1ba185bb183db2b2fad79c10727707ca1b9673092b067d11be7588a55797db0",
+     "icerik_sha256": "876784a24d8349bf1bcb73907f7e208aeb19250bb0c5cb1aedd9f28fa438a3d9",
+     "boyut_bayt": 96614
+    }
+   },
+   "dagilim": {
+    "pool": {
+     "sinif": {
+      "0": {
+       "ad": "restaurant_reviews",
+       "n": 100
+      },
+      "1": {
+       "ad": "nutrition_info",
+       "n": 100
+      },
+      "2": {
+       "ad": "account_blocked",
+       "n": 100
+      },
+      "3": {
+       "ad": "oil_change_how",
+       "n": 100
+      },
+      "4": {
+       "ad": "time",
+       "n": 100
+      },
+      "5": {
+       "ad": "weather",
+       "n": 100
+      },
+      "6": {
+       "ad": "redeem_rewards",
+       "n": 100
+      },
+      "7": {
+       "ad": "interest_rate",
+       "n": 100
+      },
+      "8": {
+       "ad": "gas_type",
+       "n": 100
+      },
+      "9": {
+       "ad": "accept_reservations",
+       "n": 100
+      },
+      "10": {
+       "ad": "smart_home",
+       "n": 100
+      },
+      "11": {
+       "ad": "user_name",
+       "n": 100
+      },
+      "12": {
+       "ad": "report_lost_card",
+       "n": 100
+      },
+      "13": {
+       "ad": "repeat",
+       "n": 100
+      },
+      "14": {
+       "ad": "whisper_mode",
+       "n": 100
+      },
+      "15": {
+       "ad": "what_are_your_hobbies",
+       "n": 100
+      },
+      "16": {
+       "ad": "order",
+       "n": 100
+      },
+      "17": {
+       "ad": "jump_start",
+       "n": 100
+      },
+      "18": {
+       "ad": "schedule_meeting",
+       "n": 100
+      },
+      "19": {
+       "ad": "meeting_schedule",
+       "n": 100
+      },
+      "20": {
+       "ad": "freeze_account",
+       "n": 100
+      },
+      "21": {
+       "ad": "what_song",
+       "n": 100
+      },
+      "22": {
+       "ad": "meaning_of_life",
+       "n": 100
+      },
+      "23": {
+       "ad": "restaurant_reservation",
+       "n": 100
+      },
+      "24": {
+       "ad": "traffic",
+       "n": 100
+      },
+      "25": {
+       "ad": "make_call",
+       "n": 100
+      },
+      "26": {
+       "ad": "text",
+       "n": 100
+      },
+      "27": {
+       "ad": "bill_balance",
+       "n": 100
+      },
+      "28": {
+       "ad": "improve_credit_score",
+       "n": 100
+      },
+      "29": {
+       "ad": "change_language",
+       "n": 100
+      },
+      "30": {
+       "ad": "no",
+       "n": 100
+      },
+      "31": {
+       "ad": "measurement_conversion",
+       "n": 100
+      },
+      "32": {
+       "ad": "timer",
+       "n": 100
+      },
+      "33": {
+       "ad": "flip_coin",
+       "n": 100
+      },
+      "34": {
+       "ad": "do_you_have_pets",
+       "n": 100
+      },
+      "35": {
+       "ad": "balance",
+       "n": 100
+      },
+      "36": {
+       "ad": "tell_joke",
+       "n": 100
+      },
+      "37": {
+       "ad": "last_maintenance",
+       "n": 100
+      },
+      "38": {
+       "ad": "exchange_rate",
+       "n": 100
+      },
+      "39": {
+       "ad": "uber",
+       "n": 100
+      },
+      "40": {
+       "ad": "car_rental",
+       "n": 100
+      },
+      "41": {
+       "ad": "credit_limit",
+       "n": 100
+      },
+      "42": {
+       "ad": "shopping_list",
+       "n": 100
+      },
+      "43": {
+       "ad": "expiration_date",
+       "n": 100
+      },
+      "44": {
+       "ad": "routing",
+       "n": 100
+      },
+      "45": {
+       "ad": "meal_suggestion",
+       "n": 100
+      },
+      "46": {
+       "ad": "tire_change",
+       "n": 100
+      },
+      "47": {
+       "ad": "todo_list",
+       "n": 100
+      },
+      "48": {
+       "ad": "card_declined",
+       "n": 100
+      },
+      "49": {
+       "ad": "rewards_balance",
+       "n": 100
+      },
+      "50": {
+       "ad": "change_accent",
+       "n": 100
+      },
+      "51": {
+       "ad": "vaccines",
+       "n": 100
+      },
+      "52": {
+       "ad": "reminder_update",
+       "n": 100
+      },
+      "53": {
+       "ad": "food_last",
+       "n": 100
+      },
+      "54": {
+       "ad": "change_ai_name",
+       "n": 100
+      },
+      "55": {
+       "ad": "bill_due",
+       "n": 100
+      },
+      "56": {
+       "ad": "who_do_you_work_for",
+       "n": 100
+      },
+      "57": {
+       "ad": "share_location",
+       "n": 100
+      },
+      "58": {
+       "ad": "international_visa",
+       "n": 100
+      },
+      "59": {
+       "ad": "calendar",
+       "n": 100
+      },
+      "60": {
+       "ad": "translate",
+       "n": 100
+      },
+      "61": {
+       "ad": "carry_on",
+       "n": 100
+      },
+      "62": {
+       "ad": "book_flight",
+       "n": 100
+      },
+      "63": {
+       "ad": "insurance_change",
+       "n": 100
+      },
+      "64": {
+       "ad": "todo_list_update",
+       "n": 100
+      },
+      "65": {
+       "ad": "timezone",
+       "n": 100
+      },
+      "66": {
+       "ad": "cancel_reservation",
+       "n": 100
+      },
+      "67": {
+       "ad": "transactions",
+       "n": 100
+      },
+      "68": {
+       "ad": "credit_score",
+       "n": 100
+      },
+      "69": {
+       "ad": "report_fraud",
+       "n": 100
+      },
+      "70": {
+       "ad": "spending_history",
+       "n": 100
+      },
+      "71": {
+       "ad": "directions",
+       "n": 100
+      },
+      "72": {
+       "ad": "spelling",
+       "n": 100
+      },
+      "73": {
+       "ad": "insurance",
+       "n": 100
+      },
+      "74": {
+       "ad": "what_is_your_name",
+       "n": 99
+      },
+      "75": {
+       "ad": "reminder",
+       "n": 100
+      },
+      "76": {
+       "ad": "where_are_you_from",
+       "n": 100
+      },
+      "77": {
+       "ad": "distance",
+       "n": 100
+      },
+      "78": {
+       "ad": "payday",
+       "n": 100
+      },
+      "79": {
+       "ad": "flight_status",
+       "n": 100
+      },
+      "80": {
+       "ad": "find_phone",
+       "n": 100
+      },
+      "81": {
+       "ad": "greeting",
+       "n": 100
+      },
+      "82": {
+       "ad": "alarm",
+       "n": 100
+      },
+      "83": {
+       "ad": "order_status",
+       "n": 100
+      },
+      "84": {
+       "ad": "confirm_reservation",
+       "n": 100
+      },
+      "85": {
+       "ad": "cook_time",
+       "n": 100
+      },
+      "86": {
+       "ad": "damaged_card",
+       "n": 100
+      },
+      "87": {
+       "ad": "reset_settings",
+       "n": 100
+      },
+      "88": {
+       "ad": "pin_change",
+       "n": 100
+      },
+      "89": {
+       "ad": "replacement_card_duration",
+       "n": 100
+      },
+      "90": {
+       "ad": "new_card",
+       "n": 100
+      },
+      "91": {
+       "ad": "roll_dice",
+       "n": 100
+      },
+      "92": {
+       "ad": "income",
+       "n": 100
+      },
+      "93": {
+       "ad": "taxes",
+       "n": 100
+      },
+      "94": {
+       "ad": "date",
+       "n": 100
+      },
+      "95": {
+       "ad": "who_made_you",
+       "n": 100
+      },
+      "96": {
+       "ad": "pto_request",
+       "n": 100
+      },
+      "97": {
+       "ad": "tire_pressure",
+       "n": 100
+      },
+      "98": {
+       "ad": "how_old_are_you",
+       "n": 99
+      },
+      "99": {
+       "ad": "rollover_401k",
+       "n": 100
+      },
+      "100": {
+       "ad": "pto_request_status",
+       "n": 100
+      },
+      "101": {
+       "ad": "how_busy",
+       "n": 100
+      },
+      "102": {
+       "ad": "application_status",
+       "n": 100
+      },
+      "103": {
+       "ad": "recipe",
+       "n": 100
+      },
+      "104": {
+       "ad": "calendar_update",
+       "n": 100
+      },
+      "105": {
+       "ad": "play_music",
+       "n": 100
+      },
+      "106": {
+       "ad": "yes",
+       "n": 100
+      },
+      "107": {
+       "ad": "direct_deposit",
+       "n": 100
+      },
+      "108": {
+       "ad": "credit_limit_change",
+       "n": 100
+      },
+      "109": {
+       "ad": "gas",
+       "n": 100
+      },
+      "110": {
+       "ad": "pay_bill",
+       "n": 100
+      },
+      "111": {
+       "ad": "ingredients_list",
+       "n": 100
+      },
+      "112": {
+       "ad": "lost_luggage",
+       "n": 100
+      },
+      "113": {
+       "ad": "goodbye",
+       "n": 100
+      },
+      "114": {
+       "ad": "what_can_i_ask_you",
+       "n": 100
+      },
+      "115": {
+       "ad": "book_hotel",
+       "n": 100
+      },
+      "116": {
+       "ad": "are_you_a_bot",
+       "n": 100
+      },
+      "117": {
+       "ad": "next_song",
+       "n": 100
+      },
+      "118": {
+       "ad": "change_speed",
+       "n": 100
+      },
+      "119": {
+       "ad": "plug_type",
+       "n": 100
+      },
+      "120": {
+       "ad": "maybe",
+       "n": 100
+      },
+      "121": {
+       "ad": "w2",
+       "n": 100
+      },
+      "122": {
+       "ad": "oil_change_when",
+       "n": 100
+      },
+      "123": {
+       "ad": "thank_you",
+       "n": 100
+      },
+      "124": {
+       "ad": "shopping_list_update",
+       "n": 100
+      },
+      "125": {
+       "ad": "pto_balance",
+       "n": 100
+      },
+      "126": {
+       "ad": "order_checks",
+       "n": 100
+      },
+      "127": {
+       "ad": "travel_alert",
+       "n": 100
+      },
+      "128": {
+       "ad": "fun_fact",
+       "n": 100
+      },
+      "129": {
+       "ad": "sync_device",
+       "n": 100
+      },
+      "130": {
+       "ad": "schedule_maintenance",
+       "n": 100
+      },
+      "131": {
+       "ad": "apr",
+       "n": 100
+      },
+      "132": {
+       "ad": "transfer",
+       "n": 100
+      },
+      "133": {
+       "ad": "ingredient_substitution",
+       "n": 100
+      },
+      "134": {
+       "ad": "calories",
+       "n": 100
+      },
+      "135": {
+       "ad": "current_location",
+       "n": 100
+      },
+      "136": {
+       "ad": "international_fees",
+       "n": 100
+      },
+      "137": {
+       "ad": "calculator",
+       "n": 100
+      },
+      "138": {
+       "ad": "definition",
+       "n": 100
+      },
+      "139": {
+       "ad": "next_holiday",
+       "n": 100
+      },
+      "140": {
+       "ad": "update_playlist",
+       "n": 100
+      },
+      "141": {
+       "ad": "mpg",
+       "n": 100
+      },
+      "142": {
+       "ad": "min_payment",
+       "n": 100
+      },
+      "143": {
+       "ad": "change_user_name",
+       "n": 100
+      },
+      "144": {
+       "ad": "restaurant_suggestion",
+       "n": 100
+      },
+      "145": {
+       "ad": "travel_notification",
+       "n": 100
+      },
+      "146": {
+       "ad": "cancel",
+       "n": 100
+      },
+      "147": {
+       "ad": "pto_used",
+       "n": 100
+      },
+      "148": {
+       "ad": "travel_suggestion",
+       "n": 100
+      },
+      "149": {
+       "ad": "change_volume",
+       "n": 100
+      }
+     },
+     "dengesizlik_orani_max_min": 1.01,
+     "uzunluk": {
+      "kelime_ort": 8.34,
+      "kelime_medyan": 8.0,
+      "kelime_p95": 14.0,
+      "kelime_min": 1,
+      "kelime_max": 28,
+      "karakter_ort": 39.91,
+      "karakter_max": 136
+     }
+    },
+    "val": {
+     "sinif": {
+      "0": {
+       "ad": "restaurant_reviews",
+       "n": 7
+      },
+      "1": {
+       "ad": "nutrition_info",
+       "n": 7
+      },
+      "2": {
+       "ad": "account_blocked",
+       "n": 7
+      },
+      "3": {
+       "ad": "oil_change_how",
+       "n": 7
+      },
+      "4": {
+       "ad": "time",
+       "n": 7
+      },
+      "5": {
+       "ad": "weather",
+       "n": 7
+      },
+      "6": {
+       "ad": "redeem_rewards",
+       "n": 6
+      },
+      "7": {
+       "ad": "interest_rate",
+       "n": 7
+      },
+      "8": {
+       "ad": "gas_type",
+       "n": 6
+      },
+      "9": {
+       "ad": "accept_reservations",
+       "n": 6
+      },
+      "10": {
+       "ad": "smart_home",
+       "n": 7
+      },
+      "11": {
+       "ad": "user_name",
+       "n": 6
+      },
+      "12": {
+       "ad": "report_lost_card",
+       "n": 7
+      },
+      "13": {
+       "ad": "repeat",
+       "n": 7
+      },
+      "14": {
+       "ad": "whisper_mode",
+       "n": 7
+      },
+      "15": {
+       "ad": "what_are_your_hobbies",
+       "n": 7
+      },
+      "16": {
+       "ad": "order",
+       "n": 7
+      },
+      "17": {
+       "ad": "jump_start",
+       "n": 7
+      },
+      "18": {
+       "ad": "schedule_meeting",
+       "n": 7
+      },
+      "19": {
+       "ad": "meeting_schedule",
+       "n": 7
+      },
+      "20": {
+       "ad": "freeze_account",
+       "n": 6
+      },
+      "21": {
+       "ad": "what_song",
+       "n": 7
+      },
+      "22": {
+       "ad": "meaning_of_life",
+       "n": 6
+      },
+      "23": {
+       "ad": "restaurant_reservation",
+       "n": 7
+      },
+      "24": {
+       "ad": "traffic",
+       "n": 6
+      },
+      "25": {
+       "ad": "make_call",
+       "n": 6
+      },
+      "26": {
+       "ad": "text",
+       "n": 7
+      },
+      "27": {
+       "ad": "bill_balance",
+       "n": 6
+      },
+      "28": {
+       "ad": "improve_credit_score",
+       "n": 7
+      },
+      "29": {
+       "ad": "change_language",
+       "n": 6
+      },
+      "30": {
+       "ad": "no",
+       "n": 7
+      },
+      "31": {
+       "ad": "measurement_conversion",
+       "n": 7
+      },
+      "32": {
+       "ad": "timer",
+       "n": 6
+      },
+      "33": {
+       "ad": "flip_coin",
+       "n": 7
+      },
+      "34": {
+       "ad": "do_you_have_pets",
+       "n": 7
+      },
+      "35": {
+       "ad": "balance",
+       "n": 6
+      },
+      "36": {
+       "ad": "tell_joke",
+       "n": 6
+      },
+      "37": {
+       "ad": "last_maintenance",
+       "n": 7
+      },
+      "38": {
+       "ad": "exchange_rate",
+       "n": 7
+      },
+      "39": {
+       "ad": "uber",
+       "n": 7
+      },
+      "40": {
+       "ad": "car_rental",
+       "n": 6
+      },
+      "41": {
+       "ad": "credit_limit",
+       "n": 7
+      },
+      "42": {
+       "ad": "shopping_list",
+       "n": 6
+      },
+      "43": {
+       "ad": "expiration_date",
+       "n": 6
+      },
+      "44": {
+       "ad": "routing",
+       "n": 7
+      },
+      "45": {
+       "ad": "meal_suggestion",
+       "n": 7
+      },
+      "46": {
+       "ad": "tire_change",
+       "n": 7
+      },
+      "47": {
+       "ad": "todo_list",
+       "n": 7
+      },
+      "48": {
+       "ad": "card_declined",
+       "n": 6
+      },
+      "49": {
+       "ad": "rewards_balance",
+       "n": 7
+      },
+      "50": {
+       "ad": "change_accent",
+       "n": 7
+      },
+      "51": {
+       "ad": "vaccines",
+       "n": 6
+      },
+      "52": {
+       "ad": "reminder_update",
+       "n": 7
+      },
+      "53": {
+       "ad": "food_last",
+       "n": 7
+      },
+      "54": {
+       "ad": "change_ai_name",
+       "n": 6
+      },
+      "55": {
+       "ad": "bill_due",
+       "n": 7
+      },
+      "56": {
+       "ad": "who_do_you_work_for",
+       "n": 7
+      },
+      "57": {
+       "ad": "share_location",
+       "n": 7
+      },
+      "58": {
+       "ad": "international_visa",
+       "n": 7
+      },
+      "59": {
+       "ad": "calendar",
+       "n": 6
+      },
+      "60": {
+       "ad": "translate",
+       "n": 7
+      },
+      "61": {
+       "ad": "carry_on",
+       "n": 6
+      },
+      "62": {
+       "ad": "book_flight",
+       "n": 7
+      },
+      "63": {
+       "ad": "insurance_change",
+       "n": 6
+      },
+      "64": {
+       "ad": "todo_list_update",
+       "n": 7
+      },
+      "65": {
+       "ad": "timezone",
+       "n": 7
+      },
+      "66": {
+       "ad": "cancel_reservation",
+       "n": 7
+      },
+      "67": {
+       "ad": "transactions",
+       "n": 7
+      },
+      "68": {
+       "ad": "credit_score",
+       "n": 6
+      },
+      "69": {
+       "ad": "report_fraud",
+       "n": 7
+      },
+      "70": {
+       "ad": "spending_history",
+       "n": 7
+      },
+      "71": {
+       "ad": "directions",
+       "n": 7
+      },
+      "72": {
+       "ad": "spelling",
+       "n": 7
+      },
+      "73": {
+       "ad": "insurance",
+       "n": 6
+      },
+      "74": {
+       "ad": "what_is_your_name",
+       "n": 6
+      },
+      "75": {
+       "ad": "reminder",
+       "n": 7
+      },
+      "76": {
+       "ad": "where_are_you_from",
+       "n": 7
+      },
+      "77": {
+       "ad": "distance",
+       "n": 6
+      },
+      "78": {
+       "ad": "payday",
+       "n": 7
+      },
+      "79": {
+       "ad": "flight_status",
+       "n": 6
+      },
+      "80": {
+       "ad": "find_phone",
+       "n": 7
+      },
+      "81": {
+       "ad": "greeting",
+       "n": 7
+      },
+      "82": {
+       "ad": "alarm",
+       "n": 6
+      },
+      "83": {
+       "ad": "order_status",
+       "n": 7
+      },
+      "84": {
+       "ad": "confirm_reservation",
+       "n": 7
+      },
+      "85": {
+       "ad": "cook_time",
+       "n": 7
+      },
+      "86": {
+       "ad": "damaged_card",
+       "n": 7
+      },
+      "87": {
+       "ad": "reset_settings",
+       "n": 7
+      },
+      "88": {
+       "ad": "pin_change",
+       "n": 7
+      },
+      "89": {
+       "ad": "replacement_card_duration",
+       "n": 7
+      },
+      "90": {
+       "ad": "new_card",
+       "n": 7
+      },
+      "91": {
+       "ad": "roll_dice",
+       "n": 6
+      },
+      "92": {
+       "ad": "income",
+       "n": 6
+      },
+      "93": {
+       "ad": "taxes",
+       "n": 6
+      },
+      "94": {
+       "ad": "date",
+       "n": 6
+      },
+      "95": {
+       "ad": "who_made_you",
+       "n": 7
+      },
+      "96": {
+       "ad": "pto_request",
+       "n": 7
+      },
+      "97": {
+       "ad": "tire_pressure",
+       "n": 7
+      },
+      "98": {
+       "ad": "how_old_are_you",
+       "n": 6
+      },
+      "99": {
+       "ad": "rollover_401k",
+       "n": 6
+      },
+      "100": {
+       "ad": "pto_request_status",
+       "n": 6
+      },
+      "101": {
+       "ad": "how_busy",
+       "n": 7
+      },
+      "102": {
+       "ad": "application_status",
+       "n": 6
+      },
+      "103": {
+       "ad": "recipe",
+       "n": 6
+      },
+      "104": {
+       "ad": "calendar_update",
+       "n": 7
+      },
+      "105": {
+       "ad": "play_music",
+       "n": 7
+      },
+      "106": {
+       "ad": "yes",
+       "n": 7
+      },
+      "107": {
+       "ad": "direct_deposit",
+       "n": 7
+      },
+      "108": {
+       "ad": "credit_limit_change",
+       "n": 6
+      },
+      "109": {
+       "ad": "gas",
+       "n": 6
+      },
+      "110": {
+       "ad": "pay_bill",
+       "n": 7
+      },
+      "111": {
+       "ad": "ingredients_list",
+       "n": 7
+      },
+      "112": {
+       "ad": "lost_luggage",
+       "n": 7
+      },
+      "113": {
+       "ad": "goodbye",
+       "n": 7
+      },
+      "114": {
+       "ad": "what_can_i_ask_you",
+       "n": 6
+      },
+      "115": {
+       "ad": "book_hotel",
+       "n": 7
+      },
+      "116": {
+       "ad": "are_you_a_bot",
+       "n": 7
+      },
+      "117": {
+       "ad": "next_song",
+       "n": 6
+      },
+      "118": {
+       "ad": "change_speed",
+       "n": 7
+      },
+      "119": {
+       "ad": "plug_type",
+       "n": 7
+      },
+      "120": {
+       "ad": "maybe",
+       "n": 7
+      },
+      "121": {
+       "ad": "w2",
+       "n": 7
+      },
+      "122": {
+       "ad": "oil_change_when",
+       "n": 6
+      },
+      "123": {
+       "ad": "thank_you",
+       "n": 6
+      },
+      "124": {
+       "ad": "shopping_list_update",
+       "n": 7
+      },
+      "125": {
+       "ad": "pto_balance",
+       "n": 6
+      },
+      "126": {
+       "ad": "order_checks",
+       "n": 6
+      },
+      "127": {
+       "ad": "travel_alert",
+       "n": 7
+      },
+      "128": {
+       "ad": "fun_fact",
+       "n": 7
+      },
+      "129": {
+       "ad": "sync_device",
+       "n": 7
+      },
+      "130": {
+       "ad": "schedule_maintenance",
+       "n": 7
+      },
+      "131": {
+       "ad": "apr",
+       "n": 7
+      },
+      "132": {
+       "ad": "transfer",
+       "n": 7
+      },
+      "133": {
+       "ad": "ingredient_substitution",
+       "n": 6
+      },
+      "134": {
+       "ad": "calories",
+       "n": 7
+      },
+      "135": {
+       "ad": "current_location",
+       "n": 6
+      },
+      "136": {
+       "ad": "international_fees",
+       "n": 7
+      },
+      "137": {
+       "ad": "calculator",
+       "n": 7
+      },
+      "138": {
+       "ad": "definition",
+       "n": 7
+      },
+      "139": {
+       "ad": "next_holiday",
+       "n": 7
+      },
+      "140": {
+       "ad": "update_playlist",
+       "n": 6
+      },
+      "141": {
+       "ad": "mpg",
+       "n": 6
+      },
+      "142": {
+       "ad": "min_payment",
+       "n": 7
+      },
+      "143": {
+       "ad": "change_user_name",
+       "n": 7
+      },
+      "144": {
+       "ad": "restaurant_suggestion",
+       "n": 7
+      },
+      "145": {
+       "ad": "travel_notification",
+       "n": 6
+      },
+      "146": {
+       "ad": "cancel",
+       "n": 7
+      },
+      "147": {
+       "ad": "pto_used",
+       "n": 7
+      },
+      "148": {
+       "ad": "travel_suggestion",
+       "n": 7
+      },
+      "149": {
+       "ad": "change_volume",
+       "n": 7
+      }
+     },
+     "dengesizlik_orani_max_min": 1.167,
+     "uzunluk": {
+      "kelime_ort": 8.27,
+      "kelime_medyan": 8.0,
+      "kelime_p95": 15.0,
+      "kelime_min": 1,
+      "kelime_max": 24,
+      "karakter_ort": 39.82,
+      "karakter_max": 114
+     }
+    },
+    "test": {
+     "sinif": {
+      "0": {
+       "ad": "restaurant_reviews",
+       "n": 30
+      },
+      "1": {
+       "ad": "nutrition_info",
+       "n": 30
+      },
+      "2": {
+       "ad": "account_blocked",
+       "n": 30
+      },
+      "3": {
+       "ad": "oil_change_how",
+       "n": 30
+      },
+      "4": {
+       "ad": "time",
+       "n": 30
+      },
+      "5": {
+       "ad": "weather",
+       "n": 30
+      },
+      "6": {
+       "ad": "redeem_rewards",
+       "n": 30
+      },
+      "7": {
+       "ad": "interest_rate",
+       "n": 30
+      },
+      "8": {
+       "ad": "gas_type",
+       "n": 30
+      },
+      "9": {
+       "ad": "accept_reservations",
+       "n": 30
+      },
+      "10": {
+       "ad": "smart_home",
+       "n": 30
+      },
+      "11": {
+       "ad": "user_name",
+       "n": 30
+      },
+      "12": {
+       "ad": "report_lost_card",
+       "n": 30
+      },
+      "13": {
+       "ad": "repeat",
+       "n": 30
+      },
+      "14": {
+       "ad": "whisper_mode",
+       "n": 30
+      },
+      "15": {
+       "ad": "what_are_your_hobbies",
+       "n": 30
+      },
+      "16": {
+       "ad": "order",
+       "n": 30
+      },
+      "17": {
+       "ad": "jump_start",
+       "n": 30
+      },
+      "18": {
+       "ad": "schedule_meeting",
+       "n": 30
+      },
+      "19": {
+       "ad": "meeting_schedule",
+       "n": 30
+      },
+      "20": {
+       "ad": "freeze_account",
+       "n": 30
+      },
+      "21": {
+       "ad": "what_song",
+       "n": 30
+      },
+      "22": {
+       "ad": "meaning_of_life",
+       "n": 30
+      },
+      "23": {
+       "ad": "restaurant_reservation",
+       "n": 30
+      },
+      "24": {
+       "ad": "traffic",
+       "n": 30
+      },
+      "25": {
+       "ad": "make_call",
+       "n": 30
+      },
+      "26": {
+       "ad": "text",
+       "n": 30
+      },
+      "27": {
+       "ad": "bill_balance",
+       "n": 30
+      },
+      "28": {
+       "ad": "improve_credit_score",
+       "n": 30
+      },
+      "29": {
+       "ad": "change_language",
+       "n": 30
+      },
+      "30": {
+       "ad": "no",
+       "n": 30
+      },
+      "31": {
+       "ad": "measurement_conversion",
+       "n": 30
+      },
+      "32": {
+       "ad": "timer",
+       "n": 30
+      },
+      "33": {
+       "ad": "flip_coin",
+       "n": 30
+      },
+      "34": {
+       "ad": "do_you_have_pets",
+       "n": 30
+      },
+      "35": {
+       "ad": "balance",
+       "n": 30
+      },
+      "36": {
+       "ad": "tell_joke",
+       "n": 30
+      },
+      "37": {
+       "ad": "last_maintenance",
+       "n": 30
+      },
+      "38": {
+       "ad": "exchange_rate",
+       "n": 30
+      },
+      "39": {
+       "ad": "uber",
+       "n": 30
+      },
+      "40": {
+       "ad": "car_rental",
+       "n": 30
+      },
+      "41": {
+       "ad": "credit_limit",
+       "n": 30
+      },
+      "42": {
+       "ad": "shopping_list",
+       "n": 30
+      },
+      "43": {
+       "ad": "expiration_date",
+       "n": 30
+      },
+      "44": {
+       "ad": "routing",
+       "n": 30
+      },
+      "45": {
+       "ad": "meal_suggestion",
+       "n": 30
+      },
+      "46": {
+       "ad": "tire_change",
+       "n": 30
+      },
+      "47": {
+       "ad": "todo_list",
+       "n": 30
+      },
+      "48": {
+       "ad": "card_declined",
+       "n": 30
+      },
+      "49": {
+       "ad": "rewards_balance",
+       "n": 30
+      },
+      "50": {
+       "ad": "change_accent",
+       "n": 30
+      },
+      "51": {
+       "ad": "vaccines",
+       "n": 30
+      },
+      "52": {
+       "ad": "reminder_update",
+       "n": 30
+      },
+      "53": {
+       "ad": "food_last",
+       "n": 30
+      },
+      "54": {
+       "ad": "change_ai_name",
+       "n": 30
+      },
+      "55": {
+       "ad": "bill_due",
+       "n": 30
+      },
+      "56": {
+       "ad": "who_do_you_work_for",
+       "n": 30
+      },
+      "57": {
+       "ad": "share_location",
+       "n": 30
+      },
+      "58": {
+       "ad": "international_visa",
+       "n": 30
+      },
+      "59": {
+       "ad": "calendar",
+       "n": 30
+      },
+      "60": {
+       "ad": "translate",
+       "n": 30
+      },
+      "61": {
+       "ad": "carry_on",
+       "n": 30
+      },
+      "62": {
+       "ad": "book_flight",
+       "n": 30
+      },
+      "63": {
+       "ad": "insurance_change",
+       "n": 30
+      },
+      "64": {
+       "ad": "todo_list_update",
+       "n": 30
+      },
+      "65": {
+       "ad": "timezone",
+       "n": 30
+      },
+      "66": {
+       "ad": "cancel_reservation",
+       "n": 30
+      },
+      "67": {
+       "ad": "transactions",
+       "n": 30
+      },
+      "68": {
+       "ad": "credit_score",
+       "n": 30
+      },
+      "69": {
+       "ad": "report_fraud",
+       "n": 30
+      },
+      "70": {
+       "ad": "spending_history",
+       "n": 30
+      },
+      "71": {
+       "ad": "directions",
+       "n": 30
+      },
+      "72": {
+       "ad": "spelling",
+       "n": 30
+      },
+      "73": {
+       "ad": "insurance",
+       "n": 30
+      },
+      "74": {
+       "ad": "what_is_your_name",
+       "n": 30
+      },
+      "75": {
+       "ad": "reminder",
+       "n": 30
+      },
+      "76": {
+       "ad": "where_are_you_from",
+       "n": 30
+      },
+      "77": {
+       "ad": "distance",
+       "n": 30
+      },
+      "78": {
+       "ad": "payday",
+       "n": 30
+      },
+      "79": {
+       "ad": "flight_status",
+       "n": 30
+      },
+      "80": {
+       "ad": "find_phone",
+       "n": 30
+      },
+      "81": {
+       "ad": "greeting",
+       "n": 30
+      },
+      "82": {
+       "ad": "alarm",
+       "n": 30
+      },
+      "83": {
+       "ad": "order_status",
+       "n": 30
+      },
+      "84": {
+       "ad": "confirm_reservation",
+       "n": 30
+      },
+      "85": {
+       "ad": "cook_time",
+       "n": 30
+      },
+      "86": {
+       "ad": "damaged_card",
+       "n": 30
+      },
+      "87": {
+       "ad": "reset_settings",
+       "n": 30
+      },
+      "88": {
+       "ad": "pin_change",
+       "n": 30
+      },
+      "89": {
+       "ad": "replacement_card_duration",
+       "n": 30
+      },
+      "90": {
+       "ad": "new_card",
+       "n": 30
+      },
+      "91": {
+       "ad": "roll_dice",
+       "n": 30
+      },
+      "92": {
+       "ad": "income",
+       "n": 30
+      },
+      "93": {
+       "ad": "taxes",
+       "n": 30
+      },
+      "94": {
+       "ad": "date",
+       "n": 30
+      },
+      "95": {
+       "ad": "who_made_you",
+       "n": 30
+      },
+      "96": {
+       "ad": "pto_request",
+       "n": 30
+      },
+      "97": {
+       "ad": "tire_pressure",
+       "n": 30
+      },
+      "98": {
+       "ad": "how_old_are_you",
+       "n": 30
+      },
+      "99": {
+       "ad": "rollover_401k",
+       "n": 30
+      },
+      "100": {
+       "ad": "pto_request_status",
+       "n": 30
+      },
+      "101": {
+       "ad": "how_busy",
+       "n": 30
+      },
+      "102": {
+       "ad": "application_status",
+       "n": 30
+      },
+      "103": {
+       "ad": "recipe",
+       "n": 30
+      },
+      "104": {
+       "ad": "calendar_update",
+       "n": 30
+      },
+      "105": {
+       "ad": "play_music",
+       "n": 30
+      },
+      "106": {
+       "ad": "yes",
+       "n": 30
+      },
+      "107": {
+       "ad": "direct_deposit",
+       "n": 30
+      },
+      "108": {
+       "ad": "credit_limit_change",
+       "n": 30
+      },
+      "109": {
+       "ad": "gas",
+       "n": 30
+      },
+      "110": {
+       "ad": "pay_bill",
+       "n": 30
+      },
+      "111": {
+       "ad": "ingredients_list",
+       "n": 30
+      },
+      "112": {
+       "ad": "lost_luggage",
+       "n": 30
+      },
+      "113": {
+       "ad": "goodbye",
+       "n": 30
+      },
+      "114": {
+       "ad": "what_can_i_ask_you",
+       "n": 30
+      },
+      "115": {
+       "ad": "book_hotel",
+       "n": 30
+      },
+      "116": {
+       "ad": "are_you_a_bot",
+       "n": 30
+      },
+      "117": {
+       "ad": "next_song",
+       "n": 30
+      },
+      "118": {
+       "ad": "change_speed",
+       "n": 30
+      },
+      "119": {
+       "ad": "plug_type",
+       "n": 30
+      },
+      "120": {
+       "ad": "maybe",
+       "n": 30
+      },
+      "121": {
+       "ad": "w2",
+       "n": 30
+      },
+      "122": {
+       "ad": "oil_change_when",
+       "n": 30
+      },
+      "123": {
+       "ad": "thank_you",
+       "n": 30
+      },
+      "124": {
+       "ad": "shopping_list_update",
+       "n": 30
+      },
+      "125": {
+       "ad": "pto_balance",
+       "n": 30
+      },
+      "126": {
+       "ad": "order_checks",
+       "n": 30
+      },
+      "127": {
+       "ad": "travel_alert",
+       "n": 30
+      },
+      "128": {
+       "ad": "fun_fact",
+       "n": 30
+      },
+      "129": {
+       "ad": "sync_device",
+       "n": 30
+      },
+      "130": {
+       "ad": "schedule_maintenance",
+       "n": 30
+      },
+      "131": {
+       "ad": "apr",
+       "n": 30
+      },
+      "132": {
+       "ad": "transfer",
+       "n": 30
+      },
+      "133": {
+       "ad": "ingredient_substitution",
+       "n": 30
+      },
+      "134": {
+       "ad": "calories",
+       "n": 30
+      },
+      "135": {
+       "ad": "current_location",
+       "n": 30
+      },
+      "136": {
+       "ad": "international_fees",
+       "n": 30
+      },
+      "137": {
+       "ad": "calculator",
+       "n": 30
+      },
+      "138": {
+       "ad": "definition",
+       "n": 30
+      },
+      "139": {
+       "ad": "next_holiday",
+       "n": 30
+      },
+      "140": {
+       "ad": "update_playlist",
+       "n": 30
+      },
+      "141": {
+       "ad": "mpg",
+       "n": 30
+      },
+      "142": {
+       "ad": "min_payment",
+       "n": 30
+      },
+      "143": {
+       "ad": "change_user_name",
+       "n": 30
+      },
+      "144": {
+       "ad": "restaurant_suggestion",
+       "n": 30
+      },
+      "145": {
+       "ad": "travel_notification",
+       "n": 30
+      },
+      "146": {
+       "ad": "cancel",
+       "n": 30
+      },
+      "147": {
+       "ad": "pto_used",
+       "n": 30
+      },
+      "148": {
+       "ad": "travel_suggestion",
+       "n": 30
+      },
+      "149": {
+       "ad": "change_volume",
+       "n": 30
+      }
+     },
+     "dengesizlik_orani_max_min": 1.0,
+     "uzunluk": {
+      "kelime_ort": 8.19,
+      "kelime_medyan": 8.0,
+      "kelime_p95": 14.0,
+      "kelime_min": 1,
+      "kelime_max": 25,
+      "karakter_ort": 39.31,
+      "karakter_max": 125
+     }
+    }
+   },
+   "val_kaynagi": "resmi validation; bos/test-cakisan cikarildi (3000 kaldi) -> seed=1234 sinif-katmanli 1000 alt orneklem (kalan 2000 resmi val satiri kullanilmaz)",
+   "splits_json_sha256": "57c2506ff2a7566483833082f5fdaebb4711b7e96334d98173b54b73168716c9",
+   "literatur_uyum": {
+    "kaynak": "Larson vd. 2019 (EMNLP), CLINC150 'plus' (in-scope + oos)",
+    "train": {
+     "literatur": 15250,
+     "hf_ham": 15250,
+     "fark": 0
+    },
+    "validation": {
+     "literatur": 3100,
+     "hf_ham": 3100,
+     "fark": 0
+    },
+    "test": {
+     "literatur": 5500,
+     "hf_ham": 5500,
+     "fark": 0
+    },
+    "sinif_sayisi": {
+     "literatur": 151,
+     "olculen": 151
+    },
+    "inscope_train": {
+     "literatur": 15000,
+     "hf_ham": 15000,
+     "fark": 0
+    },
+    "inscope_validation": {
+     "literatur": 3000,
+     "hf_ham": 3000,
+     "fark": 0
+    },
+    "inscope_test": {
+     "literatur": 4500,
+     "hf_ham": 4500,
+     "fark": 0
+    },
+    "inscope_sinif_sayisi": {
+     "literatur": 150,
+     "olculen": 150
+    }
+   },
+   "v1_havuz_boyu_cakismasi": []
+  },
+  "dbpedia14": {
+   "hf_id": "fancyzhx/dbpedia_14",
+   "revision": "9abd46cf7fc8b4c64290f26993c540b92aa145ac",
+   "secim_gerekce": "Kanonik `fancyzhx/dbpedia_14` (eski `dbpedia_14`). Metin = title + ' ' + content (Zhang vd. 2015 ve v1 SetFit/ag_news ile ayni birlestirme kurali: baslik + govde).",
+   "hub_last_modified": "2024-01-22 11:57:58+00:00",
+   "hub_kart_lisans": [
+    "cc-by-sa-3.0"
+   ],
+   "lisans_not": "CC BY-SA 3.0 + GNU FDL (Hub karti ve Lisans bolumu). Atif: Zhang vd. 2015; Lehmann vd. 2015 (DBpedia). Wikipedia ozetleri; ShareAlike yukumlulugu turev veri dagitiminda gecerlidir.",
+   "ham_dosyalar": {
+    "dbpedia_14/train-00000-of-00001.parquet": {
+     "boyut_bayt": 106151899,
+     "hub_boyut": 106151899,
+     "sha256": "0640e4664a99cc94c47db1d7b2e01c14455d5bbecb8183ad1f93bde59f3f28ee",
+     "git_blob_sha1": "51f3298a44b3af96aea51466a3484ed50773ca8b",
+     "resmi_ref": "LFS sha256",
+     "resmi_deger": "0640e4664a99cc94c47db1d7b2e01c14455d5bbecb8183ad1f93bde59f3f28ee",
+     "eslesme": true
+    },
+    "dbpedia_14/test-00000-of-00001.parquet": {
+     "boyut_bayt": 13272475,
+     "hub_boyut": 13272475,
+     "sha256": "05fed41640e97f93ffd442757f6a84170348cf0c7500ecbda9e95ddcd928c631",
+     "git_blob_sha1": "856469bd7764c4e5dbf99a9748fe075e464f5131",
+     "resmi_ref": "LFS sha256",
+     "resmi_deger": "05fed41640e97f93ffd442757f6a84170348cf0c7500ecbda9e95ddcd928c631",
+     "eslesme": true
+    }
+   },
+   "ham_satir": {
+    "train": 560000,
+    "test": 70000
+   },
+   "ham_sinif_sayisi": 14,
+   "etiket_adlari": {
+    "0": "Company",
+    "1": "EducationalInstitution",
+    "2": "Artist",
+    "3": "Athlete",
+    "4": "OfficeHolder",
+    "5": "MeanOfTransportation",
+    "6": "Building",
+    "7": "NaturalPlace",
+    "8": "Village",
+    "9": "Animal",
+    "10": "Plant",
+    "11": "Album",
+    "12": "Film",
+    "13": "WrittenWork"
+   },
+   "bos_metin": {
+    "train": 0,
+    "test": 0
+   },
+   "sizinti_ham": {
+    "train_kesisim_test": {
+     "satir": 0,
+     "benzersiz": 0
+    },
+    "train_kesisim_test_gevsek": {
+     "satir": 1,
+     "benzersiz": 1
+    },
+    "train_ic_yinelenen_satir": 1,
+    "train_ic_etiket_catismali_metin": 0,
+    "test_ic_yinelenen_satir": 0,
+    "test_ic_etiket_catismali_metin": 0,
+    "train_test_ayni_metin_farkli_etiket": 0
+   },
+   "test_alt_orneklem": {
+    "uygulandi": true,
+    "tam": 70000,
+    "alt": 5000,
+    "seed": 1234,
+    "yontem": "sklearn train_test_split(stratify=label) -- yalniz etiket sayimi"
+   },
+   "sizinti_son": {
+    "havuz_kesisim_test": 0,
+    "havuz_kesisim_test_tam": 0,
+    "havuz_kesisim_val": 0,
+    "val_kesisim_test": 0,
+    "havuz_ic_yinelenen": 0,
+    "val_ic_yinelenen": 0,
+    "test_ic_yinelenen_dokunulmadi": 0,
+    "test_bos_metin_dokunulmadi": 0,
+    "gevsek_havuz_kesisim_test_bilgi": 0
+   },
+   "cikarilan_sayilar": {
+    "bos_metin": 0,
+    "train_ici_yinelenen": 1,
+    "test_ile_cakisan": 0,
+    "val_ile_cakisan": 0
+   },
+   "val_sinif_min": 71,
+   "val_sinif_sayisi": 14,
+   "havuz_sinif_sayisi": 14,
+   "test_sinif_sayisi": 14,
+   "dosyalar": {
+    "pool": {
+     "dosya": "data/dbpedia14/pool.parquet",
+     "satir": 558999,
+     "sha256": "1cd0364592cace6e57279375eaffe640e24451755b4ababc12c2ab94116b7192",
+     "icerik_sha256": "94a9159080f468868b307e79e7b7e791d3302dc14ac1fa60cacc6f4084742e54",
+     "boyut_bayt": 96019817
+    },
+    "val": {
+     "dosya": "data/dbpedia14/val.parquet",
+     "satir": 1000,
+     "sha256": "0cdfe29da0ccb1291d9e32428a1e6f540fb46368f954465c00d35c7512712b75",
+     "icerik_sha256": "1fdeaf41c6ed5de40f1314dd4dd07739dca3e30279df7a3351c8b04cd211e61e",
+     "boyut_bayt": 181505
+    },
+    "test": {
+     "dosya": "data/dbpedia14/test.parquet",
+     "satir": 5000,
+     "sha256": "b3c918aeb44dad0e5b5a33d7e1856fffd525ee00f98cd877ac0129ac22bee7be",
+     "icerik_sha256": "f57a0a36bcd297ee26c86bcb3a248b0b440dd5c34a2cc5b018045c2455596c5f",
+     "boyut_bayt": 884154
+    }
+   },
+   "dagilim": {
+    "pool": {
+     "sinif": {
+      "0": {
+       "ad": "Company",
+       "n": 39928
+      },
+      "1": {
+       "ad": "EducationalInstitution",
+       "n": 39929
+      },
+      "2": {
+       "ad": "Artist",
+       "n": 39928
+      },
+      "3": {
+       "ad": "Athlete",
+       "n": 39929
+      },
+      "4": {
+       "ad": "OfficeHolder",
+       "n": 39928
+      },
+      "5": {
+       "ad": "MeanOfTransportation",
+       "n": 39928
+      },
+      "6": {
+       "ad": "Building",
+       "n": 39928
+      },
+      "7": {
+       "ad": "NaturalPlace",
+       "n": 39928
+      },
+      "8": {
+       "ad": "Village",
+       "n": 39929
+      },
+      "9": {
+       "ad": "Animal",
+       "n": 39928
+      },
+      "10": {
+       "ad": "Plant",
+       "n": 39929
+      },
+      "11": {
+       "ad": "Album",
+       "n": 39929
+      },
+      "12": {
+       "ad": "Film",
+       "n": 39929
+      },
+      "13": {
+       "ad": "WrittenWork",
+       "n": 39929
+      }
+     },
+     "dengesizlik_orani_max_min": 1.0,
+     "uzunluk": {
+      "kelime_ort": 48.87,
+      "kelime_medyan": 49.0,
+      "kelime_p95": 83.0,
+      "kelime_min": 2,
+      "kelime_max": 1485,
+      "karakter_ort": 300.25,
+      "karakter_max": 13573
+     }
+    },
+    "val": {
+     "sinif": {
+      "0": {
+       "ad": "Company",
+       "n": 71
+      },
+      "1": {
+       "ad": "EducationalInstitution",
+       "n": 71
+      },
+      "2": {
+       "ad": "Artist",
+       "n": 72
+      },
+      "3": {
+       "ad": "Athlete",
+       "n": 71
+      },
+      "4": {
+       "ad": "OfficeHolder",
+       "n": 72
+      },
+      "5": {
+       "ad": "MeanOfTransportation",
+       "n": 72
+      },
+      "6": {
+       "ad": "Building",
+       "n": 72
+      },
+      "7": {
+       "ad": "NaturalPlace",
+       "n": 72
+      },
+      "8": {
+       "ad": "Village",
+       "n": 71
+      },
+      "9": {
+       "ad": "Animal",
+       "n": 72
+      },
+      "10": {
+       "ad": "Plant",
+       "n": 71
+      },
+      "11": {
+       "ad": "Album",
+       "n": 71
+      },
+      "12": {
+       "ad": "Film",
+       "n": 71
+      },
+      "13": {
+       "ad": "WrittenWork",
+       "n": 71
+      }
+     },
+     "dengesizlik_orani_max_min": 1.014,
+     "uzunluk": {
+      "kelime_ort": 48.47,
+      "kelime_medyan": 48.0,
+      "kelime_p95": 82.0,
+      "kelime_min": 8,
+      "kelime_max": 169,
+      "karakter_ort": 296.94,
+      "karakter_max": 1103
+     }
+    },
+    "test": {
+     "sinif": {
+      "0": {
+       "ad": "Company",
+       "n": 357
+      },
+      "1": {
+       "ad": "EducationalInstitution",
+       "n": 357
+      },
+      "2": {
+       "ad": "Artist",
+       "n": 357
+      },
+      "3": {
+       "ad": "Athlete",
+       "n": 358
+      },
+      "4": {
+       "ad": "OfficeHolder",
+       "n": 357
+      },
+      "5": {
+       "ad": "MeanOfTransportation",
+       "n": 357
+      },
+      "6": {
+       "ad": "Building",
+       "n": 358
+      },
+      "7": {
+       "ad": "NaturalPlace",
+       "n": 357
+      },
+      "8": {
+       "ad": "Village",
+       "n": 357
+      },
+      "9": {
+       "ad": "Animal",
+       "n": 357
+      },
+      "10": {
+       "ad": "Plant",
+       "n": 357
+      },
+      "11": {
+       "ad": "Album",
+       "n": 357
+      },
+      "12": {
+       "ad": "Film",
+       "n": 357
+      },
+      "13": {
+       "ad": "WrittenWork",
+       "n": 357
+      }
+     },
+     "dengesizlik_orani_max_min": 1.003,
+     "uzunluk": {
+      "kelime_ort": 49.4,
+      "kelime_medyan": 50.0,
+      "kelime_p95": 83.0,
+      "kelime_min": 5,
+      "kelime_max": 158,
+      "karakter_ort": 303.15,
+      "karakter_max": 941
+     }
+    }
+   },
+   "val_kaynagi": "train'den sinif-katmanli ayrildi: seed=1234, n_val=min(1000, floor(0.1*559999))=1000 (aday = bos-olmayan tekil + testle cakismayan train)",
+   "aday_evreni_notu": {
+    "havuz": 558999,
+    "aday_evreni": 20000,
+    "kural": "np.random.RandomState(1234).choice(len(havuz), 20000, replace=False), sirali (varyantlar/_ortak/gomme.py ana_idx; su an yalniz 'agnews' icin kodlu -- v2 veri adlari eklenmeli)",
+    "aday_sinif_min": 1394,
+    "aday_sinif_max": 1475,
+    "aday_idx_sha256": "9c9b1d21b17460203491d5b4f51ef710e7c1f0b2f0dacc5cd5fee529070315e2"
+   },
+   "splits_json_sha256": "5bf997a62ec3a234e6c5679539f7f8ac48fa4815de76badb6d2d7eff824e3bb0",
+   "literatur_uyum": {
+    "kaynak": "Zhang vd. 2015 (NeurIPS), DBpedia-14",
+    "train": {
+     "literatur": 560000,
+     "hf_ham": 560000,
+     "fark": 0
+    },
+    "test": {
+     "literatur": 70000,
+     "hf_ham": 70000,
+     "fark": 0
+    },
+    "sinif_sayisi": {
+     "literatur": 14,
+     "olculen": 14
+    }
+   },
+   "v1_havuz_boyu_cakismasi": []
+  },
+  "emotion": {
+   "hf_id": "dair-ai/emotion",
+   "revision": "cab853a1dbdf4c42c2b3ef2173804746df8825fe",
+   "secim_gerekce": "Kanonik `dair-ai/emotion`, 'split' yapilandirmasi (16k/2k/2k resmi bolunme). `SetFit/emotion` ayni bolunmenin jsonl kopyasidir; kart lisans bilgisi tasidigi icin kanonik surum secildi.",
+   "hub_last_modified": "2024-08-08 06:10:47+00:00",
+   "hub_kart_lisans": [
+    "other"
+   ],
+   "lisans_not": "Hub karti 'other'; Lisans bolumu: 'The dataset should be used for educational and research purposes only' -> yalniz egitim/arastirma. Atif: Saravia vd. 2018. Twitter iletileri (kullanici adi icermeyen islenmis metin); ek anonimlestirme yapilmadi.",
+   "ham_dosyalar": {
+    "split/train-00000-of-00001.parquet": {
+     "boyut_bayt": 1030740,
+     "hub_boyut": 1030740,
+     "sha256": "10817f0f2ea42358bc62f69a09dfb8bd71701727df6d5a387bea742f3ea06417",
+     "git_blob_sha1": "d46c64d83d3adbee42feb06861be9285e5f1b9c9",
+     "resmi_ref": "LFS sha256",
+     "resmi_deger": "10817f0f2ea42358bc62f69a09dfb8bd71701727df6d5a387bea742f3ea06417",
+     "eslesme": true
+    },
+    "split/validation-00000-of-00001.parquet": {
+     "boyut_bayt": 127466,
+     "hub_boyut": 127466,
+     "sha256": "c70f0e660b5ebd1ea9a37d2a851f516f08a6d6477cdfc11be204e22a2f1102fd",
+     "git_blob_sha1": "304d03fc9b7f3479d0d2b3bec5855d5e5d78e4cb",
+     "resmi_ref": "LFS sha256",
+     "resmi_deger": "c70f0e660b5ebd1ea9a37d2a851f516f08a6d6477cdfc11be204e22a2f1102fd",
+     "eslesme": true
+    },
+    "split/test-00000-of-00001.parquet": {
+     "boyut_bayt": 128987,
+     "hub_boyut": 128987,
+     "sha256": "6f8407fa1ca9c310f55781f082ed73812f6551e8dda2c61973123a121869245b",
+     "git_blob_sha1": "3be97b294d83e0a4d7e236f81dde4e85750f3760",
+     "resmi_ref": "LFS sha256",
+     "resmi_deger": "6f8407fa1ca9c310f55781f082ed73812f6551e8dda2c61973123a121869245b",
+     "eslesme": true
+    }
+   },
+   "ham_satir": {
+    "train": 16000,
+    "validation": 2000,
+    "test": 2000
+   },
+   "ham_sinif_sayisi": 6,
+   "etiket_adlari": {
+    "0": "sadness",
+    "1": "joy",
+    "2": "love",
+    "3": "anger",
+    "4": "fear",
+    "5": "surprise"
+   },
+   "bos_metin": {
+    "train": 0,
+    "validation": 0,
+    "test": 0
+   },
+   "sizinti_ham": {
+    "train_kesisim_test": {
+     "satir": 11,
+     "benzersiz": 11
+    },
+    "train_kesisim_test_gevsek": {
+     "satir": 11,
+     "benzersiz": 11
+    },
+    "train_kesisim_val": {
+     "satir": 5,
+     "benzersiz": 5
+    },
+    "val_kesisim_test": {
+     "satir": 3,
+     "benzersiz": 3
+    },
+    "train_ic_yinelenen_satir": 31,
+    "train_ic_etiket_catismali_metin": 30,
+    "validation_ic_yinelenen_satir": 2,
+    "validation_ic_etiket_catismali_metin": 2,
+    "test_ic_yinelenen_satir": 0,
+    "test_ic_etiket_catismali_metin": 0,
+    "train_test_ayni_metin_farkli_etiket": 11
+   },
+   "test_alt_orneklem": {
+    "uygulandi": false,
+    "tam": 2000,
+    "alt": 2000
+   },
+   "sizinti_son": {
+    "havuz_kesisim_test": 0,
+    "havuz_kesisim_test_tam": 0,
+    "havuz_kesisim_val": 0,
+    "val_kesisim_test": 0,
+    "havuz_ic_yinelenen": 0,
+    "val_ic_yinelenen": 0,
+    "test_ic_yinelenen_dokunulmadi": 0,
+    "test_bos_metin_dokunulmadi": 0,
+    "gevsek_havuz_kesisim_test_bilgi": 0
+   },
+   "cikarilan_sayilar": {
+    "bos_metin": 0,
+    "train_ici_yinelenen": 31,
+    "test_ile_cakisan": 11,
+    "val_bos_metin_val_idx": 0,
+    "val_test_ile_cakisan_val_idx": 3,
+    "val_ile_cakisan": 2
+   },
+   "val_sinif_min": 40,
+   "val_sinif_sayisi": 6,
+   "havuz_sinif_sayisi": 6,
+   "test_sinif_sayisi": 6,
+   "dosyalar": {
+    "pool": {
+     "dosya": "data/emotion/pool.parquet",
+     "satir": 15956,
+     "sha256": "be7a7866c521550d8bcf57a497cea3e44c8025ea1948e32422797990752067a1",
+     "icerik_sha256": "4c9450191d2d5ac39012dc752863badd3edd32c2ea7f4edc00e94b67584399ea",
+     "boyut_bayt": 990266
+    },
+    "val": {
+     "dosya": "data/emotion/val.parquet",
+     "satir": 1000,
+     "sha256": "1afcb5b58230394d8c9ef565284889354eadffa5036c9b057b9b9a9931f169a2",
+     "icerik_sha256": "ff6b69a0fc607f4af5f36b062ed6ee672eee40c6f9a491b11d2b406ed578d6cd",
+     "boyut_bayt": 63932
+    },
+    "test": {
+     "dosya": "data/emotion/test.parquet",
+     "satir": 2000,
+     "sha256": "3e26bd6a3bea387bd7e78141493b9e10f63776fabcec4c091779a8a0809140b5",
+     "icerik_sha256": "13b36536800fad763015c408aa4bb83053a5fc76f341b25ccf5136b21c0b6705",
+     "boyut_bayt": 126052
+    }
+   },
+   "dagilim": {
+    "pool": {
+     "sinif": {
+      "0": {
+       "ad": "sadness",
+       "n": 4663
+      },
+      "1": {
+       "ad": "joy",
+       "n": 5346
+      },
+      "2": {
+       "ad": "love",
+       "n": 1295
+      },
+      "3": {
+       "ad": "anger",
+       "n": 2155
+      },
+      "4": {
+       "ad": "fear",
+       "n": 1930
+      },
+      "5": {
+       "ad": "surprise",
+       "n": 567
+      }
+     },
+     "dengesizlik_orani_max_min": 9.429,
+     "uzunluk": {
+      "kelime_ort": 19.17,
+      "kelime_medyan": 17.0,
+      "kelime_p95": 41.0,
+      "kelime_min": 2,
+      "kelime_max": 66,
+      "karakter_ort": 96.88,
+      "karakter_max": 300
+     }
+    },
+    "val": {
+     "sinif": {
+      "0": {
+       "ad": "sadness",
+       "n": 275
+      },
+      "1": {
+       "ad": "joy",
+       "n": 352
+      },
+      "2": {
+       "ad": "love",
+       "n": 89
+      },
+      "3": {
+       "ad": "anger",
+       "n": 138
+      },
+      "4": {
+       "ad": "fear",
+       "n": 106
+      },
+      "5": {
+       "ad": "surprise",
+       "n": 40
+      }
+     },
+     "dengesizlik_orani_max_min": 8.8,
+     "uzunluk": {
+      "kelime_ort": 19.09,
+      "kelime_medyan": 17.0,
+      "kelime_p95": 40.0,
+      "kelime_min": 3,
+      "kelime_max": 61,
+      "karakter_ort": 96.61,
+      "karakter_max": 295
+     }
+    },
+    "test": {
+     "sinif": {
+      "0": {
+       "ad": "sadness",
+       "n": 581
+      },
+      "1": {
+       "ad": "joy",
+       "n": 695
+      },
+      "2": {
+       "ad": "love",
+       "n": 159
+      },
+      "3": {
+       "ad": "anger",
+       "n": 275
+      },
+      "4": {
+       "ad": "fear",
+       "n": 224
+      },
+      "5": {
+       "ad": "surprise",
+       "n": 66
+      }
+     },
+     "dengesizlik_orani_max_min": 10.53,
+     "uzunluk": {
+      "kelime_ort": 19.15,
+      "kelime_medyan": 17.0,
+      "kelime_p95": 41.0,
+      "kelime_min": 3,
+      "kelime_max": 61,
+      "karakter_ort": 96.59,
+      "karakter_max": 296
+     }
+    }
+   },
+   "val_kaynagi": "resmi validation; bos/test-cakisan cikarildi (1997 kaldi) -> seed=1234 sinif-katmanli 1000 alt orneklem (kalan 997 resmi val satiri kullanilmaz)",
+   "splits_json_sha256": "50fbe49f029c2e035786fb4f537c7571679168739ed2b7f6dabbf17553694f7a",
+   "literatur_uyum": {
+    "kaynak": "Saravia vd. 2018 (EMNLP), CARER / emotion",
+    "train": {
+     "literatur": 16000,
+     "hf_ham": 16000,
+     "fark": 0
+    },
+    "validation": {
+     "literatur": 2000,
+     "hf_ham": 2000,
+     "fark": 0
+    },
+    "test": {
+     "literatur": 2000,
+     "hf_ham": 2000,
+     "fark": 0
+    },
+    "sinif_sayisi": {
+     "literatur": 6,
+     "olculen": 6
+    }
+   },
+   "v1_havuz_boyu_cakismasi": []
+  },
+  "ng20": {
+   "hf_id": "SetFit/20_newsgroups",
+   "revision": "f1b91292074e7cfb69be58b642d583ec262f30ed",
+   "secim_gerekce": "`SetFit/20_newsgroups` secildi: depodaki `create_dataset.py` dogrudan `sklearn.datasets.fetch_20newsgroups(subset=split, remove=('headers','footers','quotes'))` cagirir -> istenen sklearn esdegeri, bylate train/test bolunmesi; baslik/imza/alinti sizintisi onlenmis. Sabit commit + hash ile sklearn'in calisma aninda indirmesinden daha tekrar uretilebilir.",
+   "hub_last_modified": "2022-02-03 08:27:00+00:00",
+   "hub_kart_lisans": null,
+   "lisans_not": "SetFit kartinda lisans beyani yok; orijinal derlem (Lang 1995, qwone.com/~jason/20Newsgroups) icin acik lisans yok, arastirmada yaygin kullanim. Usenet iletileri: basliklar (e-posta adresleri) cikarildi, govdede ad/e-posta kalabilir. Ticari kullanim icin acik izin yok.",
+   "ham_dosyalar": {
+    "train.jsonl": {
+     "boyut_bayt": 14810848,
+     "hub_boyut": 14810848,
+     "sha256": "b696a1d6a43a306b2ea21cdf20be62c1e56a04908053f24e606707454e84a728",
+     "git_blob_sha1": "1eef003b211bacfaf644b510b1e81050f72bfbd9",
+     "resmi_ref": "LFS sha256",
+     "resmi_deger": "b696a1d6a43a306b2ea21cdf20be62c1e56a04908053f24e606707454e84a728",
+     "eslesme": true
+    },
+    "test.jsonl": {
+     "boyut_bayt": 8906768,
+     "hub_boyut": 8906768,
+     "sha256": "a0c1f20c01fa77f6b832fdb5e6218018660781e762f3e68ee3e6f279e7839bcc",
+     "git_blob_sha1": "2503c1b884a5a04b03a3eac3785f85764f76b744",
+     "resmi_ref": "LFS sha256",
+     "resmi_deger": "a0c1f20c01fa77f6b832fdb5e6218018660781e762f3e68ee3e6f279e7839bcc",
+     "eslesme": true
+    }
+   },
+   "ham_satir": {
+    "train": 11314,
+    "test": 7532
+   },
+   "ham_sinif_sayisi": 20,
+   "etiket_adlari": {
+    "0": "alt.atheism",
+    "1": "comp.graphics",
+    "2": "comp.os.ms-windows.misc",
+    "3": "comp.sys.ibm.pc.hardware",
+    "4": "comp.sys.mac.hardware",
+    "5": "comp.windows.x",
+    "6": "misc.forsale",
+    "7": "rec.autos",
+    "8": "rec.motorcycles",
+    "9": "rec.sport.baseball",
+    "10": "rec.sport.hockey",
+    "11": "sci.crypt",
+    "12": "sci.electronics",
+    "13": "sci.med",
+    "14": "sci.space",
+    "15": "soc.religion.christian",
+    "16": "talk.politics.guns",
+    "17": "talk.politics.mideast",
+    "18": "talk.politics.misc",
+    "19": "talk.religion.misc"
+   },
+   "bos_metin": {
+    "train": 300,
+    "test": 215
+   },
+   "sizinti_ham": {
+    "train_kesisim_test": {
+     "satir": 314,
+     "benzersiz": 14
+    },
+    "train_kesisim_test_gevsek": {
+     "satir": 323,
+     "benzersiz": 14
+    },
+    "train_ic_yinelenen_satir": 343,
+    "train_ic_etiket_catismali_metin": 9,
+    "test_ic_yinelenen_satir": 235,
+    "test_ic_etiket_catismali_metin": 5,
+    "train_test_ayni_metin_farkli_etiket": 286
+   },
+   "test_alt_orneklem": {
+    "uygulandi": true,
+    "tam": 7532,
+    "alt": 5000,
+    "seed": 1234,
+    "yontem": "sklearn train_test_split(stratify=label) -- yalniz etiket sayimi"
+   },
+   "sizinti_son": {
+    "havuz_kesisim_test": 0,
+    "havuz_kesisim_test_tam": 0,
+    "havuz_kesisim_val": 0,
+    "val_kesisim_test": 0,
+    "havuz_ic_yinelenen": 0,
+    "val_ic_yinelenen": 0,
+    "test_ic_yinelenen_dokunulmadi": 145,
+    "test_bos_metin_dokunulmadi": 137,
+    "gevsek_havuz_kesisim_test_bilgi": 7
+   },
+   "cikarilan_sayilar": {
+    "bos_metin": 300,
+    "train_ici_yinelenen": 44,
+    "test_ile_cakisan": 13,
+    "val_ile_cakisan": 0
+   },
+   "val_sinif_min": 33,
+   "val_sinif_sayisi": 20,
+   "havuz_sinif_sayisi": 20,
+   "test_sinif_sayisi": 20,
+   "dosyalar": {
+    "pool": {
+     "dosya": "data/ng20/pool.parquet",
+     "satir": 9957,
+     "sha256": "55024358f6c21f9125c31bfd02abf8044d167c9de01d2020b39eb650f47bc302",
+     "icerik_sha256": "b4b068228ee42dc326cf0c6758091dff994d6ad6071815a22feb3aea7bc00b66",
+     "boyut_bayt": 8014865
+    },
+    "val": {
+     "dosya": "data/ng20/val.parquet",
+     "satir": 1000,
+     "sha256": "f72b07ed2497f41822798a1fbd8259fec076728cd5ed2101ae99fdfbb48be587",
+     "icerik_sha256": "530d452b9313353e6f641c50ea59e9b8d621459f6ec132f426947eed1af4d6ec",
+     "boyut_bayt": 705154
+    },
+    "test": {
+     "dosya": "data/ng20/test.parquet",
+     "satir": 5000,
+     "sha256": "d16d31533184881271376f83c89e58b43781ef4c68c241d0096c32bb853a553c",
+     "icerik_sha256": "5a113a31a3c5b36df43e24d080bd1d78c006216d505a6e37bd03ac6c7d1b76da",
+     "boyut_bayt": 3613479
+    }
+   },
+   "dagilim": {
+    "pool": {
+     "sinif": {
+      "0": {
+       "ad": "alt.atheism",
+       "n": 424
+      },
+      "1": {
+       "ad": "comp.graphics",
+       "n": 515
+      },
+      "2": {
+       "ad": "comp.os.ms-windows.misc",
+       "n": 510
+      },
+      "3": {
+       "ad": "comp.sys.ibm.pc.hardware",
+       "n": 524
+      },
+      "4": {
+       "ad": "comp.sys.mac.hardware",
+       "n": 505
+      },
+      "5": {
+       "ad": "comp.windows.x",
+       "n": 524
+      },
+      "6": {
+       "ad": "misc.forsale",
+       "n": 514
+      },
+      "7": {
+       "ad": "rec.autos",
+       "n": 509
+      },
+      "8": {
+       "ad": "rec.motorcycles",
+       "n": 527
+      },
+      "9": {
+       "ad": "rec.sport.baseball",
+       "n": 523
+      },
+      "10": {
+       "ad": "rec.sport.hockey",
+       "n": 532
+      },
+      "11": {
+       "ad": "sci.crypt",
+       "n": 529
+      },
+      "12": {
+       "ad": "sci.electronics",
+       "n": 520
+      },
+      "13": {
+       "ad": "sci.med",
+       "n": 523
+      },
+      "14": {
+       "ad": "sci.space",
+       "n": 523
+      },
+      "15": {
+       "ad": "soc.religion.christian",
+       "n": 536
+      },
+      "16": {
+       "ad": "talk.politics.guns",
+       "n": 484
+      },
+      "17": {
+       "ad": "talk.politics.mideast",
+       "n": 496
+      },
+      "18": {
+       "ad": "talk.politics.misc",
+       "n": 412
+      },
+      "19": {
+       "ad": "talk.religion.misc",
+       "n": 327
+      }
+     },
+     "dengesizlik_orani_max_min": 1.639,
+     "uzunluk": {
+      "kelime_ort": 193.01,
+      "kelime_medyan": 87.0,
+      "kelime_p95": 586.0,
+      "kelime_min": 1,
+      "kelime_max": 11765,
+      "karakter_ort": 1267.39,
+      "karakter_max": 74878
+     }
+    },
+    "val": {
+     "sinif": {
+      "0": {
+       "ad": "alt.atheism",
+       "n": 43
+      },
+      "1": {
+       "ad": "comp.graphics",
+       "n": 52
+      },
+      "2": {
+       "ad": "comp.os.ms-windows.misc",
+       "n": 51
+      },
+      "3": {
+       "ad": "comp.sys.ibm.pc.hardware",
+       "n": 53
+      },
+      "4": {
+       "ad": "comp.sys.mac.hardware",
+       "n": 51
+      },
+      "5": {
+       "ad": "comp.windows.x",
+       "n": 53
+      },
+      "6": {
+       "ad": "misc.forsale",
+       "n": 52
+      },
+      "7": {
+       "ad": "rec.autos",
+       "n": 51
+      },
+      "8": {
+       "ad": "rec.motorcycles",
+       "n": 53
+      },
+      "9": {
+       "ad": "rec.sport.baseball",
+       "n": 52
+      },
+      "10": {
+       "ad": "rec.sport.hockey",
+       "n": 53
+      },
+      "11": {
+       "ad": "sci.crypt",
+       "n": 53
+      },
+      "12": {
+       "ad": "sci.electronics",
+       "n": 52
+      },
+      "13": {
+       "ad": "sci.med",
+       "n": 52
+      },
+      "14": {
+       "ad": "sci.space",
+       "n": 53
+      },
+      "15": {
+       "ad": "soc.religion.christian",
+       "n": 54
+      },
+      "16": {
+       "ad": "talk.politics.guns",
+       "n": 48
+      },
+      "17": {
+       "ad": "talk.politics.mideast",
+       "n": 50
+      },
+      "18": {
+       "ad": "talk.politics.misc",
+       "n": 41
+      },
+      "19": {
+       "ad": "talk.religion.misc",
+       "n": 33
+      }
+     },
+     "dengesizlik_orani_max_min": 1.636,
+     "uzunluk": {
+      "kelime_ort": 171.41,
+      "kelime_medyan": 84.5,
+      "kelime_p95": 581.2,
+      "kelime_min": 1,
+      "kelime_max": 6109,
+      "karakter_ort": 1102.38,
+      "karakter_max": 59105
+     }
+    },
+    "test": {
+     "sinif": {
+      "0": {
+       "ad": "alt.atheism",
+       "n": 212
+      },
+      "1": {
+       "ad": "comp.graphics",
+       "n": 258
+      },
+      "2": {
+       "ad": "comp.os.ms-windows.misc",
+       "n": 261
+      },
+      "3": {
+       "ad": "comp.sys.ibm.pc.hardware",
+       "n": 260
+      },
+      "4": {
+       "ad": "comp.sys.mac.hardware",
+       "n": 256
+      },
+      "5": {
+       "ad": "comp.windows.x",
+       "n": 262
+      },
+      "6": {
+       "ad": "misc.forsale",
+       "n": 259
+      },
+      "7": {
+       "ad": "rec.autos",
+       "n": 263
+      },
+      "8": {
+       "ad": "rec.motorcycles",
+       "n": 264
+      },
+      "9": {
+       "ad": "rec.sport.baseball",
+       "n": 263
+      },
+      "10": {
+       "ad": "rec.sport.hockey",
+       "n": 265
+      },
+      "11": {
+       "ad": "sci.crypt",
+       "n": 263
+      },
+      "12": {
+       "ad": "sci.electronics",
+       "n": 261
+      },
+      "13": {
+       "ad": "sci.med",
+       "n": 263
+      },
+      "14": {
+       "ad": "sci.space",
+       "n": 261
+      },
+      "15": {
+       "ad": "soc.religion.christian",
+       "n": 264
+      },
+      "16": {
+       "ad": "talk.politics.guns",
+       "n": 242
+      },
+      "17": {
+       "ad": "talk.politics.mideast",
+       "n": 250
+      },
+      "18": {
+       "ad": "talk.politics.misc",
+       "n": 206
+      },
+      "19": {
+       "ad": "talk.religion.misc",
+       "n": 167
+      }
+     },
+     "dengesizlik_orani_max_min": 1.587,
+     "uzunluk": {
+      "kelime_ort": 177.22,
+      "kelime_medyan": 82.0,
+      "kelime_p95": 549.1,
+      "kelime_min": 0,
+      "kelime_max": 9507,
+      "karakter_ort": 1112.56,
+      "karakter_max": 158791
+     }
+    }
+   },
+   "val_kaynagi": "train'den sinif-katmanli ayrildi: seed=1234, n_val=min(1000, floor(0.1*10957))=1000 (aday = bos-olmayan tekil + testle cakismayan train)",
+   "splits_json_sha256": "78fb9e3b31426fc4099a676a6e0c82d1f3a24b4e2dd748656704b3142c0ea802",
+   "literatur_uyum": {
+    "kaynak": "Lang 1995; sklearn 20newsgroups-bydate",
+    "train": {
+     "literatur": 11314,
+     "hf_ham": 11314,
+     "fark": 0
+    },
+    "test": {
+     "literatur": 7532,
+     "hf_ham": 7532,
+     "fark": 0
+    },
+    "sinif_sayisi": {
+     "literatur": 20,
+     "olculen": 20
+    }
+   },
+   "v1_havuz_boyu_cakismasi": []
+  },
+  "ttc4900": {
+   "hf_id": "savasy/ttc4900",
+   "revision": "236e17b0c497ceb5437c175cb1ffaae201bfb287",
+   "secim_gerekce": "`savasy/ttc4900` (TTC4900 yazarinin Hub kopyasi; 'ttc4900' kimligi buraya yonleniyor). Resmi bolunme YOK (tek 'train' bolunmesi, 4900 haber) -> seed=0 sinif-katmanli %80/%20 train/test ayrildi; val bu train'den ayrildi.",
+   "hub_last_modified": "2024-07-16 11:37:49+00:00",
+   "hub_kart_lisans": [
+    "unknown"
+   ],
+   "lisans_not": "Hub karti 'unknown'; kart: 'Kaggle sayfasina dipnot + makalelerden birine atif'. Kaynak: Yildiz Teknik Universitesi kemik grubu haberleri. Ticari kullanim icin acik izin yok; arastirma amacli.",
+   "ham_dosyalar": {
+    "ttc4900/train-00000-of-00001.parquet": {
+     "boyut_bayt": 5511518,
+     "hub_boyut": 5511518,
+     "sha256": "a58925b89509467ff8b0b12a75c02d72db2405bda1a5195721a671db95330ded",
+     "git_blob_sha1": "b0e596390a1df7ca6f68e5906b698e472f3bd17b",
+     "resmi_ref": "LFS sha256",
+     "resmi_deger": "a58925b89509467ff8b0b12a75c02d72db2405bda1a5195721a671db95330ded",
+     "eslesme": true
+    }
+   },
+   "ham_satir": {
+    "tek": 4900
+   },
+   "ham_sinif_sayisi": 7,
+   "bolunme_uretildi": {
+    "seed": 0,
+    "oran": "80/20 sinif-katmanli",
+    "on_tekillestirme": {
+     "ham": 4900,
+     "yinelenen_cikarilan": 361,
+     "etiket_catismali_metin": 1,
+     "bos_cikarilan": 0
+    },
+    "train": 3631,
+    "test": 908,
+    "aciklama": "orig_idx = HF 'train' bolunmesindeki (tek bolunme) satir sirasi; bolmeden once normalize-tekillestirme (ilki kalir)"
+   },
+   "etiket_adlari": {
+    "0": "siyaset",
+    "1": "dunya",
+    "2": "ekonomi",
+    "3": "kultur",
+    "4": "saglik",
+    "5": "spor",
+    "6": "teknoloji"
+   },
+   "bos_metin": {
+    "train": 0,
+    "test": 0
+   },
+   "sizinti_ham": {
+    "train_kesisim_test": {
+     "satir": 0,
+     "benzersiz": 0
+    },
+    "train_kesisim_test_gevsek": {
+     "satir": 2,
+     "benzersiz": 2
+    },
+    "train_ic_yinelenen_satir": 0,
+    "train_ic_etiket_catismali_metin": 0,
+    "test_ic_yinelenen_satir": 0,
+    "test_ic_etiket_catismali_metin": 0,
+    "train_test_ayni_metin_farkli_etiket": 0
+   },
+   "test_alt_orneklem": {
+    "uygulandi": false,
+    "tam": 908,
+    "alt": 908
+   },
+   "sizinti_son": {
+    "havuz_kesisim_test": 0,
+    "havuz_kesisim_test_tam": 0,
+    "havuz_kesisim_val": 0,
+    "val_kesisim_test": 0,
+    "havuz_ic_yinelenen": 0,
+    "val_ic_yinelenen": 0,
+    "test_ic_yinelenen_dokunulmadi": 0,
+    "test_bos_metin_dokunulmadi": 0,
+    "gevsek_havuz_kesisim_test_bilgi": 2
+   },
+   "cikarilan_sayilar": {
+    "bos_metin": 0,
+    "train_ici_yinelenen": 0,
+    "test_ile_cakisan": 0,
+    "val_ile_cakisan": 0
+   },
+   "val_sinif_min": 45,
+   "val_sinif_sayisi": 7,
+   "havuz_sinif_sayisi": 7,
+   "test_sinif_sayisi": 7,
+   "dosyalar": {
+    "pool": {
+     "dosya": "data/ttc4900/pool.parquet",
+     "satir": 3268,
+     "sha256": "52aab9a444181450541bc15d87737774a59facd44c170c4b0194263f33da0f64",
+     "icerik_sha256": "ead844dc056079248a1071de7d4b8a16505cff20bdd2779f7f233af7989e57a0",
+     "boyut_bayt": 3874805
+    },
+    "val": {
+     "dosya": "data/ttc4900/val.parquet",
+     "satir": 363,
+     "sha256": "6c2e68bbd71d57cbcf8f5284f69fd70f1dd5a010aa764c8ebff20949cdedbf30",
+     "icerik_sha256": "13691121e3f7e30a32a0110ef5cb47bd1ffaf921a411d0fddda34b4680b98737",
+     "boyut_bayt": 435133
+    },
+    "test": {
+     "dosya": "data/ttc4900/test.parquet",
+     "satir": 908,
+     "sha256": "2b836ff70036a83726d63615e7e87adedede12dbb676db48948bb2a53a273f8a",
+     "icerik_sha256": "045fe6f44e0790420ac4bd8aefd72728f13318b4eea6530ce078b6ef39cfb5c6",
+     "boyut_bayt": 1065650
+    }
+   },
+   "dagilim": {
+    "pool": {
+     "sinif": {
+      "0": {
+       "ad": "siyaset",
+       "n": 497
+      },
+      "1": {
+       "ad": "dunya",
+       "n": 487
+      },
+      "2": {
+       "ad": "ekonomi",
+       "n": 497
+      },
+      "3": {
+       "ad": "kultur",
+       "n": 409
+      },
+      "4": {
+       "ad": "saglik",
+       "n": 455
+      },
+      "5": {
+       "ad": "spor",
+       "n": 458
+      },
+      "6": {
+       "ad": "teknoloji",
+       "n": 465
+      }
+     },
+     "dengesizlik_orani_max_min": 1.215,
+     "uzunluk": {
+      "kelime_ort": 270.42,
+      "kelime_medyan": 207.5,
+      "kelime_p95": 673.6,
+      "kelime_min": 8,
+      "kelime_max": 2711,
+      "karakter_ort": 1987.24,
+      "karakter_max": 19383
+     }
+    },
+    "val": {
+     "sinif": {
+      "0": {
+       "ad": "siyaset",
+       "n": 55
+      },
+      "1": {
+       "ad": "dunya",
+       "n": 54
+      },
+      "2": {
+       "ad": "ekonomi",
+       "n": 55
+      },
+      "3": {
+       "ad": "kultur",
+       "n": 45
+      },
+      "4": {
+       "ad": "saglik",
+       "n": 51
+      },
+      "5": {
+       "ad": "spor",
+       "n": 51
+      },
+      "6": {
+       "ad": "teknoloji",
+       "n": 52
+      }
+     },
+     "dengesizlik_orani_max_min": 1.222,
+     "uzunluk": {
+      "kelime_ort": 269.81,
+      "kelime_medyan": 204.0,
+      "kelime_p95": 739.1,
+      "kelime_min": 8,
+      "kelime_max": 1222,
+      "karakter_ort": 1986.12,
+      "karakter_max": 8263
+     }
+    },
+    "test": {
+     "sinif": {
+      "0": {
+       "ad": "siyaset",
+       "n": 138
+      },
+      "1": {
+       "ad": "dunya",
+       "n": 136
+      },
+      "2": {
+       "ad": "ekonomi",
+       "n": 138
+      },
+      "3": {
+       "ad": "kultur",
+       "n": 113
+      },
+      "4": {
+       "ad": "saglik",
+       "n": 126
+      },
+      "5": {
+       "ad": "spor",
+       "n": 127
+      },
+      "6": {
+       "ad": "teknoloji",
+       "n": 130
+      }
+     },
+     "dengesizlik_orani_max_min": 1.221,
+     "uzunluk": {
+      "kelime_ort": 266.07,
+      "kelime_medyan": 207.0,
+      "kelime_p95": 651.5,
+      "kelime_min": 14,
+      "kelime_max": 2033,
+      "karakter_ort": 1957.43,
+      "karakter_max": 16348
+     }
+    }
+   },
+   "val_kaynagi": "train'den sinif-katmanli ayrildi: seed=1234, n_val=min(1000, floor(0.1*3631))=363 (aday = bos-olmayan tekil + testle cakismayan train)",
+   "splits_json_sha256": "16a0cd777e4e8ef1a0a4b288a4ed4ddb8b424c870ae8ea197720a386a4bc094b",
+   "literatur_uyum": {
+    "kaynak": "Yildirim & Yildiz 2018 (SDU FBED); kemik grubu, TTC4900",
+    "toplam": {
+     "literatur": 4900,
+     "hf_ham": 4900,
+     "fark": 0
+    },
+    "sinif_sayisi": {
+     "literatur": 7,
+     "olculen": 7
+    }
+   },
+   "v1_havuz_boyu_cakismasi": []
+  }
+ },
+ "havuz_boyu_benzersiz": true,
+ "hf_onbellek": {
+  "yol": "~\\hf17",
+  "dosya": 144,
+  "bayt": 972676025
+ },
+ "v2_data": {
+  "dosya": 24,
+  "bayt": 121657463
+ }
+}

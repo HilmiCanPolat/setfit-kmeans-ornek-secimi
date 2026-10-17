@@ -1,0 +1,235 @@
+{
+  "metrik": "val_accuracy",
+  "yon": "max",
+  "_aciklama": "ÖN-KAYIT H26 (Aile 7; S-D). hipotezler/H26.md (sha256 2c9d98f4…, 2026-10-14) mtime'ından SONRA, hiçbir H26 koşumundan ÖNCE yazıldı (scripts/kuyruk_h26_yaz.py). test_kilitli.json / preds_test_kilitli.csv yazılır ama OKUNMAZ (açılış-5). amzcf birincil metriği MCC: metrics.json 'val_mcc' (rakip_kos.py, preds_val ile aynı tahmin); Aşama V kapısı tahlilde. imdb (S-D eki) çıpasız → KAPISIZ: aralik kuralı yok. h26-r: duman 2 + baseline_{enron,amzcf,imdb} s0–19 (60). Aşama 3 sonunda Aşama V (val) replikasyon kapısı: enron val_accuracy YEŞİL [0.8635, 0.9385] SARI [0.826, 0.976]; amzcf val_mcc YEŞİL [0.2905, 0.5155] SARI [0.178, 0.628]; imdb kapısız.",
+  "_butce_secenegi": "S-D — KULLANICI KARARI 2026-10-15 19:41 (hiçbir H26 verisi/sonucu görülmeden). k = 3 → Holm3, sayım 2/2.",
+  "_uyarlama": "Ek A birebir; uyarlamalar (sınırlar değişmedi): (1) '3_h26r'/'3_h26k' → her kuyruğun dosyasında '3'; (2) amzcf val_macro_f1 [0.45, 0.95] 'ikincil_aralik'+'varyant' beklenti_kontrol.py'de desteklenmediği için kartın izniyle '_tek_kosum'a taşındı; (3) enron tek koşum alt 0.469 = val çoğunluk 0.519 − 0.05 (kart: manifest önseline göre güncellenir); (4) imdb tek koşum alt 0.452 = val çoğunluk 0.502 − 0.05, üst 1.0 (KIRMIZI tanımsız), _alan enron ile aynı; (5) min_kosum S-D: 60.",
+  "_donanim": "yerel GTX 1650",
+  "_beklenti_merkez": {
+    "baseline_enron": [
+      0.9,
+      0.86,
+      0.93
+    ],
+    "baseline_amzcf": {
+      "val_mcc": [
+        0.4,
+        0.3,
+        0.5
+      ],
+      "val_accuracy": [
+        0.84,
+        0.75,
+        0.92
+      ]
+    }
+  },
+  "_tek_kosum": {
+    "duman_baseline_enron": {
+      "alt": 0.0,
+      "ust": 1.0
+    },
+    "duman_baseline_amzcf": {
+      "alt": 0.0,
+      "ust": 1.0
+    },
+    "baseline_enron": {
+      "alt": 0.469,
+      "ust": 0.99,
+      "kaynak": "alt: val çoğunluk 519/1000 − 0.05 (Ek A kuralı, data_manifest_v3); üst: KIRMIZI tam veri FT 0.990 (T2)"
+    },
+    "baseline_amzcf": {
+      "alt": 0.0,
+      "ust": 0.995,
+      "val_macro_f1_alt": 0.45,
+      "val_macro_f1_ust": 0.95,
+      "kaynak": "Ek A; val_macro_f1 [0.45, 0.95] Ek A 'ikincil_aralik' satırından taşındı (sabit tahmin makro-F1 ≈ 0.474 → teşhis; ölçüm geçerli)"
+    },
+    "baseline_imdb": {
+      "alt": 0.452,
+      "ust": 1.0,
+      "kaynak": "S-D: alt = val çoğunluk 502/1000 − 0.05 (Ek A kuralının mekanik uygulaması); üst: kartta KIRMIZI yok (çıpasız, kapısız)"
+    }
+  },
+  "_alan": {
+    "baseline_enron": {
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 16,
+      "govde_adim": 40,
+      "max_seq_length": 256,
+      "num_iterations": 20,
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "egitim_sure_sn": [
+        1,
+        400
+      ]
+    },
+    "baseline_amzcf": {
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 16,
+      "govde_adim": 40,
+      "max_seq_length": 256,
+      "num_iterations": 20,
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "egitim_sure_sn": [
+        1,
+        80
+      ]
+    },
+    "baseline_imdb": {
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 16,
+      "govde_adim": 40,
+      "max_seq_length": 256,
+      "num_iterations": 20,
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "egitim_sure_sn": [
+        1,
+        400
+      ]
+    }
+  },
+  "asama": {
+    "1": {
+      "aciklama": "DUMAN --hizli duman_baseline_{enron,amzcf} s0 (yeni veri adları + şema + süre projeksiyonu)",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 2
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.0,
+          "ust": 1.0,
+          "kaynak": "metrik tanımı [0,1]"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "hizli",
+          "alt": 1,
+          "ust": 1
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "grad_ckpt",
+          "alt": 1,
+          "ust": 1
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "max_vram_mb",
+          "alt": 100,
+          "ust": 4096,
+          "kaynak": "v2-plan §3 genel"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "max_seq_length",
+          "alt": 256,
+          "ust": 256
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "sinif_sayisi",
+          "alt": 2,
+          "ust": 2
+        }
+      ]
+    },
+    "3": {
+      "aciklama": "TAM baseline_{enron,amzcf,imdb} s0–19 = 60 (kuyruk h26-r; S-D). Sonunda Aşama V replikasyon kapısı (karttaki pencereler; amzcf val_mcc).",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 60
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_enron",
+          "alt": 0.826,
+          "ust": 0.976,
+          "kaynak": "H26 Aşama V SARI penceresi (Tunstall 2022 T2 90.1 ± 3.4; tolerans 0.05 × 1.5)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_amzcf",
+          "alt": 0.5,
+          "ust": 0.97,
+          "kaynak": "mekanik: doğruluk sabit tahmin ≈ 0.90; asıl kapı MCC [0.178, 0.628] tahlilde"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "grad_ckpt",
+          "alt": 1,
+          "ust": 1
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "max_vram_mb",
+          "alt": 100,
+          "ust": 4096,
+          "kaynak": "v2-plan §3 genel"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "max_seq_length",
+          "alt": 256,
+          "ust": 256
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "hizli",
+          "alt": 0,
+          "ust": 0
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "n_shot",
+          "alt": 8,
+          "ust": 8
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "govde_adim",
+          "alt": 40,
+          "ust": 40
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "secim_sure_sn",
+          "alt": 0,
+          "ust": 120,
+          "kaynak": "v2-plan §3"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 1,
+          "ust": 400,
+          "kaynak": "2 × tahmin (enron 186 s); veri başına sınır '_alan'da"
+        }
+      ]
+    }
+  }
+}

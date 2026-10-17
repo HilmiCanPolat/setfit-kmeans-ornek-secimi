@@ -1,0 +1,59 @@
+UYARI coklu gecerli kosum ('duman', 'agnews', 0): 20261003-154452_duman_agnews_s0 -> 20261003-155115_duman_agnews_s0 (en yeni alinir)
+UYARI coklu gecerli kosum ('onucus', 'sst2', 0): 20261003-155802_onucus_sst2_s0 -> 20261003-182706_onucus_sst2_s0 (en yeni alinir)
+UYARI coklu gecerli kosum ('onucus', 'cr', 0): 20261003-155903_onucus_cr_s0 -> 20261003-182806_onucus_cr_s0 (en yeni alinir)
+UYARI coklu gecerli kosum ('onucus', 'trec', 0): 20261003-155958_onucus_trec_s0 -> 20261003-182901_onucus_trec_s0 (en yeni alinir)
+UYARI coklu gecerli kosum ('onucus', 'agnews', 0): 20261003-160105_onucus_agnews_s0 -> 20261003-183007_onucus_agnews_s0 (en yeni alinir)
+UYARI coklu gecerli kosum ('onucus', 'sst2', 0): 20261003-182706_onucus_sst2_s0 -> 20261003-190748_onucus_sst2_s0 (en yeni alinir)
+UYARI coklu gecerli kosum ('onucus', 'cr', 0): 20261003-182806_onucus_cr_s0 -> 20261003-190853_onucus_cr_s0 (en yeni alinir)
+UYARI coklu gecerli kosum ('onucus', 'trec', 0): 20261003-182901_onucus_trec_s0 -> 20261003-190952_onucus_trec_s0 (en yeni alinir)
+UYARI coklu gecerli kosum ('onucus', 'agnews', 0): 20261003-183007_onucus_agnews_s0 -> 20261003-191105_onucus_agnews_s0 (en yeni alinir)
+UYARI coklu gecerli kosum ('onucus', 'sst2', 1): 20261003-183303_onucus_sst2_s1 -> 20261003-191424_onucus_sst2_s1 (en yeni alinir)
+UYARI coklu gecerli kosum ('onucus', 'cr', 1): 20261003-183401_onucus_cr_s1 -> 20261003-191525_onucus_cr_s1 (en yeni alinir)
+UYARI coklu gecerli kosum ('onucus', 'trec', 1): 20261003-183448_onucus_trec_s1 -> 20261003-191613_onucus_trec_s1 (en yeni alinir)
+UYARI coklu gecerli kosum ('onucus', 'agnews', 1): 20261003-183555_onucus_agnews_s1 -> 20261003-191728_onucus_agnews_s1 (en yeni alinir)
+UYARI coklu gecerli kosum ('duman_kmeansrast', 'cr', 10): 20261004-123511_duman_kmeansrast_cr_s10 -> 20261004-140209_duman_kmeansrast_cr_s10 (en yeni alinir)
+UYARI coklu gecerli kosum ('duman_temizrast10', 'cr', 0): 20261004-123606_duman_temizrast10_cr_s0 -> 20261004-140343_duman_temizrast10_cr_s0 (en yeni alinir)
+UYARI coklu gecerli kosum ('duman_vekil8min', 'cr', 0): 20261004-123706_duman_vekil8min_cr_s0 -> 20261004-161220_duman_vekil8min_cr_s0 (en yeni alinir)
+UYARI coklu gecerli kosum ('duman_typiclust', 'cr', 10): 20261005-235346_duman_typiclust_cr_s10 -> 20261005-235919_duman_typiclust_cr_s10 (en yeni alinir)
+UYARI coklu gecerli kosum ('duman_kcenter', 'cr', 10): 20261005-235454_duman_kcenter_cr_s10 -> 20261005-235944_duman_kcenter_cr_s10 (en yeni alinir)
+merkezlik                      cr                     n=10 km=0.8976 kol=0.8820 Δ=+1.57 GA[+0.00,+3.25] k>7 p_t=0.1054 holm=0.1054 p_w=0.1367
+merkezlik                      trec                   n=10 km=0.8129 kol=0.7858 Δ=+2.71 GA[+0.86,+4.59] k>7 p_t=0.0258 holm=0.05159 p_w=0.02734
+merkezlik                      agnews                 n=10 km=0.8614 kol=0.8408 Δ=+2.06 GA[+0.83,+3.32] k>8 p_t=0.01316 holm=0.03948 p_w=0.009766
+merkezlik                      TOPLU(cr+trec+agnews)  n=30 km=nan kol=nan Δ=+2.11 GA[+nan,+nan] k>22 p_t=nan holm=nan p_w=0.0006854
+kapsama                        cr                     n=10 km=0.8976 kol=0.8947 Δ=+0.30 GA[-1.27,+1.83] k>5 p_t=0.7346 holm=0.7346 p_w=0.6953
+kapsama                        trec                   n=10 km=0.8129 kol=0.7090 Δ=+10.39 GA[+9.14,+11.68] k>10 p_t=1.026e-07 holm=3.077e-07 p_w=0.001953
+kapsama                        agnews                 n=10 km=0.8614 kol=0.8454 Δ=+1.60 GA[+0.95,+2.29] k>9 p_t=0.001638 holm=0.003276 p_w=0.003906
+kapsama                        TOPLU(cr+trec+agnews)  n=30 km=nan kol=nan Δ=+4.10 GA[+nan,+nan] k>24 p_t=nan holm=nan p_w=0.0002826
+secim (K0)                     sst2                   n=10 km=0.8856 kol=0.8891 Δ=-0.36 GA[-1.40,+0.73] k>3 p_t=0.5509 holm=1 p_w=0.5098
+secim (K0)                     cr                     n=10 km=0.8976 kol=0.8970 Δ=+0.06 GA[-0.95,+1.07] k>5 p_t=0.916 holm=1 p_w=1
+secim (K0)                     trec                   n=10 km=0.8129 kol=0.7810 Δ=+3.19 GA[+0.54,+5.82] k>8 p_t=0.05058 holm=0.1517 p_w=0.06055
+secim (K0)                     agnews                 n=10 km=0.8614 kol=0.8217 Δ=+3.97 GA[+2.30,+6.04] k>10 p_t=0.004067 holm=0.01627 p_w=0.001953
+secim (K0)                     TOPLU(sst2+cr+trec+agnews) n=40 km=nan kol=nan Δ=+1.72 GA[+nan,+nan] k>26 p_t=nan holm=nan p_w=0.008517
+secim (R20)                    sst2                   n=20 km=0.8866 kol=0.8858 Δ=+0.08 GA[-0.69,+0.89] k>8 p_t=0.8477 holm=0.8477 p_w=0.9358
+secim (R20)                    cr                     n=20 km=0.9036 kol=0.8901 Δ=+1.35 GA[+0.16,+2.93] k>14 p_t=0.07983 holm=0.1597 p_w=0.04389
+secim (R20)                    trec                   n=20 km=0.8120 kol=0.7838 Δ=+2.83 GA[+1.35,+4.31] k>17 p_t=0.001825 holm=0.005474 p_w=0.002809
+secim (R20)                    agnews                 n=20 km=0.8597 kol=0.8290 Δ=+3.08 GA[+2.03,+4.35] k>18 p_t=7.607e-05 holm=0.0003043 p_w=0.0001501
+secim (R20)                    TOPLU(sst2+cr+trec+agnews) n=80 km=nan kol=nan Δ=+1.83 GA[+nan,+nan] k>57 p_t=nan holm=nan p_w=1.225e-06
+alt orneklem                   cr                     n=10 km=0.8976 kol=0.8979 Δ=-0.03 GA[-0.98,+0.74] k>7 p_t=0.9509 holm=1 p_w=0.5625
+alt orneklem                   trec                   n=10 km=0.8129 kol=0.8131 Δ=-0.02 GA[-1.55,+1.51] k>5 p_t=0.9824 holm=1 p_w=1
+alt orneklem                   agnews                 n=10 km=0.8614 kol=0.8563 Δ=+0.51 GA[-0.31,+1.31] k>6 p_t=0.275 holm=0.8251 p_w=0.2617
+alt orneklem                   TOPLU(cr+trec+agnews)  n=30 km=nan kol=nan Δ=+0.15 GA[+nan,+nan] k>18 p_t=nan holm=nan p_w=0.4859
+marj filtresi                  sst2                   n=10 km=0.8856 kol=0.8861 Δ=-0.06 GA[-0.38,+0.24] k>1 p_t=0.7248 holm=1 p_w=0.75
+marj filtresi                  cr                     n=10 km=0.8976 kol=0.8991 Δ=-0.15 GA[-0.44,+0.00] k>0 p_t=0.3434 holm=1 p_w=1
+marj filtresi                  trec                   n=10 km=0.8129 kol=0.8134 Δ=-0.06 GA[-1.18,+1.12] k>7 p_t=0.9295 holm=1 p_w=0.7676
+marj filtresi                  agnews                 n=10 km=0.8614 kol=0.8651 Δ=-0.37 GA[-0.81,-0.07] k>0 p_t=0.1014 holm=0.4055 p_w=0.125
+marj filtresi                  TOPLU(sst2+cr+trec+agnews) n=40 km=nan kol=nan Δ=-0.16 GA[+nan,+nan] k>8 p_t=nan holm=nan p_w=0.2308
+kume ici temsilci (merkez -> yogunluk tepesi) sst2                   n=10 km=0.8856 kol=0.8847 Δ=+0.08 GA[-0.78,+1.12] k>3 p_t=0.8791 holm=0.8791 p_w=0.8242
+kume ici temsilci (merkez -> yogunluk tepesi) cr                     n=10 km=0.8976 kol=0.9050 Δ=-0.74 GA[-1.72,+0.15] k>2 p_t=0.1743 holm=0.5228 p_w=0.1953
+kume ici temsilci (merkez -> yogunluk tepesi) trec                   n=10 km=0.8129 kol=0.8032 Δ=+0.97 GA[-0.45,+2.41] k>7 p_t=0.2395 holm=0.5228 p_w=0.2324
+kume ici temsilci (merkez -> yogunluk tepesi) agnews                 n=10 km=0.8614 kol=0.8504 Δ=+1.10 GA[+0.41,+1.73] k>8 p_t=0.01247 holm=0.04986 p_w=0.01758
+kume ici temsilci (merkez -> yogunluk tepesi) TOPLU(sst2+cr+trec+agnews) n=40 km=nan kol=nan Δ=+0.35 GA[+nan,+nan] k>20 p_t=nan holm=nan p_w=0.2467
+kapsama uc noktasi (k-center greedy) sst2                   n=10 km=0.8856 kol=0.8425 Δ=+4.30 GA[+1.30,+7.69] k>7 p_t=0.0361 holm=0.07221 p_w=0.02344
+kapsama uc noktasi (k-center greedy) cr                     n=10 km=0.8976 kol=0.8459 Δ=+5.18 GA[+0.65,+11.12] k>6 p_t=0.1034 holm=0.1034 p_w=0.168
+kapsama uc noktasi (k-center greedy) trec                   n=10 km=0.8129 kol=0.6948 Δ=+11.81 GA[+10.24,+13.19] k>10 p_t=1.188e-07 holm=4.754e-07 p_w=0.001953
+kapsama uc noktasi (k-center greedy) agnews                 n=10 km=0.8614 kol=0.7481 Δ=+11.33 GA[+8.61,+13.99] k>10 p_t=2.88e-05 holm=8.64e-05 p_w=0.001953
+kapsama uc noktasi (k-center greedy) TOPLU(sst2+cr+trec+agnews) n=40 km=nan kol=nan Δ=+8.15 GA[+nan,+nan] k>33 p_t=nan holm=nan p_w=6.291e-07
+etkilesim merkezlik x kapsama  cr                     n=10 km=nan kol=nan Δ=+1.80 GA[-0.89,+4.73] k> p_t=0.2622 holm=nan p_w=nan
+etkilesim merkezlik x kapsama  trec                   n=10 km=nan kol=nan Δ=+9.91 GA[+7.11,+12.72] k> p_t=0.0001148 holm=nan p_w=nan
+etkilesim merkezlik x kapsama  agnews                 n=10 km=nan kol=nan Δ=-0.31 GA[-2.01,+1.30] k> p_t=0.7362 holm=nan p_w=nan
+[yazildi] sonuclar/ablasyon.csv, sonuclar/analiz_cache/ablasyon_val.json

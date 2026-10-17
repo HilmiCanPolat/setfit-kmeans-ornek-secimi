@@ -1,0 +1,38 @@
+{
+  "kategori": {
+    "id": "nlp",
+    "no": "01",
+    "name": "Doğal Dil İşleme & LLM"
+  },
+  "konu": {
+    "id": "nlp-7",
+    "code": "1.7",
+    "title": "Hangi 8 Örnek? SetFit Az-Örnekli Sınıflandırmada Örnek Seçim Stratejileri",
+    "titleEn": "Which 8 Examples? Sample Selection Strategies for SetFit Few-Shot Classification",
+    "dataset": {
+      "name": "SST-2 / CR / TREC / AG News alt kümeleri",
+      "detail": "HF datasets ile iner · SetFit: sınıf başına 8 örnekle RoBERTa-Large’ın 3k tam eğitimine rakip (resmi iddia)",
+      "url": "https://github.com/huggingface/setfit"
+    },
+    "baseline": {
+      "name": "SetFit varsayılanı: rastgele N örnek seçimi",
+      "code": "setfit 1.2.0 + sentence-transformers",
+      "result": "Rastgele seçimde varyans çok yüksek — çok seed ile belgelenebilir"
+    },
+    "target": "Rastgele seçime karşı ortalama accuracy kazancı + varyans düşüşü",
+    "metric": "Accuracy (5 strateji × 10 seed × 4 veri seti)",
+    "strategy": [
+      "Ajan veri setlerini indirir, rastgele-seçim baseline’ını 10 seed ile koşar",
+      "k-means çeşitlilik tabanlı seçim; embedding uzayında maksimum kapsama",
+      "Aktif öğrenme (belirsizlik) ve outlier eleme varyantları",
+      "Sınıf-dengeli zorunlu seçim",
+      "Katkı: seçim stratejisi × seed varyansı haritası"
+    ],
+    "gpu": "8GB yeter; küçük modelle CPU’da bile · bir eğitim 1–5 dk",
+    "system": "Ubuntu 22.04 · setfit==1.2.0 + sentence-transformers (major sürüm sıçraması — pinleme şart)",
+    "duration": "1 hafta (toplam birkaç saat)",
+    "difficulty": 1,
+    "publishTarget": "Bildiri / workshop",
+    "orchFit": "Çok yüksek"
+  }
+}

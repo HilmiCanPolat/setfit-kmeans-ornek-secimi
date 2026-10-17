@@ -1,0 +1,28 @@
+[
+ {
+  "cift": "icl_kmeans_emotion_s3",
+  "n": 2000,
+  "ayni_oturum_tahmin_uyusma": 0.9995,
+  "ayni_oturum_ham_uyusma": 0.9995,
+  "ayni_oturum_ilk_token_uyusma": 0.9995,
+  "ayni_oturum_etiket_lp_uyusma": 0.02,
+  "oturumlar_arasi_tahmin_uyusma (asil↔teyitasil)": 0.9985,
+  "acc_asil": 0.552,
+  "acc_teyitasil": 0.5515,
+  "acc_teyit": 0.5515,
+  "maks_acc_farki_puan": 0.05000000000000426
+ },
+ {
+  "cift": "icl_baseline_ttc4900_s7",
+  "n": 908,
+  "ayni_oturum_tahmin_uyusma": 0.9977973568281938,
+  "ayni_oturum_ham_uyusma": 0.9977973568281938,
+  "ayni_oturum_ilk_token_uyusma": 0.9966960352422908,
+  "ayni_oturum_etiket_lp_uyusma": 0.030837004405286344,
+  "oturumlar_arasi_tahmin_uyusma (asil↔teyitasil)": 0.998898678414097,
+  "acc_asil": 0.7015418502202643,
+  "acc_teyitasil": 0.7004405286343612,
+  "acc_teyit": 0.7026431718061674,
+  "maks_acc_farki_puan": 0.22026431718062156
+ }
+]

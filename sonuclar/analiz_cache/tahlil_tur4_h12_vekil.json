@@ -1,0 +1,157 @@
+{
+ "sst2": {
+  "tau": 0.770151875,
+  "kmeans": {
+   "n": 10,
+   "atlanan": 0,
+   "skor_ort": 0.8511997295324824,
+   "skor_min": 0.8353353353353353,
+   "yuzdelik_medyan": 99.375,
+   "yuzdelik_min": 90.0,
+   "tau_alti": 0,
+   "val_ort": 0.8855504587155962,
+   "rho_val": 0.6484848484848483
+  },
+  "rastgele_taze": {
+   "n": 10,
+   "atlanan": 0,
+   "skor_ort": 0.8165403320795376,
+   "skor_min": 0.7552657973921765,
+   "yuzdelik_medyan": 71.25,
+   "yuzdelik_min": 8.75,
+   "tau_alti": 1,
+   "val_ort": 0.8891055045871559,
+   "rho_val": 0.18237166310401937
+  }
+ },
+ "cr": {
+  "tau": 0.803274875,
+  "kmeans": {
+   "n": 10,
+   "atlanan": 0,
+   "skor_ort": 0.860853112457639,
+   "skor_min": 0.8310708898944194,
+   "yuzdelik_medyan": 88.75,
+   "yuzdelik_min": 42.5,
+   "tau_alti": 0,
+   "val_ort": 0.8976331360946744,
+   "rho_val": 0.3404271044608362
+  },
+  "kmeansrast": {
+   "n": 10,
+   "atlanan": 0,
+   "skor_ort": 0.8502799095563642,
+   "skor_min": 0.8042274786109713,
+   "yuzdelik_medyan": 76.25,
+   "yuzdelik_min": 15.0,
+   "tau_alti": 0,
+   "val_ort": 0.8819526627218934,
+   "rho_val": -0.1345622379598885
+  },
+  "tipik8": {
+   "n": 10,
+   "atlanan": 0,
+   "skor_ort": 0.8413506421047583,
+   "skor_min": 0.8255404725992961,
+   "yuzdelik_medyan": 60.0,
+   "yuzdelik_min": 35.0,
+   "tau_alti": 0,
+   "val_ort": 0.8946745562130178,
+   "rho_val": -0.08536744066467457
+  },
+  "rastgele_taze": {
+   "n": 10,
+   "atlanan": 0,
+   "skor_ort": 0.8174358263159942,
+   "skor_min": 0.7458480120785104,
+   "yuzdelik_medyan": 46.25,
+   "yuzdelik_min": 3.75,
+   "tau_alti": 3,
+   "val_ort": 0.8970414201183432,
+   "rho_val": 0.40776601233866383
+  }
+ },
+ "trec": {
+  "tau": 0.5378596250000001,
+  "kmeans": {
+   "n": 10,
+   "atlanan": 0,
+   "skor_ort": 0.6313795663777568,
+   "skor_min": 0.6114199090449722,
+   "yuzdelik_medyan": 100.0,
+   "yuzdelik_min": 100.0,
+   "tau_alti": 0,
+   "val_ort": 0.8128731343283583,
+   "rho_val": -0.5636363636363636
+  },
+  "kmeansrast": {
+   "n": 10,
+   "atlanan": 0,
+   "skor_ort": 0.5730148214137133,
+   "skor_min": 0.5429292929292929,
+   "yuzdelik_medyan": 81.875,
+   "yuzdelik_min": 22.5,
+   "tau_alti": 0,
+   "val_ort": 0.7858208955223881,
+   "rho_val": 0.18237166310401937
+  },
+  "tipik8": {
+   "n": 10,
+   "atlanan": 0,
+   "skor_ort": 0.5921789498531077,
+   "skor_min": 0.5504540867810293,
+   "yuzdelik_medyan": 92.5,
+   "yuzdelik_min": 32.5,
+   "tau_alti": 0,
+   "val_ort": 0.708955223880597,
+   "rho_val": 0.2439069733276417
+  },
+  "rastgele_taze": {
+   "n": 10,
+   "atlanan": 0,
+   "skor_ort": 0.565570073801706,
+   "skor_min": 0.5353892821031345,
+   "yuzdelik_medyan": 45.0,
+   "yuzdelik_min": 11.25,
+   "tau_alti": 2,
+   "val_ort": 0.7809701492537313,
+   "rho_val": 0.04255338805760452
+  }
+ },
+ "agnews": {
+  "tau": 0.703,
+  "kmeans": {
+   "n": 10,
+   "atlanan": 0,
+   "skor_ort": 0.8153478413659782,
+   "skor_min": 0.7957957957957958,
+   "yuzdelik_medyan": 100.0,
+   "yuzdelik_min": 100.0,
+   "tau_alti": 0,
+   "val_ort": 0.8614,
+   "rho_val": 0.5167197121280549
+  },
+  "kmeansrast": {
+   "n": 10,
+   "atlanan": 0,
+   "skor_ort": 0.7530246908103828,
+   "skor_min": 0.7332332332332332,
+   "yuzdelik_medyan": 71.875,
+   "yuzdelik_min": 42.5,
+   "tau_alti": 0,
+   "val_ort": 0.8408,
+   "rho_val": 0.05454545454545454
+  },
+  "tipik8": {
+   "n": 10,
+   "atlanan": 0,
+   "skor_ort": 0.7888063316635219,
+   "skor_min": 0.7622622622622622,
+   "yuzdelik_medyan": 98.75,
+   "yuzdelik_min": 87.5,
+   "tau_alti": 0,
+   "val_ort": 0.8453999999999999,
+   "rho_val": 0.498482545817653
+  }
+ }
+}

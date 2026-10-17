@@ -1,0 +1,150 @@
+{
+  "zaman": "2026-10-12T23:35:56",
+  "kuru": false,
+  "gecti": true,
+  "beklenen": [
+    "baseline_emotion-test_s10",
+    "kmeans_emotion-test_s10",
+    "kmeans_banking77-test_s10",
+    "baseline_dbpedia14-test_s10",
+    "typiclust_ttc4900-test_s10",
+    "kcenter_ttc4900-test_s10"
+  ],
+  "eksik_teyit": [],
+  "satirlar": [
+    {
+      "teyit_dir": "<WS>\\runs\\20261012-233333_baseline_emotion-test_s10",
+      "teyit_run": "20261012-233333_baseline_emotion-test_s10",
+      "varyant": "baseline_emotion-test",
+      "seed": 10,
+      "kuyruk": "v2-teyit-yerel2",
+      "asil_run": "20261008-091450_baseline_emotion_s10",
+      "teyit_rc": 0,
+      "sha_teyit": "780c6e37b535de02317c1a4b8beabe0a52f4bc8179c6974647441b65d913f350",
+      "sha_asil": "780c6e37b535de02317c1a4b8beabe0a52f4bc8179c6974647441b65d913f350",
+      "kontroller": {
+        "rc0": true,
+        "donanim_ayni": true,
+        "komut_ayni_out_haric": true,
+        "val_accuracy_bitbit": true,
+        "val_macro_f1_bitbit": true,
+        "preds_val_sha256": true,
+        "secim_havuz_idx": true,
+        "preds_test_sha256": true
+      },
+      "durum": "AYNI"
+    },
+    {
+      "teyit_dir": "<WS>\\runs\\20261012-225609_kmeans_emotion-test_s10",
+      "teyit_run": "20261012-225609_kmeans_emotion-test_s10",
+      "varyant": "kmeans_emotion-test",
+      "seed": 10,
+      "kuyruk": "v2-teyit-yerel",
+      "asil_run": "20261008-193043_kmeans_emotion_s10",
+      "teyit_rc": 0,
+      "sha_teyit": "33e4a9cb6adfded57b05ec0e6d70d4ac33c9f90fb98ad6badc4ed260ffa0262e",
+      "sha_asil": "33e4a9cb6adfded57b05ec0e6d70d4ac33c9f90fb98ad6badc4ed260ffa0262e",
+      "kontroller": {
+        "rc0": true,
+        "donanim_ayni": true,
+        "komut_ayni_out_haric": true,
+        "val_accuracy_bitbit": true,
+        "val_macro_f1_bitbit": true,
+        "preds_val_sha256": true,
+        "secim_havuz_idx": true,
+        "preds_test_sha256": true
+      },
+      "durum": "AYNI"
+    },
+    {
+      "teyit_dir": "<WS>\\runs\\20261008-021533_kmeans_banking77-test_s10",
+      "teyit_run": "20261008-021533_kmeans_banking77-test_s10",
+      "varyant": "kmeans_banking77-test",
+      "seed": 10,
+      "kuyruk": "v2-teyit-kaggle",
+      "asil_run": "20261008-003252_kmeans_banking77_s10",
+      "teyit_rc": 0,
+      "sha_teyit": "015df9ff244d2ffb1826e3dbcf0ed734a4aed90529666dbeb62492a5d28099b3",
+      "sha_asil": "015df9ff244d2ffb1826e3dbcf0ed734a4aed90529666dbeb62492a5d28099b3",
+      "kontroller": {
+        "rc0": true,
+        "donanim_ayni": true,
+        "komut_ayni_out_haric": true,
+        "val_accuracy_bitbit": true,
+        "val_macro_f1_bitbit": true,
+        "preds_val_sha256": true,
+        "secim_havuz_idx": true,
+        "preds_test_sha256": true
+      },
+      "durum": "AYNI"
+    },
+    {
+      "teyit_dir": "<WS>\\runs\\20261012-225740_baseline_dbpedia14-test_s10",
+      "teyit_run": "20261012-225740_baseline_dbpedia14-test_s10",
+      "varyant": "baseline_dbpedia14-test",
+      "seed": 10,
+      "kuyruk": "v2-teyit-yerel",
+      "asil_run": "20261008-091658_baseline_dbpedia14_s10",
+      "teyit_rc": 0,
+      "sha_teyit": "8f3ae73d8af5e4a7ca1fe2d9c56ee648919e5e4c96522e6410d532a26ebaf513",
+      "sha_asil": "8f3ae73d8af5e4a7ca1fe2d9c56ee648919e5e4c96522e6410d532a26ebaf513",
+      "kontroller": {
+        "rc0": true,
+        "donanim_ayni": true,
+        "komut_ayni_out_haric": true,
+        "val_accuracy_bitbit": true,
+        "val_macro_f1_bitbit": true,
+        "preds_val_sha256": true,
+        "secim_havuz_idx": true,
+        "preds_test_sha256": true
+      },
+      "durum": "AYNI"
+    },
+    {
+      "teyit_dir": "<WS>\\runs\\20261012-230821_typiclust_ttc4900-test_s10",
+      "teyit_run": "20261012-230821_typiclust_ttc4900-test_s10",
+      "varyant": "typiclust_ttc4900-test",
+      "seed": 10,
+      "kuyruk": "v2-teyit-yerel",
+      "asil_run": "20261009-211115_typiclust_ttc4900_s10",
+      "teyit_rc": 0,
+      "sha_teyit": "39ca506356c7fe7607eb9004e4d55ea7afe7f5c049b837532a5aa1ffbf673b88",
+      "sha_asil": "39ca506356c7fe7607eb9004e4d55ea7afe7f5c049b837532a5aa1ffbf673b88",
+      "kontroller": {
+        "rc0": true,
+        "donanim_ayni": true,
+        "komut_ayni_out_haric": true,
+        "val_accuracy_bitbit": true,
+        "val_macro_f1_bitbit": true,
+        "preds_val_sha256": true,
+        "secim_havuz_idx": true,
+        "preds_test_sha256": true
+      },
+      "durum": "AYNI"
+    },
+    {
+      "teyit_dir": "<WS>\\runs\\20261012-232028_kcenter_ttc4900-test_s10",
+      "teyit_run": "20261012-232028_kcenter_ttc4900-test_s10",
+      "varyant": "kcenter_ttc4900-test",
+      "seed": 10,
+      "kuyruk": "v2-teyit-yerel",
+      "asil_run": "20261010-164803_kcenter_ttc4900_s10",
+      "teyit_rc": 0,
+      "sha_teyit": "5b264c16dfba5240e12169a29ae6528d9340ead690fbb22e194c97f6cb0a300c",
+      "sha_asil": "5b264c16dfba5240e12169a29ae6528d9340ead690fbb22e194c97f6cb0a300c",
+      "kontroller": {
+        "rc0": true,
+        "donanim_ayni": true,
+        "komut_ayni_out_haric": true,
+        "val_accuracy_bitbit": true,
+        "val_macro_f1_bitbit": true,
+        "preds_val_sha256": true,
+        "secim_havuz_idx": true,
+        "preds_test_sha256": true
+      },
+      "durum": "AYNI"
+    }
+  ],
+  "not_": "Test DEĞERİ hesaplanmadı; preds_test_kilitli.csv yalnız bayt SHA-256 ile karşılaştırıldı.",
+  "betik_sha256": "7a99818695e032bc4ba6fd90235d2ad4cc95f3a51f424a298c515fbb400411a5"
+}

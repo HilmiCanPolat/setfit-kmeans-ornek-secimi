@@ -1,0 +1,171 @@
+{
+  "_aciklama": "ÖN-KAYIT (v2 rakip replikasyonu, SetFit rastgele N=8 = v1 baseline protokolü birebir: setfit 1.2.0 create_samples sınıf-dengeli, mpnet @6cc9279, R=20, 1 epoch, bs16, body lr 2e-5, max_seq_length 256, grad-ckpt). Kuyruk v2-rakip başlatılmadan ÖNCE yazıldı (2026-10-07), koşum sonrası DEĞİŞTİRİLMEZ. Aralıklar yalnız literatürden (notlar/literatur-cipa-v2.md) ve data_manifest_v2.md'den; foreground duman sonuçları (runs/*_duman2_*) sınır belirlemede KULLANILMADI. Varyantlar: aşama 1 duman_<veri> (--hizli), aşama 2 onucus_<veri> s0–1, aşama 3 baseline_<veri> s0–19 (v1 _ad_degisikligi kuralı: aşama 2/3 farklı adlar).",
+  "_val_test_notu": "Literatür değerleri TEST metriğidir; bu kapı VAL üzerinde koşar. Banking77/20NG/TTC4900/DBpedia val'i train'den ayrıldı (Banking77 val dengesiz, test dengeli; 20NG train/test tarihe göre ayrık → val testi temsil etmez); CLINC150/Emotion val resmî val'in 1000'lik alt örneklemi. v1 kuralı: val için yarı-genişlik ×1.5. Std'si bilinen (Emotion, DBpedia) için h=1.5×2σ/√2 (2 seed ortalaması); std'siz köşeli çıpalarda (Banking77, CLINC150) h=1.5×kapı toleransı. Köşeleme lr 1e-5 (FastFit) ile; bizde 2e-5.",
+  "_sans_kurali": "Çıpasız veri (20NG, TTC4900) ve aşama 3 alt sınırları: val çoğunluk oranı + ε 0.10 (v1 kuralı, kaynak yok). TTC4900'de gövde İngilizce mpnet (v1 protokolü) — Türkçe metinde düşük değer beklenebilir; bu bir protokol gerçeği, gevşetme gerekçesi değil.",
+  "_replikasyon_kapisi": "Tam koşum + K5 test kilidi açıldıktan sonra literatur-cipa-v2.md §3 komutları --baseline baseline_<veri> ile: Emotion --metrik test_accuracy --lit 0.488 --tolerans 0.025; Banking77 --lit 0.773 --lit-ust 0.848 --tolerans 0.015 (en iyi SARI-köşeli); CLINC150 --lit 0.890 --lit-ust 0.909 --tolerans 0.02; DBpedia14 --metrik test_macro_f1 --lit 0.939 --tolerans 0.03 (zayıf çıpa); 20NG/TTC4900 kapı uygulanamaz (v1 TREC kuralı, onaylı SARI). DBpedia/20NG testi katmanlı 5000 alt örneklem.",
+  "metrik": "val_accuracy",
+  "yon": "max",
+  "asama": {
+    "1": {
+      "aciklama": "DUMAN — 6 veri × s0, --hizli (num_iterations=2, val/test ilk 200). Kod yolu + metrics şeması; val_ anahtarları var, test_ YOK.",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.0,
+          "ust": 1.0,
+          "kaynak": "metrik tanımı gereği [0,1]"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 2
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "hizli",
+          "alt": 1,
+          "ust": 1
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "max_vram_mb",
+          "alt": 100,
+          "ust": 4096
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "grad_ckpt",
+          "alt": 1,
+          "ust": 1
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "max_seq_length",
+          "alt": 256,
+          "ust": 256
+        }
+      ]
+    },
+    "2": {
+      "aciklama": "ÖN-UÇUŞ — tam protokol (kısaltma YOK), 6 veri × seed {0,1} = 12 koşum.",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "farkli_seedler_farkli"
+        },
+        {
+          "tur": "kollar_farkli"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 4
+        },
+        {
+          "tur": "aralik",
+          "varyant": "onucus_banking77",
+          "alt": 0.7505,
+          "ust": 0.8705,
+          "kaynak": "KÖŞELİ: Yehudai & Bandel 2024 FastFit Tablo 1 SetFit-S 5-shot 77.3 / 10-shot 84.8 (test 3080); h=1.5×tolerans 0.015 (Basu 2026 GA yarı-genişliği; std yok) = 0.0225; üst ≤ CPFT 10-shot 0.872 İNCELE eşiği (bağlamaz)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "onucus_clinc150",
+          "alt": 0.86,
+          "ust": 0.939,
+          "kaynak": "KÖŞELİ: Yehudai & Bandel 2024 FastFit Tablo 1 SetFit-S 5-shot 89.0 / 10-shot 90.9 (in-scope test 4500); h=1.5×tolerans 0.02 = 0.03; üst = min(0.909+0.03, CPFT 10-shot 0.9418 İNCELE)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 1,
+          "ust": 3600
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "hizli",
+          "alt": 0,
+          "ust": 0
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "max_vram_mb",
+          "alt": 100,
+          "ust": 4096
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "grad_ckpt",
+          "alt": 1,
+          "ust": 1
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "max_seq_length",
+          "alt": 256,
+          "ust": 256
+        }
+      ]
+    },
+    "3": {
+      "aciklama": "TAM — 6 veri × seed 0..19 = 120 koşum (kuyruk.py son aşamadan sonra kapı çağırmaz; elle beklenti_kontrol.py --asama 3).",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "farkli_seedler_farkli"
+        },
+        {
+          "tur": "kollar_farkli"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 40
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_banking77",
+          "alt": 0.119,
+          "ust": 0.9366,
+          "kaynak": "alt = val çoğunluk 19/999 + ε 0.10; üst = bert-tuned Full 93.66 (Casanueva 2020 Tablo 3)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_clinc150",
+          "alt": 0.107,
+          "ust": 0.9716,
+          "kaynak": "alt = val çoğunluk 7/1000 + ε 0.10; üst = USE+ConveRT Full 97.16 (Casanueva 2020 Tablo 3)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "hizli",
+          "alt": 0,
+          "ust": 0
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "max_vram_mb",
+          "alt": 100,
+          "ust": 4096
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "grad_ckpt",
+          "alt": 1,
+          "ust": 1
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "max_seq_length",
+          "alt": 256,
+          "ust": 256
+        }
+      ]
+    }
+  },
+  "_bolme_notu": "v2-rakip kuyruğundan bölündü; veriler: banking77,clinc150. Bir verinin bütün kolları aynı donanımda koşar (adil karşılaştırma). Karar sonuçlardan önce."
+}

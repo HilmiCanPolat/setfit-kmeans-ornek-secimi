@@ -1,0 +1,304 @@
+{
+  "_CR_VAL_TAVANI": {
+    "deger": 0.909,
+    "durum": "KULLANICI ONAYLADI 2026-10-04 (CR 0.909 / AG 0.880; N=4/16 göreli +8/+5; gövde B_v > +3; H16 CR 0.909)",
+    "kaynak": "orkestrasyon_durumu.md 2026-10-04 K4a tur 4–6 kaydı; tur2-plan.md + H03b: R20_CR 0.8901 + Tunstall 2022 T2 (+1.9) = 0.909; AG 0.8290 + 5.1 = 0.880"
+  },
+  "_tur1_3_dersleri": "(1) Ortalama tavanları (CR 0.909/AG 0.880, göreli eşikler, kesin sızıntı CR 0.924/AG 0.938) YALNIZ aşama 3 ortalamasına; tek koşuma uygulanmaz (tur 1: K0 CR s10 0.929 yanlış alarmı) — kartlardaki 'her koşum' ifadesi tek-koşumda 'maks + 3 puan' yakalayıcısıyla uygulanır. (2) Aşama 2 'aralik' alt = kartın tek-koşum alt sınırı (beklenen zararı kapsar), ust = tek-koşum sızıntı tavanı; aynı sınırlar '_tek_kosum'da ve varyantlar/_ortak/denetim_tur4_kosum.py ile TEK KOŞUM düzeyinde. (3) 'farkli_seedler_farkli' KONMADI (tur2b yanlış alarmı); seed bağlılığı havuz_idx ile (denetim_tur4.py koşumdan önce, denetim_tur4_kosum.py (d) sonra). (4) Kapı yalnız config.kuyruk == <ad> koşumlarını okur; kesilirse -v2 + scripts/kapi_birlesik.py --yetim-disla. (5) Regresyon/plasebo birebirliği hem 'aralik' (alt=ust=ebeveyn değeri ±1e-9) hem '_plasebo' (preds_val) ile.",
+  "_on_denetim": "Seçim düzeyi koşumdan ÖNCE GEÇTİ (CPU, model yüklenmeden): varyantlar/_ortak/denetim/secim_denetimi_tur4_<veri>.json — regresyon rastgele s0–19, kmeans s0–19, kmeansrast s10–19, vekil8 s0–9 (SST-2/CR/TREC; AG ertelendi) koşum secim.json'larıyla BİREBİR; rakip_kos.py --yalniz-secim: varsayılan kmeans CR s10 = tur2a, --secim-seed 10 --seed 110 --govde minilm6 = tur2a.",
+  "metrik": "val_accuracy",
+  "yon": "max",
+  "_aciklama": "ÖN-KAYIT (K4b tur 5, kuyruk tur5c: H11 kmeanstam; duman 3 + ön-uçuş 6 + tam 30 = 39). Kart mtime'ından SONRA, hiçbir kmeanstam koşumundan ÖNCE yazıldı. Ön-denetim (denetim_tur4.py): 8/sınıf, ∩val/test = ∅, tani m = |P_c|, k = 8, R5 yok; ikili Jaccard CR 0.30 / TREC 0.30 / AG 0.31 (> 0.25 → kart (0c): std/kuyruk iddiası geçersiz, yalnız ortalama; beklenen). Bütçe bekçisinin ilk düşürme kalemidir (tur4-plan §4).",
+  "_tek_kosum": {
+    "duman_kmeanstam_cr": {
+      "alt": 0.0,
+      "ust": 1.0
+    },
+    "duman_kmeanstam_trec": {
+      "alt": 0.0,
+      "ust": 1.0
+    },
+    "duman_kmeanstam_agnews": {
+      "alt": 0.0,
+      "ust": 1.0
+    },
+    "onucus_kmeanstam_cr": {
+      "alt": 0.8198,
+      "ust": 0.962
+    },
+    "onucus_kmeanstam_trec": {
+      "alt": 0.7373,
+      "ust": 0.8882
+    },
+    "onucus_kmeanstam_agnews": {
+      "alt": 0.793,
+      "ust": 0.906
+    },
+    "kmeanstam_cr": {
+      "alt": 0.8198,
+      "ust": 0.962
+    },
+    "kmeanstam_trec": {
+      "alt": 0.7373,
+      "ust": 0.8882
+    },
+    "kmeanstam_agnews": {
+      "alt": 0.793,
+      "ust": 0.906
+    }
+  },
+  "_alan": {
+    "onucus_kmeanstam_cr": {
+      "n_egitim": 16,
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "egitim_sure_sn": [
+        1,
+        62.12
+      ]
+    },
+    "kmeanstam_cr": {
+      "n_egitim": 16,
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "egitim_sure_sn": [
+        1,
+        62.12
+      ]
+    },
+    "onucus_kmeanstam_trec": {
+      "n_egitim": 48,
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "egitim_sure_sn": [
+        1,
+        112.82
+      ]
+    },
+    "kmeanstam_trec": {
+      "n_egitim": 48,
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "egitim_sure_sn": [
+        1,
+        112.82
+      ]
+    },
+    "onucus_kmeanstam_agnews": {
+      "n_egitim": 32,
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "egitim_sure_sn": [
+        1,
+        374.4
+      ]
+    },
+    "kmeanstam_agnews": {
+      "n_egitim": 32,
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "egitim_sure_sn": [
+        1,
+        374.4
+      ]
+    }
+  },
+  "asama": {
+    "1": {
+      "aciklama": "DUMAN --hizli s10 × 3 veri",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 3
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.0,
+          "ust": 1.0,
+          "kaynak": "metrik tanımı [0,1]"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "grad_ckpt",
+          "alt": 1,
+          "ust": 1
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "max_vram_mb",
+          "alt": 100,
+          "ust": 4096
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "hizli",
+          "alt": 0,
+          "ust": 1
+        }
+      ]
+    },
+    "2": {
+      "aciklama": "ÖN-UÇUŞ onucus_kmeanstam_<v> s10–11 = 6 (seed bağlılığı havuz_idx: s10 ≠ s11)",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "kollar_farkli"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 6
+        },
+        {
+          "tur": "aralik",
+          "varyant": "onucus_kmeanstam_cr",
+          "alt": 0.8198,
+          "ust": 0.962,
+          "kaynak": "alt: H11 Bütçe: kmeans s10–19 min 0.8698 − 5 puan; ust: tek-koşum sızıntı tavanı: o verideki tüm geçerli koşumların maks'ı 0.9320 (kmeans_cr s5) + 3 puan"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "onucus_kmeanstam_trec",
+          "alt": 0.7373,
+          "ust": 0.8882,
+          "kaynak": "alt: H11 Bütçe: kmeans s10–19 min 0.7873 − 5 puan; ust: tek-koşum sızıntı tavanı: o verideki tüm geçerli koşumların maks'ı 0.8582 (rastgele_taze_trec s19) + 3 puan"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "onucus_kmeanstam_agnews",
+          "alt": 0.793,
+          "ust": 0.906,
+          "kaynak": "alt: H11 Bütçe: kmeans s10–19 min 0.8430 − 5 puan; ust: tek-koşum sızıntı tavanı: o verideki tüm geçerli koşumların maks'ı 0.8760 (kmeans_agnews s14) + 3 puan"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "grad_ckpt",
+          "alt": 1,
+          "ust": 1
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "max_vram_mb",
+          "alt": 100,
+          "ust": 4096
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "hizli",
+          "alt": 0,
+          "ust": 0
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "n_egitim",
+          "alt": 16,
+          "ust": 48
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "secim_sure_sn",
+          "alt": 0,
+          "ust": 120,
+          "kaynak": "H11 Bütçe"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 1,
+          "ust": 374.4,
+          "kaynak": "H11 Bütçe: 2 × kmeans s10–19 eğitim maks 187.2 s (AG)"
+        }
+      ]
+    },
+    "3": {
+      "aciklama": "TAM kmeanstam_<v> s10–19 × 3 = 30",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "kollar_farkli"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 30
+        },
+        {
+          "tur": "aralik",
+          "varyant": "kmeanstam_cr",
+          "alt": 0.8198,
+          "ust": 0.909,
+          "kaynak": "alt: H11 Bütçe; ust: min(kmeans s10–19 ort 0.8976 + 3 puan (H_v > +3); 0.909 kullanıcı onaylı) (H11 görülmemiş)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "kmeanstam_trec",
+          "alt": 0.7373,
+          "ust": 0.8238,
+          "kaynak": "alt: H11 Bütçe; ust: min(kmeans s10–19 ort 0.8129 + 3 puan (H_v > +3); R20 0.7838 + 4 puan (H03 kuralı)) (H11 görülmemiş)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "kmeanstam_agnews",
+          "alt": 0.793,
+          "ust": 0.88,
+          "kaynak": "alt: H11 Bütçe; ust: min(kmeans s10–19 ort 0.8614 + 3 puan (H_v > +3); 0.88 kullanıcı onaylı) (H11 görülmemiş)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "grad_ckpt",
+          "alt": 1,
+          "ust": 1
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "max_vram_mb",
+          "alt": 100,
+          "ust": 4096
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "hizli",
+          "alt": 0,
+          "ust": 0
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "n_egitim",
+          "alt": 16,
+          "ust": 48
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "secim_sure_sn",
+          "alt": 0,
+          "ust": 120,
+          "kaynak": "H11 Bütçe"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 1,
+          "ust": 374.4,
+          "kaynak": "H11 Bütçe: 2 × kmeans s10–19 eğitim maks 187.2 s (AG)"
+        }
+      ]
+    }
+  }
+}

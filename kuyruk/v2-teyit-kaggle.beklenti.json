@@ -1,0 +1,51 @@
+{
+  "metrik": "val_accuracy",
+  "yon": "max",
+  "_aciklama": "ÖN-KAYIT (v2-teyit-kaggle: v2 A+ determinizm, v2-plan §2 sıra 5). Teyit koşumlarından ÖNCE, asıllar bittikten sonra yazıldı (v1 k5-teyit emsali). Komutlar asılla birebir (yalnız --out); varyant '<asıl>-test'. Kural: val_accuracy asılla BİT-BİT aynı ('aralik' alt=ust). Teyit asılla AYNI donanımda koşar.",
+  "_ek_denetim": "preds_val.csv SHA-256, val_macro_f1 bit-bit, secim.json havuz_idx ve preds_test_kilitli.csv SHA-256 (içerik okunmadan) eşitliği: scripts/v2_test_ac.py hash-teyit (v2-plan §6; açılış-1'den ÖNCE).",
+  "_asil": {
+    "kmeans_banking77": {
+      "run_id": "20261008-003252_kmeans_banking77_s10",
+      "val": 0.8118118118118118,
+      "f1": 0.812369331707774,
+      "kuyruk": "v2-k-kaggle",
+      "donanim": "kaggle-T4",
+      "komut_asil": [
+        "/usr/bin/python3",
+        "/tmp/ws/scripts/rakip_kos.py",
+        "--veri",
+        "banking77",
+        "--seed",
+        "10",
+        "--n",
+        "8",
+        "--secim",
+        "kmeans",
+        "--grad-ckpt",
+        "--out",
+        "/kaggle/working/runs/kmeans_banking77_s10/metrics.json"
+      ]
+    }
+  },
+  "asama": {
+    "3": {
+      "aciklama": "A+ teyit — 1 koşum, val bit-bit eşitliği",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 1
+        },
+        {
+          "tur": "aralik",
+          "varyant": "kmeans_banking77-test",
+          "alt": 0.8118118118118118,
+          "ust": 0.8118118118118118,
+          "kaynak": "asıl 20261008-003252_kmeans_banking77_s10 val_accuracy (bit-bit eşitlik; JSON float round-trip kayıpsız)"
+        }
+      ]
+    }
+  }
+}

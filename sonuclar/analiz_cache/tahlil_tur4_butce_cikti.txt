@@ -1,0 +1,370 @@
+﻿{
+ "kuyruk": {
+  "k3-baseline": {
+   "n": 5,
+   "done_sn": 344.3,
+   "toplam_sn": 338.09000000000003,
+   "rc0": 4,
+   "ilk": "20261003-155802",
+   "son": "20261003-160403",
+   "done_sa": 0.0956388888888889,
+   "toplam_sa": 0.0939138888888889
+  },
+  "k3-baseline-v2": {
+   "n": 8,
+   "done_sn": 909.0,
+   "toplam_sn": 898.97,
+   "rc0": 8,
+   "ilk": "20261003-182706",
+   "son": "20261003-183555",
+   "done_sa": 0.2525,
+   "toplam_sa": 0.2497138888888889
+  },
+  "k3-baseline-v3": {
+   "n": 48,
+   "done_sn": 4717.0999999999985,
+   "toplam_sn": 4656.669999999999,
+   "rc0": 48,
+   "ilk": "20261003-190748",
+   "son": "20261003-202615",
+   "done_sa": 1.3103055555555552,
+   "toplam_sa": 1.2935194444444442
+  },
+  "kuyruksuz": {
+   "n": 10,
+   "done_sn": 935.8000000000001,
+   "toplam_sn": 919.64,
+   "rc0": 10,
+   "ilk": "20261003-154157",
+   "son": "20261004-123706",
+   "done_sa": 0.2599444444444445,
+   "toplam_sa": 0.25545555555555555
+  },
+  "tur1": {
+   "n": 16,
+   "done_sn": 1608.5999999999997,
+   "toplam_sn": 1588.17,
+   "rc0": 16,
+   "ilk": "20261003-213003",
+   "son": "20261003-215442",
+   "done_sa": 0.44683333333333325,
+   "toplam_sa": 0.4411583333333334
+  },
+  "tur1-v2": {
+   "n": 92,
+   "done_sn": 8871.899999999996,
+   "toplam_sn": 8755.66,
+   "rc0": 91,
+   "ilk": "20261003-221540",
+   "son": "20261004-004936",
+   "done_sa": 2.4644166666666654,
+   "toplam_sa": 2.4321277777777777
+  },
+  "tur1-v3": {
+   "n": 69,
+   "done_sn": 7039.499999999999,
+   "toplam_sn": 6951.460000000001,
+   "rc0": 69,
+   "ilk": "20261004-094142",
+   "son": "20261004-114023",
+   "done_sa": 1.9554166666666664,
+   "toplam_sa": 1.9309611111111114
+  },
+  "tur2a": {
+   "n": 40,
+   "done_sn": 4116.5,
+   "toplam_sn": 4065.2000000000003,
+   "rc0": 40,
+   "ilk": "20261004-125007",
+   "son": "20261004-135744",
+   "done_sa": 1.1434722222222222,
+   "toplam_sa": 1.1292222222222223
+  },
+  "tur2b": {
+   "n": 15,
+   "done_sn": 1399.5000000000002,
+   "toplam_sn": 1380.15,
+   "rc0": 15,
+   "ilk": "20261004-140209",
+   "son": "20261004-142248",
+   "done_sa": 0.38875000000000004,
+   "toplam_sa": 0.383375
+  },
+  "tur2b-v2": {
+   "n": 50,
+   "done_sn": 6007.2,
+   "toplam_sn": 5942.549999999999,
+   "rc0": 50,
+   "ilk": "20261004-142736",
+   "son": "20261004-160741",
+   "done_sa": 1.6686666666666665,
+   "toplam_sa": 1.6507083333333332
+  },
+  "tur2c": {
+   "n": 12,
+   "done_sn": 877.5999999999999,
+   "toplam_sn": 862.0,
+   "rc0": 12,
+   "ilk": "20261004-161153",
+   "son": "20261004-162355",
+   "done_sa": 0.24377777777777776,
+   "toplam_sa": 0.23944444444444443
+  },
+  "tur2c-v2": {
+   "n": 40,
+   "done_sn": 3888.2000000000003,
+   "toplam_sn": 3835.06,
+   "rc0": 40,
+   "ilk": "20261004-162808",
+   "son": "20261004-173234",
+   "done_sa": 1.0800555555555555,
+   "toplam_sa": 1.0652944444444443
+  },
+  "tur3a": {
+   "n": 40,
+   "done_sn": 3968.6,
+   "toplam_sn": 3912.55,
+   "rc0": 40,
+   "ilk": "20261004-173610",
+   "son": "20261004-184142",
+   "done_sa": 1.1023888888888889,
+   "toplam_sa": 1.0868194444444446
+  },
+  "tur3b": {
+   "n": 52,
+   "done_sn": 4718.2,
+   "toplam_sn": 4651.170000000001,
+   "rc0": 52,
+   "ilk": "20261004-184537",
+   "son": "20261004-200439",
+   "done_sa": 1.3106111111111112,
+   "toplam_sa": 1.2919916666666669
+  },
+  "tur3c": {
+   "n": 52,
+   "done_sn": 5013.599999999999,
+   "toplam_sn": 4946.530000000001,
+   "rc0": 52,
+   "ilk": "20261004-200813",
+   "son": "20261004-213138",
+   "done_sa": 1.3926666666666665,
+   "toplam_sa": 1.3740361111111112
+  },
+  "tur3d": {
+   "n": 39,
+   "done_sn": 5176.3,
+   "toplam_sn": 5118.52,
+   "rc0": 39,
+   "ilk": "20261004-230352",
+   "son": "20261005-002827",
+   "done_sa": 1.4378611111111113,
+   "toplam_sa": 1.4218111111111111
+  },
+  "tur3e": {
+   "n": 10,
+   "done_sn": 2035.8999999999999,
+   "toplam_sn": 2022.5099999999998,
+   "rc0": 10,
+   "ilk": "20261004-213549",
+   "son": "20261004-220704",
+   "done_sa": 0.5655277777777777,
+   "toplam_sa": 0.5618083333333332
+  },
+  "tur4b": {
+   "n": 91,
+   "done_sn": 2753.000000000001,
+   "toplam_sn": 2636.67,
+   "rc0": 91,
+   "ilk": "20261004-221058",
+   "son": "20261004-230203",
+   "done_sa": 0.7647222222222225,
+   "toplam_sa": 0.7324083333333333
+  },
+  "tur4d": {
+   "n": 5,
+   "done_sn": 291.6,
+   "toplam_sn": 284.94,
+   "rc0": 5,
+   "ilk": "20261005-005216",
+   "son": "20261005-005621",
+   "done_sa": 0.081,
+   "toplam_sa": 0.07915
+  },
+  "tur4f": {
+   "n": 42,
+   "done_sn": 896.0000000000001,
+   "toplam_sn": 842.9399999999998,
+   "rc0": 42,
+   "ilk": "20261005-003346",
+   "son": "20261005-005105",
+   "done_sa": 0.2488888888888889,
+   "toplam_sa": 0.23414999999999994
+  }
+ },
+ "toplam_done_sa": 18.21344444444444,
+ "toplam_metrics_sa": 17.947069444444438,
+ "H10_std_R20": {
+  "cr": {
+   "R20_ort": 0.8900887573964497,
+   "R20_std": 0.0311672476035478,
+   "t8_std": 0.015667753142592094,
+   "oran": 0.5026992868246928
+  },
+  "trec": {
+   "R20_ort": 0.7837686567164178,
+   "R20_std": 0.03218884781670305,
+   "t8_std": 0.02803340216314588,
+   "oran": 0.870904181559401
+  },
+  "agnews": {
+   "R20_ort": 0.8289500000000001,
+   "R20_std": 0.02462235826064979,
+   "t8_std": 0.0072907856610625755,
+   "oran": 0.2961042798534185
+  }
+ },
+ "trec_sinif_cesitlilik": {
+  "tipik8": {
+   "DESC": {
+    "cesitlilik": 0.6366344690322876,
+    "en_sik_2kelime": {
+     "what is": 61,
+     "where did": 11
+    },
+    "en_sik_pay": 0.7625
+   },
+   "ENTY": {
+    "cesitlilik": 0.6246944665908813,
+    "en_sik_2kelime": {
+     "what was": 28,
+     "what are": 8
+    },
+    "en_sik_pay": 0.35
+   },
+   "ABBR": {
+    "cesitlilik": 0.503170371055603,
+    "en_sik_2kelime": {
+     "what does": 50,
+     "what is": 30
+    },
+    "en_sik_pay": 0.625
+   },
+   "HUM": {
+    "cesitlilik": 0.5145917534828186,
+    "en_sik_2kelime": {
+     "who was": 38,
+     "what was": 16
+    },
+    "en_sik_pay": 0.475
+   },
+   "NUM": {
+    "cesitlilik": 0.5775676965713501,
+    "en_sik_2kelime": {
+     "how many": 69,
+     "what is": 5
+    },
+    "en_sik_pay": 0.8625
+   },
+   "LOC": {
+    "cesitlilik": 0.4770050048828125,
+    "en_sik_2kelime": {
+     "what u.s.": 31,
+     "what 's": 13
+    },
+    "en_sik_pay": 0.3875
+   }
+  },
+  "kmeans": {
+   "DESC": {
+    "cesitlilik": 0.8293139338493347,
+    "en_sik_2kelime": {
+     "what is": 31,
+     "how did": 8
+    },
+    "en_sik_pay": 0.3875
+   },
+   "ENTY": {
+    "cesitlilik": 0.8145269155502319,
+    "en_sik_2kelime": {
+     "what is": 15,
+     "what kind": 5
+    },
+    "en_sik_pay": 0.1875
+   },
+   "ABBR": {
+    "cesitlilik": 0.6873542070388794,
+    "en_sik_2kelime": {
+     "what does": 47,
+     "what is": 27
+    },
+    "en_sik_pay": 0.5875
+   },
+   "HUM": {
+    "cesitlilik": 0.6674901247024536,
+    "en_sik_2kelime": {
+     "who was": 22,
+     "what was": 9
+    },
+    "en_sik_pay": 0.275
+   },
+   "NUM": {
+    "cesitlilik": 0.736839771270752,
+    "en_sik_2kelime": {
+     "how many": 36,
+     "what is": 12
+    },
+    "en_sik_pay": 0.45
+   },
+   "LOC": {
+    "cesitlilik": 0.6800545454025269,
+    "en_sik_2kelime": {
+     "what is": 19,
+     "what 's": 8
+    },
+    "en_sik_pay": 0.2375
+   }
+  }
+ },
+ "trec_ornek_s10": {
+  "tipik8": {
+   "ENTY": [
+    "What animal was the heat-seeking missile called the Sidewinder named f",
+    "What was the first domesticated bird ?",
+    "What did San Francisco 's Milt Harper grow that measured 24 inches fro",
+    "What animals acted as lapwarmers for American colonists in church ?"
+   ],
+   "NUM": [
+    "How many U.S. presidents were assassinated during Queen Victoria 's re",
+    "How many people lived in Nebraska in the mid 1900s ?",
+    "How many astronauts manned each Project Mercury flight ?",
+    "How many liberty bells have there been ?"
+   ],
+   "LOC": [
+    "What U.S. city 's skyline boasts the Gateway Arch ?",
+    "What mountain range is traversed by the highest railroad in the world ",
+    "What U.S. state lived under six flags ?",
+    "What U.S. city is known as The Rubber Capital of the World ?"
+   ]
+  },
+  "kmeans": {
+   "ENTY": [
+    "What letter appears on the cold-water tap in Spain ?",
+    "What war saw a naval battle between the luxury liners Cap Trafalgar an",
+    "What is a fear of disease ?",
+    "What gaming devices were dubbed `` Mississippi marbles '' and `` Memph"
+   ],
+   "NUM": [
+    "In what year was the Berlin Wall erected ?",
+    "How many lakes are there on the Earth ?",
+    "How many years old is Benny Carter ?",
+    "How much was the minimum wage in 1991 ?"
+   ],
+   "LOC": [
+    "What Mediterranean island is home to the first Club Med ?",
+    "What is the largest U.S. state east of the Mississippi ?",
+    "What is the name of the country which Hitler ruled ?",
+    "What nationality was Jackson Pollock ?"
+   ]
+  }
+ }
+}

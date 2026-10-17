@@ -1,0 +1,546 @@
+{
+  "_CR_VAL_TAVANI": {
+    "deger": 0.909,
+    "durum": "KULLANICI ONAYLADI 2026-10-04 (CR 0.909 / AG 0.880)",
+    "kaynak": "tur5c.beklenti.json _CR_VAL_TAVANI (R20_CR 0.8901 + Tunstall 2022 T2 +1.9; AG 0.8290 + 5.1)"
+  },
+  "_tur2_5_dersleri": "(1) Ortalama tavanları/alt sınırları YALNIZ aşama 3 'aralik' ortalamasına; tek koşum ayrı kapıda (varyantlar/_ortak/denetim_tur4_kosum.py --kuyruk tur6 --asama <k>: '_tek_kosum' üst = o verideki geçerli N=8 MPNet koşumlarının maks + 3 puan sızıntı yakalayıcı, alt = kartın tek-koşum alt sınırı). Aşama 2'de n=1/varyant olduğundan 'aralik' = tek-koşum sınırı. (2) 'farkli_seedler_farkli' KONMADI (tur2b yanlış alarmı); seed bağlılığı havuz_idx ile: koşumdan önce denetim_tur6.py (s10–19 kümeleri farklı, 0/45 birebir), sonra denetim_tur4_kosum.py (d) (aşama 3). (3) Alt sınırlar kartların beklenen zararını kapsar (k-center −6/−8 → tek koşum K0 min − 15, ort K0 ort − 12; typiclust TREC tipik8 çöküşü 0.709 → ort 0.679). (4) Kapı yalnız config.kuyruk == tur6 koşumlarını okur; kesilirse tur6-v2 + scripts/kapi_birlesik.py --yetim-disla. (5) Ebeveynler (kmeans, rastgele_taze) bu kuyrukta koşmaz → 'tavan'/'yon_vs' kuralları ebeveyni göremeyeceği için konmadı; Y_v > +3 / K_v > +4 tetikleri aşama 3 'aralik' üst sınırına (min(...)) gömülü, Δ'lar scripts/tahlil_tur6.py'de kartın karar kuralıyla.",
+  "_on_denetim": "Seçim düzeyi koşumdan ÖNCE GEÇTİ (CPU, CUDA_VISIBLE_DEVICES boş; model yüklenmedi): varyantlar/_ortak/denetim/secim_denetimi_tur6_<veri>.json — regresyon rastgele(K0)/kmeans s10–19 (4 veri) ve kmeansrast/tipik8/kmeanstam s10–19 (CR/TREC/AG) koşum secim.json'larıyla BİREBİR; typiclust: 8/sınıf, ∩val=∅, alt örneklem + küme etiketleri = kmeans, tipiklik bağımsız yeniden hesap (sklearn NN) tuttu; kcenter: ilk nokta + açgözlü bağımsız döngüyle tuttu, yarıçap tekdüze; s10–19 birebir aynı küme 0/45 (her iki kol, 4 veri). typiclust ∩ kmeans aynı seed ortalama: SST-2 6.6/16, CR 5.3/16, TREC 23.5/48, AG 7.6/32 (birebir aynı küme 0/40 → ebeveynle bit-bit aynı koşum beklenmez). Foreground duman (CR s10 --hizli; kosum.py, kuyruksuz): typiclust 0.865 (20261005-235346_duman_typiclust_cr_s10), kcenter 0.815 (20261005-235454_duman_kcenter_cr_s10), rc 0, test_ anahtarı yok, grad_ckpt 1, VRAM ≤ 2117 MB. rakip_kos.py --yalniz-secim kmeans/rastgele s10 × 4 veri = tur2a/tur1-v3 secim.json BİREBİR.",
+  "_referans_s10_19": {
+    "kmeans_sst2": {
+      "ort": 0.8856,
+      "min": 0.8704,
+      "egitim_maks": 28.38
+    },
+    "kmeans_cr": {
+      "ort": 0.8976,
+      "min": 0.8698,
+      "egitim_maks": 31.06
+    },
+    "kmeans_trec": {
+      "ort": 0.8129,
+      "min": 0.7873,
+      "egitim_maks": 56.41
+    },
+    "kmeans_agnews": {
+      "ort": 0.8614,
+      "min": 0.843,
+      "egitim_maks": 187.2
+    },
+    "rastgele_taze_sst2": {
+      "ort": 0.8891,
+      "min": 0.8509,
+      "egitim_maks": 32.17
+    },
+    "rastgele_taze_cr": {
+      "ort": 0.897,
+      "min": 0.8669,
+      "egitim_maks": 43.26
+    },
+    "rastgele_taze_trec": {
+      "ort": 0.781,
+      "min": 0.7071,
+      "egitim_maks": 63.59
+    },
+    "rastgele_taze_agnews": {
+      "ort": 0.8217,
+      "min": 0.755,
+      "egitim_maks": 206.57
+    }
+  },
+  "metrik": "val_accuracy",
+  "yon": "max",
+  "_aciklama": "ÖN-KAYIT (K4b tur 6, kuyruk tur6: H17 typiclust + H18 kcenter; duman 2 + ön-uçuş 4 + tam 80 = 86). Kartlar hipotezler/H17.md, H18.md mtime'ından SONRA, hiçbir tur6 koşumundan ÖNCE yazıldı. YALNIZ VAL; test açılmaz. Komut kmeans s10–19 (tur2a) ile aynı (--n 8 --grad-ckpt), değişen yalnız --secim.",
+  "_tek_kosum": {
+    "duman_typiclust_cr": {
+      "alt": 0.0,
+      "ust": 1.0
+    },
+    "typiclust_sst2": {
+      "alt": 0.8009,
+      "ust": 0.9417
+    },
+    "typiclust_cr": {
+      "alt": 0.8169,
+      "ust": 0.962
+    },
+    "onucus_typiclust_cr": {
+      "alt": 0.8169,
+      "ust": 0.962
+    },
+    "typiclust_trec": {
+      "alt": 0.6179,
+      "ust": 0.8882
+    },
+    "typiclust_agnews": {
+      "alt": 0.705,
+      "ust": 0.906
+    },
+    "onucus_typiclust_agnews": {
+      "alt": 0.705,
+      "ust": 0.906
+    },
+    "duman_kcenter_cr": {
+      "alt": 0.0,
+      "ust": 1.0
+    },
+    "kcenter_sst2": {
+      "alt": 0.7009,
+      "ust": 0.9417
+    },
+    "kcenter_cr": {
+      "alt": 0.7169,
+      "ust": 0.962
+    },
+    "onucus_kcenter_cr": {
+      "alt": 0.7169,
+      "ust": 0.962
+    },
+    "kcenter_trec": {
+      "alt": 0.5571,
+      "ust": 0.8882
+    },
+    "kcenter_agnews": {
+      "alt": 0.605,
+      "ust": 0.906
+    },
+    "onucus_kcenter_agnews": {
+      "alt": 0.605,
+      "ust": 0.906
+    }
+  },
+  "_alan": {
+    "duman_typiclust_cr": {
+      "tani.strateji": "typiclust",
+      "hizli": 1,
+      "grad_ckpt": 1,
+      "n_egitim": 16
+    },
+    "typiclust_sst2": {
+      "tani.strateji": "typiclust",
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 16,
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "egitim_sure_sn": [
+        1,
+        56.76
+      ]
+    },
+    "typiclust_cr": {
+      "tani.strateji": "typiclust",
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 16,
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "egitim_sure_sn": [
+        1,
+        62.12
+      ]
+    },
+    "onucus_typiclust_cr": {
+      "tani.strateji": "typiclust",
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 16,
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "egitim_sure_sn": [
+        1,
+        62.12
+      ]
+    },
+    "typiclust_trec": {
+      "tani.strateji": "typiclust",
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 48,
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "egitim_sure_sn": [
+        1,
+        112.82
+      ]
+    },
+    "typiclust_agnews": {
+      "tani.strateji": "typiclust",
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 32,
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "egitim_sure_sn": [
+        1,
+        374.4
+      ]
+    },
+    "onucus_typiclust_agnews": {
+      "tani.strateji": "typiclust",
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 32,
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "egitim_sure_sn": [
+        1,
+        374.4
+      ]
+    },
+    "duman_kcenter_cr": {
+      "tani.strateji": "kcenter",
+      "hizli": 1,
+      "grad_ckpt": 1,
+      "n_egitim": 16
+    },
+    "kcenter_sst2": {
+      "tani.strateji": "kcenter",
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 16,
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "egitim_sure_sn": [
+        1,
+        70.95
+      ]
+    },
+    "kcenter_cr": {
+      "tani.strateji": "kcenter",
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 16,
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "egitim_sure_sn": [
+        1,
+        77.65
+      ]
+    },
+    "onucus_kcenter_cr": {
+      "tani.strateji": "kcenter",
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 16,
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "egitim_sure_sn": [
+        1,
+        77.65
+      ]
+    },
+    "kcenter_trec": {
+      "tani.strateji": "kcenter",
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 48,
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "egitim_sure_sn": [
+        1,
+        141.02
+      ]
+    },
+    "kcenter_agnews": {
+      "tani.strateji": "kcenter",
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 32,
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "egitim_sure_sn": [
+        1,
+        468.0
+      ]
+    },
+    "onucus_kcenter_agnews": {
+      "tani.strateji": "kcenter",
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 32,
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "egitim_sure_sn": [
+        1,
+        468.0
+      ]
+    }
+  },
+  "asama": {
+    "1": {
+      "aciklama": "DUMAN --hizli CR s10 × 2 kol",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 2
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.0,
+          "ust": 1.0,
+          "kaynak": "metrik tanımı [0,1]"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "hizli",
+          "alt": 1,
+          "ust": 1
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "grad_ckpt",
+          "alt": 1,
+          "ust": 1
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "max_vram_mb",
+          "alt": 100,
+          "ust": 4096
+        }
+      ]
+    },
+    "2": {
+      "aciklama": "ÖN-UÇUŞ onucus_{typiclust,kcenter}_{cr,agnews} s10 = 4 (tek-koşum sızıntı yakalayıcı + alt sınır; AG süre ölçümü)",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "kollar_farkli"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 4
+        },
+        {
+          "tur": "aralik",
+          "varyant": "onucus_typiclust_cr",
+          "alt": 0.8169,
+          "ust": 0.962,
+          "kaynak": "alt: H17 Bütçe: tek koşum ≥ min(K0, kmeans, tipik8 s10–19 min) − 5 puan; ust: tek-koşum sızıntı tavanı maks 0.9320 (kmeans_cr s5) + 3 puan (n=1: ortalama = tek koşum)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "onucus_typiclust_agnews",
+          "alt": 0.705,
+          "ust": 0.906,
+          "kaynak": "alt: H17 Bütçe: tek koşum ≥ min(K0, kmeans, tipik8 s10–19 min) − 5 puan; ust: tek-koşum sızıntı tavanı maks 0.8760 (kmeans_agnews s14) + 3 puan (n=1: ortalama = tek koşum)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "onucus_kcenter_cr",
+          "alt": 0.7169,
+          "ust": 0.962,
+          "kaynak": "alt: H18 Bütçe: tek koşum ≥ max(çoğunluk oranı, K0 s10–19 min − 15 puan) (k-center beklenen zararı −6/−8, 2× pay); ust: tek-koşum sızıntı tavanı maks 0.9320 (kmeans_cr s5) + 3 puan (n=1: ortalama = tek koşum)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "onucus_kcenter_agnews",
+          "alt": 0.605,
+          "ust": 0.906,
+          "kaynak": "alt: H18 Bütçe: tek koşum ≥ max(çoğunluk oranı, K0 s10–19 min − 15 puan) (k-center beklenen zararı −6/−8, 2× pay); ust: tek-koşum sızıntı tavanı maks 0.8760 (kmeans_agnews s14) + 3 puan (n=1: ortalama = tek koşum)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "grad_ckpt",
+          "alt": 1,
+          "ust": 1
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "max_vram_mb",
+          "alt": 100,
+          "ust": 4096
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "hizli",
+          "alt": 0,
+          "ust": 0
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "n_shot",
+          "alt": 8,
+          "ust": 8
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "n_egitim",
+          "alt": 16,
+          "ust": 48
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "secim_sure_sn",
+          "alt": 0,
+          "ust": 120,
+          "kaynak": "H17/H18 Bütçe"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 1,
+          "ust": 468.0,
+          "kaynak": "H18 Bütçe: 2.5 × kmeans s10–19 eğitim maks (AG 187.2 s); veri başına sınır '_alan'da"
+        }
+      ]
+    },
+    "3": {
+      "aciklama": "TAM {typiclust,kcenter}_{sst2,cr,trec,agnews} s10–19 = 80",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "kollar_farkli"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 80
+        },
+        {
+          "tur": "aralik",
+          "varyant": "typiclust_sst2",
+          "alt": 0.8556,
+          "ust": 0.9156,
+          "kaynak": "alt: H17 Bütçe: ort ≥ min(K0, kmeans, tipik8 ort) − 3 puan (tipik8 TREC çöküşünü kapsar); ust: H17 görülmemiş: min(kmeans ort + 3 (Y_v > +3); CR 0.909 / AG 0.880 kullanıcı onaylı; TREC R20 0.7838 + 4)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "typiclust_cr",
+          "alt": 0.8647,
+          "ust": 0.909,
+          "kaynak": "alt: H17 Bütçe: ort ≥ min(K0, kmeans, tipik8 ort) − 3 puan (tipik8 TREC çöküşünü kapsar); ust: H17 görülmemiş: min(kmeans ort + 3 (Y_v > +3); CR 0.909 / AG 0.880 kullanıcı onaylı; TREC R20 0.7838 + 4)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "typiclust_trec",
+          "alt": 0.679,
+          "ust": 0.8238,
+          "kaynak": "alt: H17 Bütçe: ort ≥ min(K0, kmeans, tipik8 ort) − 3 puan (tipik8 TREC çöküşünü kapsar); ust: H17 görülmemiş: min(kmeans ort + 3 (Y_v > +3); CR 0.909 / AG 0.880 kullanıcı onaylı; TREC R20 0.7838 + 4)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "typiclust_agnews",
+          "alt": 0.7917,
+          "ust": 0.88,
+          "kaynak": "alt: H17 Bütçe: ort ≥ min(K0, kmeans, tipik8 ort) − 3 puan (tipik8 TREC çöküşünü kapsar); ust: H17 görülmemiş: min(kmeans ort + 3 (Y_v > +3); CR 0.909 / AG 0.880 kullanıcı onaylı; TREC R20 0.7838 + 4)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "kcenter_sst2",
+          "alt": 0.7691,
+          "ust": 0.9258,
+          "kaynak": "alt: H18 Bütçe: ort ≥ K0 ort − 12 puan; ust: H18 görülmemiş: min(K0 ort + 4 (K_v > +4); CR 0.909 / AG 0.880 kullanıcı onaylı; SST-2 R20 0.8858 + 4)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "kcenter_cr",
+          "alt": 0.777,
+          "ust": 0.909,
+          "kaynak": "alt: H18 Bütçe: ort ≥ K0 ort − 12 puan; ust: H18 görülmemiş: min(K0 ort + 4 (K_v > +4); CR 0.909 / AG 0.880 kullanıcı onaylı; SST-2 R20 0.8858 + 4)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "kcenter_trec",
+          "alt": 0.661,
+          "ust": 0.821,
+          "kaynak": "alt: H18 Bütçe: ort ≥ K0 ort − 12 puan; ust: H18 görülmemiş: min(K0 ort + 4 (K_v > +4); CR 0.909 / AG 0.880 kullanıcı onaylı; SST-2 R20 0.8858 + 4)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "kcenter_agnews",
+          "alt": 0.7017,
+          "ust": 0.8617,
+          "kaynak": "alt: H18 Bütçe: ort ≥ K0 ort − 12 puan; ust: H18 görülmemiş: min(K0 ort + 4 (K_v > +4); CR 0.909 / AG 0.880 kullanıcı onaylı; SST-2 R20 0.8858 + 4)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "grad_ckpt",
+          "alt": 1,
+          "ust": 1
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "max_vram_mb",
+          "alt": 100,
+          "ust": 4096
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "hizli",
+          "alt": 0,
+          "ust": 0
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "n_shot",
+          "alt": 8,
+          "ust": 8
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "n_egitim",
+          "alt": 16,
+          "ust": 48
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "secim_sure_sn",
+          "alt": 0,
+          "ust": 120,
+          "kaynak": "H17/H18 Bütçe"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 1,
+          "ust": 468.0,
+          "kaynak": "H18 Bütçe: 2.5 × kmeans s10–19 eğitim maks (AG 187.2 s); veri başına sınır '_alan'da"
+        }
+      ]
+    }
+  }
+}

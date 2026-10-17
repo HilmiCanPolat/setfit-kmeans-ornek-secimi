@@ -1,0 +1,166 @@
+{
+ "aciklama": "H13b/tur4f: rakip_kos.SECIMLER (--body-lr eklendikten sonra) ile CPU'da yeniden üretilen secimler == tur4b minilm_<kol>_<v> aşama-3 secim.json havuz_idx",
+ "sonuc": "40/40",
+ "ayrinti": {
+  "minilm_lr_rastgele_sst2/s10": {
+   "esit": true,
+   "ref": "20261004-221705_minilm_rastgele_sst2_s10"
+  },
+  "minilm_lr_rastgele_sst2/s11": {
+   "esit": true,
+   "ref": "20261004-221758_minilm_rastgele_sst2_s11"
+  },
+  "minilm_lr_rastgele_sst2/s12": {
+   "esit": true,
+   "ref": "20261004-221850_minilm_rastgele_sst2_s12"
+  },
+  "minilm_lr_rastgele_sst2/s13": {
+   "esit": true,
+   "ref": "20261004-221943_minilm_rastgele_sst2_s13"
+  },
+  "minilm_lr_rastgele_sst2/s14": {
+   "esit": true,
+   "ref": "20261004-222035_minilm_rastgele_sst2_s14"
+  },
+  "minilm_lr_rastgele_sst2/s15": {
+   "esit": true,
+   "ref": "20261004-222127_minilm_rastgele_sst2_s15"
+  },
+  "minilm_lr_rastgele_sst2/s16": {
+   "esit": true,
+   "ref": "20261004-222219_minilm_rastgele_sst2_s16"
+  },
+  "minilm_lr_rastgele_sst2/s17": {
+   "esit": true,
+   "ref": "20261004-222311_minilm_rastgele_sst2_s17"
+  },
+  "minilm_lr_rastgele_sst2/s18": {
+   "esit": true,
+   "ref": "20261004-222404_minilm_rastgele_sst2_s18"
+  },
+  "minilm_lr_rastgele_sst2/s19": {
+   "esit": true,
+   "ref": "20261004-222456_minilm_rastgele_sst2_s19"
+  },
+  "minilm_lr_kmeans_sst2/s10": {
+   "esit": true,
+   "ref": "20261004-221731_minilm_kmeans_sst2_s10"
+  },
+  "minilm_lr_kmeans_sst2/s11": {
+   "esit": true,
+   "ref": "20261004-221824_minilm_kmeans_sst2_s11"
+  },
+  "minilm_lr_kmeans_sst2/s12": {
+   "esit": true,
+   "ref": "20261004-221917_minilm_kmeans_sst2_s12"
+  },
+  "minilm_lr_kmeans_sst2/s13": {
+   "esit": true,
+   "ref": "20261004-222009_minilm_kmeans_sst2_s13"
+  },
+  "minilm_lr_kmeans_sst2/s14": {
+   "esit": true,
+   "ref": "20261004-222101_minilm_kmeans_sst2_s14"
+  },
+  "minilm_lr_kmeans_sst2/s15": {
+   "esit": true,
+   "ref": "20261004-222153_minilm_kmeans_sst2_s15"
+  },
+  "minilm_lr_kmeans_sst2/s16": {
+   "esit": true,
+   "ref": "20261004-222245_minilm_kmeans_sst2_s16"
+  },
+  "minilm_lr_kmeans_sst2/s17": {
+   "esit": true,
+   "ref": "20261004-222337_minilm_kmeans_sst2_s17"
+  },
+  "minilm_lr_kmeans_sst2/s18": {
+   "esit": true,
+   "ref": "20261004-222430_minilm_kmeans_sst2_s18"
+  },
+  "minilm_lr_kmeans_sst2/s19": {
+   "esit": true,
+   "ref": "20261004-222522_minilm_kmeans_sst2_s19"
+  },
+  "minilm_lr_rastgele_cr/s10": {
+   "esit": true,
+   "ref": "20261004-222548_minilm_rastgele_cr_s10"
+  },
+  "minilm_lr_rastgele_cr/s11": {
+   "esit": true,
+   "ref": "20261004-222636_minilm_rastgele_cr_s11"
+  },
+  "minilm_lr_rastgele_cr/s12": {
+   "esit": true,
+   "ref": "20261004-222726_minilm_rastgele_cr_s12"
+  },
+  "minilm_lr_rastgele_cr/s13": {
+   "esit": true,
+   "ref": "20261004-222815_minilm_rastgele_cr_s13"
+  },
+  "minilm_lr_rastgele_cr/s14": {
+   "esit": true,
+   "ref": "20261004-222906_minilm_rastgele_cr_s14"
+  },
+  "minilm_lr_rastgele_cr/s15": {
+   "esit": true,
+   "ref": "20261004-222954_minilm_rastgele_cr_s15"
+  },
+  "minilm_lr_rastgele_cr/s16": {
+   "esit": true,
+   "ref": "20261004-223045_minilm_rastgele_cr_s16"
+  },
+  "minilm_lr_rastgele_cr/s17": {
+   "esit": true,
+   "ref": "20261004-223134_minilm_rastgele_cr_s17"
+  },
+  "minilm_lr_rastgele_cr/s18": {
+   "esit": true,
+   "ref": "20261004-223225_minilm_rastgele_cr_s18"
+  },
+  "minilm_lr_rastgele_cr/s19": {
+   "esit": true,
+   "ref": "20261004-223315_minilm_rastgele_cr_s19"
+  },
+  "minilm_lr_kmeans_cr/s10": {
+   "esit": true,
+   "ref": "20261004-222612_minilm_kmeans_cr_s10"
+  },
+  "minilm_lr_kmeans_cr/s11": {
+   "esit": true,
+   "ref": "20261004-222701_minilm_kmeans_cr_s11"
+  },
+  "minilm_lr_kmeans_cr/s12": {
+   "esit": true,
+   "ref": "20261004-222751_minilm_kmeans_cr_s12"
+  },
+  "minilm_lr_kmeans_cr/s13": {
+   "esit": true,
+   "ref": "20261004-222841_minilm_kmeans_cr_s13"
+  },
+  "minilm_lr_kmeans_cr/s14": {
+   "esit": true,
+   "ref": "20261004-222930_minilm_kmeans_cr_s14"
+  },
+  "minilm_lr_kmeans_cr/s15": {
+   "esit": true,
+   "ref": "20261004-223021_minilm_kmeans_cr_s15"
+  },
+  "minilm_lr_kmeans_cr/s16": {
+   "esit": true,
+   "ref": "20261004-223110_minilm_kmeans_cr_s16"
+  },
+  "minilm_lr_kmeans_cr/s17": {
+   "esit": true,
+   "ref": "20261004-223200_minilm_kmeans_cr_s17"
+  },
+  "minilm_lr_kmeans_cr/s18": {
+   "esit": true,
+   "ref": "20261004-223250_minilm_kmeans_cr_s18"
+  },
+  "minilm_lr_kmeans_cr/s19": {
+   "esit": true,
+   "ref": "20261004-223339_minilm_kmeans_cr_s19"
+  }
+ }
+}

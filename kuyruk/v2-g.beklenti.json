@@ -1,0 +1,1027 @@
+{
+  "metrik": "val_accuracy",
+  "yon": "max",
+  "_aciklama": "ÖN-KAYIT (v2-g: H21 tam koşum; 7 hücre × {baseline, kmeans} × s0–9 + 2 teyit = 142). Kart hipotezler/H21.md mtime'ından SONRA, hiçbir v2-gd/v2-g koşumundan ÖNCE yazıldı (2026-10-13). Aşama 2 (s0, 14) otomatik kapı; aşama 3 (s1–9 + teyit, 128) kapısı ELLE (son aşama). Ön koşul: v2-gd kapısı (kural 0a) GEÇTİ + bütçe teyidi; v2-gd'de düşen hücre varsa bu kuyruk BAŞLATILMAZ, --disla ile yeni ad yazılır. Dışlanan: yok.",
+  "_kart": "hipotezler/H21.md (2026-10-07 ön-kayıt; üst kısım değiştirilmedi). Kullanıcı kararı 2026-10-12 23:00: H21 TEST ayrı açılış-2'de (bu kuyruklar yalnız val okur; test kilitli dosyalara yazılır, açılış-2'ye kadar OKUNMAZ).",
+  "_donanim": "yerel GTX 1650 4 GB (banking77 dahil; H21 karşılaştırması gövde içi eşli, H19 MPNet yalnız betimsel referans)",
+  "_secim_notu": "Kural 0c: havuz_idx = H19 aynı kol + aynı seed. emotion/dbpedia14/ttc4900 (rastgele+kmeans) ve banking77 rastgele yerelde H19 ile 70/70 BİREBİR yeniden üretildi; banking77 kmeans 0/10 (∩ 587–606/616; kaggle/README.md: 2 üyeli kümelerde platforma bağlı eşitlik bozma) → banking77 satırları --secim-kaynak <H19 secim.json> ile H19 havuz_idx'ini kullanır (seçim yine hesaplanır, secim.json'a 'havuz_idx_yerel' olarak yazılır). Denetim: varyantlar/_ortak/denetim/secim_denetimi_h21.json + varyantlar/h21/denetim_h21.py (d).",
+  "_dersler": "(1) Ortalama tavanları yalnız aşama 3 ortalamasına; tek koşum ayrı kapıda (varyantlar/h21/denetim_h21.py: '_tek_kosum' alt = çoğunluk + 0.05 [kart 0a], üst = KIRMIZI → DUR; ∩val = ∩test = ∅; havuz_idx = H19; '_alan'). (2) 'farkli_seedler_farkli' KONMADI (v1 tur2b yanlış alarmı). (3) Canlı kesicide alt_sinir YOK (v1 tur4f ders 5; v2-teyit-yerel rc=95). (4) 'sure_orani' KONMADI: tek referans varyant 7 hücrenin farklı adım sayılarını karşılaştıramaz; süre sınırı hücre başına '_alan' egitim_sure_sn (2 × duman projeksiyonu). (5) Kapı yalnız config.kuyruk == v2-g koşumlarını okur; kesilirse v2-g-v2 + scripts/kapi_birlesik.py --yetim-disla.",
+  "_tek_kosum": {
+    "bge_baseline_banking77": {
+      "alt": 0.069,
+      "ust": 0.9057
+    },
+    "bge_kmeans_banking77": {
+      "alt": 0.069,
+      "ust": 0.9057
+    },
+    "bge_baseline_emotion": {
+      "alt": 0.402,
+      "ust": 0.926
+    },
+    "bge_kmeans_emotion": {
+      "alt": 0.402,
+      "ust": 0.926
+    },
+    "bge_baseline_dbpedia14": {
+      "alt": 0.122,
+      "ust": 0.99
+    },
+    "bge_kmeans_dbpedia14": {
+      "alt": 0.122,
+      "ust": 0.99
+    },
+    "e5_baseline_banking77": {
+      "alt": 0.069,
+      "ust": 0.9057
+    },
+    "e5_kmeans_banking77": {
+      "alt": 0.069,
+      "ust": 0.9057
+    },
+    "e5_baseline_emotion": {
+      "alt": 0.402,
+      "ust": 0.926
+    },
+    "e5_kmeans_emotion": {
+      "alt": 0.402,
+      "ust": 0.926
+    },
+    "e5_baseline_dbpedia14": {
+      "alt": 0.122,
+      "ust": 0.99
+    },
+    "e5_kmeans_dbpedia14": {
+      "alt": 0.122,
+      "ust": 0.99
+    },
+    "mminilm_baseline_ttc4900": {
+      "alt": 0.2015,
+      "ust": 0.97
+    },
+    "mminilm_kmeans_ttc4900": {
+      "alt": 0.2015,
+      "ust": 0.97
+    },
+    "e5_kmeans_emotion-test": {
+      "alt": 0.402,
+      "ust": 0.926
+    },
+    "mminilm_baseline_ttc4900-test": {
+      "alt": 0.2015,
+      "ust": 0.97
+    }
+  },
+  "_alan": {
+    "bge_baseline_banking77": {
+      "govde": "bge_small",
+      "govde_rev": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+      "onek": null,
+      "havuzlama": "cls",
+      "normalize": 1,
+      "max_seq_length": 256,
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 616,
+      "govde_adim": 1540,
+      "num_iterations": 20,
+      "body_lr": 2e-05,
+      "secim": "rastgele",
+      "param_sayisi": [
+        33000000.0,
+        33700000.0
+      ],
+      "egitim_sure_sn": [
+        1,
+        736.4
+      ],
+      "secim_sure_sn": [
+        0,
+        120
+      ]
+    },
+    "bge_kmeans_banking77": {
+      "govde": "bge_small",
+      "govde_rev": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+      "onek": null,
+      "havuzlama": "cls",
+      "normalize": 1,
+      "max_seq_length": 256,
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 616,
+      "govde_adim": 1540,
+      "num_iterations": 20,
+      "body_lr": 2e-05,
+      "secim": "kmeans",
+      "param_sayisi": [
+        33000000.0,
+        33700000.0
+      ],
+      "egitim_sure_sn": [
+        1,
+        758.5
+      ],
+      "secim_sure_sn": [
+        0,
+        120
+      ]
+    },
+    "bge_baseline_emotion": {
+      "govde": "bge_small",
+      "govde_rev": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+      "onek": null,
+      "havuzlama": "cls",
+      "normalize": 1,
+      "max_seq_length": 256,
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 48,
+      "govde_adim": 120,
+      "num_iterations": 20,
+      "body_lr": 2e-05,
+      "secim": "rastgele",
+      "param_sayisi": [
+        33000000.0,
+        33700000.0
+      ],
+      "egitim_sure_sn": [
+        1,
+        70.8
+      ],
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "secim_kaynak": null
+    },
+    "bge_kmeans_emotion": {
+      "govde": "bge_small",
+      "govde_rev": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+      "onek": null,
+      "havuzlama": "cls",
+      "normalize": 1,
+      "max_seq_length": 256,
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 48,
+      "govde_adim": 120,
+      "num_iterations": 20,
+      "body_lr": 2e-05,
+      "secim": "kmeans",
+      "param_sayisi": [
+        33000000.0,
+        33700000.0
+      ],
+      "egitim_sure_sn": [
+        1,
+        72.9
+      ],
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "secim_kaynak": null
+    },
+    "bge_baseline_dbpedia14": {
+      "govde": "bge_small",
+      "govde_rev": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+      "onek": null,
+      "havuzlama": "cls",
+      "normalize": 1,
+      "max_seq_length": 256,
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 112,
+      "govde_adim": 280,
+      "num_iterations": 20,
+      "body_lr": 2e-05,
+      "secim": "rastgele",
+      "param_sayisi": [
+        33000000.0,
+        33700000.0
+      ],
+      "egitim_sure_sn": [
+        1,
+        319.6
+      ],
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "secim_kaynak": null
+    },
+    "bge_kmeans_dbpedia14": {
+      "govde": "bge_small",
+      "govde_rev": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+      "onek": null,
+      "havuzlama": "cls",
+      "normalize": 1,
+      "max_seq_length": 256,
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 112,
+      "govde_adim": 280,
+      "num_iterations": 20,
+      "body_lr": 2e-05,
+      "secim": "kmeans",
+      "param_sayisi": [
+        33000000.0,
+        33700000.0
+      ],
+      "egitim_sure_sn": [
+        1,
+        329.2
+      ],
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "secim_kaynak": null
+    },
+    "e5_baseline_banking77": {
+      "govde": "e5_small",
+      "govde_rev": "ffb93f3bd4047442299a41ebb6fa998a38507c52",
+      "onek": "query: ",
+      "havuzlama": "mean",
+      "normalize": 1,
+      "max_seq_length": 256,
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 616,
+      "govde_adim": 1540,
+      "num_iterations": 20,
+      "body_lr": 2e-05,
+      "secim": "rastgele",
+      "param_sayisi": [
+        33000000.0,
+        33700000.0
+      ],
+      "egitim_sure_sn": [
+        1,
+        782.2
+      ],
+      "secim_sure_sn": [
+        0,
+        120
+      ]
+    },
+    "e5_kmeans_banking77": {
+      "govde": "e5_small",
+      "govde_rev": "ffb93f3bd4047442299a41ebb6fa998a38507c52",
+      "onek": "query: ",
+      "havuzlama": "mean",
+      "normalize": 1,
+      "max_seq_length": 256,
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 616,
+      "govde_adim": 1540,
+      "num_iterations": 20,
+      "body_lr": 2e-05,
+      "secim": "kmeans",
+      "param_sayisi": [
+        33000000.0,
+        33700000.0
+      ],
+      "egitim_sure_sn": [
+        1,
+        805.7
+      ],
+      "secim_sure_sn": [
+        0,
+        120
+      ]
+    },
+    "e5_baseline_emotion": {
+      "govde": "e5_small",
+      "govde_rev": "ffb93f3bd4047442299a41ebb6fa998a38507c52",
+      "onek": "query: ",
+      "havuzlama": "mean",
+      "normalize": 1,
+      "max_seq_length": 256,
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 48,
+      "govde_adim": 120,
+      "num_iterations": 20,
+      "body_lr": 2e-05,
+      "secim": "rastgele",
+      "param_sayisi": [
+        33000000.0,
+        33700000.0
+      ],
+      "egitim_sure_sn": [
+        1,
+        69.0
+      ],
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "secim_kaynak": null
+    },
+    "e5_kmeans_emotion": {
+      "govde": "e5_small",
+      "govde_rev": "ffb93f3bd4047442299a41ebb6fa998a38507c52",
+      "onek": "query: ",
+      "havuzlama": "mean",
+      "normalize": 1,
+      "max_seq_length": 256,
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 48,
+      "govde_adim": 120,
+      "num_iterations": 20,
+      "body_lr": 2e-05,
+      "secim": "kmeans",
+      "param_sayisi": [
+        33000000.0,
+        33700000.0
+      ],
+      "egitim_sure_sn": [
+        1,
+        71.1
+      ],
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "secim_kaynak": null
+    },
+    "e5_baseline_dbpedia14": {
+      "govde": "e5_small",
+      "govde_rev": "ffb93f3bd4047442299a41ebb6fa998a38507c52",
+      "onek": "query: ",
+      "havuzlama": "mean",
+      "normalize": 1,
+      "max_seq_length": 256,
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 112,
+      "govde_adim": 280,
+      "num_iterations": 20,
+      "body_lr": 2e-05,
+      "secim": "rastgele",
+      "param_sayisi": [
+        33000000.0,
+        33700000.0
+      ],
+      "egitim_sure_sn": [
+        1,
+        329.4
+      ],
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "secim_kaynak": null
+    },
+    "e5_kmeans_dbpedia14": {
+      "govde": "e5_small",
+      "govde_rev": "ffb93f3bd4047442299a41ebb6fa998a38507c52",
+      "onek": "query: ",
+      "havuzlama": "mean",
+      "normalize": 1,
+      "max_seq_length": 256,
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 112,
+      "govde_adim": 280,
+      "num_iterations": 20,
+      "body_lr": 2e-05,
+      "secim": "kmeans",
+      "param_sayisi": [
+        33000000.0,
+        33700000.0
+      ],
+      "egitim_sure_sn": [
+        1,
+        339.3
+      ],
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "secim_kaynak": null
+    },
+    "mminilm_baseline_ttc4900": {
+      "govde": "mminilm12",
+      "govde_rev": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+      "onek": null,
+      "havuzlama": "mean",
+      "normalize": 0,
+      "max_seq_length": 128,
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 56,
+      "govde_adim": 140,
+      "num_iterations": 20,
+      "body_lr": 2e-05,
+      "secim": "rastgele",
+      "param_sayisi": [
+        117000000.0,
+        118300000.0
+      ],
+      "egitim_sure_sn": [
+        1,
+        207.8
+      ],
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "secim_kaynak": null
+    },
+    "mminilm_kmeans_ttc4900": {
+      "govde": "mminilm12",
+      "govde_rev": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+      "onek": null,
+      "havuzlama": "mean",
+      "normalize": 0,
+      "max_seq_length": 128,
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 56,
+      "govde_adim": 140,
+      "num_iterations": 20,
+      "body_lr": 2e-05,
+      "secim": "kmeans",
+      "param_sayisi": [
+        117000000.0,
+        118300000.0
+      ],
+      "egitim_sure_sn": [
+        1,
+        214.0
+      ],
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "secim_kaynak": null
+    },
+    "e5_kmeans_emotion-test": {
+      "govde": "e5_small",
+      "govde_rev": "ffb93f3bd4047442299a41ebb6fa998a38507c52",
+      "onek": "query: ",
+      "havuzlama": "mean",
+      "normalize": 1,
+      "max_seq_length": 256,
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 48,
+      "govde_adim": 120,
+      "num_iterations": 20,
+      "body_lr": 2e-05,
+      "secim": "kmeans",
+      "param_sayisi": [
+        33000000.0,
+        33700000.0
+      ],
+      "egitim_sure_sn": [
+        1,
+        71.1
+      ],
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "secim_kaynak": null
+    },
+    "mminilm_baseline_ttc4900-test": {
+      "govde": "mminilm12",
+      "govde_rev": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+      "onek": null,
+      "havuzlama": "mean",
+      "normalize": 0,
+      "max_seq_length": 128,
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 56,
+      "govde_adim": 140,
+      "num_iterations": 20,
+      "body_lr": 2e-05,
+      "secim": "rastgele",
+      "param_sayisi": [
+        117000000.0,
+        118300000.0
+      ],
+      "egitim_sure_sn": [
+        1,
+        207.8
+      ],
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "secim_kaynak": null
+    }
+  },
+  "_teyit": {
+    "e5_kmeans_emotion-test/s5": "e5_kmeans_emotion/s5",
+    "mminilm_baseline_ttc4900-test/s5": "mminilm_baseline_ttc4900/s5"
+  },
+  "_teyit_notu": "A+ determinizm (kart Bütçe 'Determinizm teyidi 2 koşum'): '<asıl>-test' komutu asılla birebir; asıldan SONRA, aynı kuyrukta. Eşitlik (val, F1 bit-bit; preds_val + preds_test_kilitli SHA — içerik okunmaz; havuz_idx) denetim_h21.py (g)'de; 'kollar_farkli' bu yüzden aşama 3'e KONMADI (asıl = teyit beklenir).",
+  "asama": {
+    "2": {
+      "aciklama": "ÖN-UÇUŞ: 7 hücre × {baseline, kmeans} × s0 = 14 (P: çökme yok, sonlu, kollar farklı; E: yön toleranslı)",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "kollar_farkli"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 14
+        },
+        {
+          "tur": "aralik",
+          "varyant": "bge_baseline_banking77",
+          "alt": 0.069,
+          "ust": 0.9057,
+          "kaynak": "tek seed (s0): alt H21 kural 0a (çoğunluk 0.0190 + 0.05); üst v2-plan §3 KIRMIZI 0.9057 → DUR"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "bge_kmeans_banking77",
+          "alt": 0.069,
+          "ust": 0.9057,
+          "kaynak": "tek seed (s0): alt H21 kural 0a (çoğunluk 0.0190 + 0.05); üst v2-plan §3 KIRMIZI 0.9057 → DUR"
+        },
+        {
+          "tur": "yon_vs",
+          "varyant": "bge_kmeans_banking77",
+          "referans": "bge_baseline_banking77",
+          "beklenen": "+",
+          "en_az": -0.0172,
+          "kaynak": "kart beklenen G alt ucu +0.5 puan − tek-seed gürültüsü max(2 × H19 MPNet eşli fark std 0.0111, 0.02)"
+        },
+        {
+          "tur": "tavan",
+          "varyant": "bge_kmeans_banking77",
+          "referans": "bge_baseline_banking77",
+          "en_cok": 0.0822,
+          "kaynak": "kart görülmemiş eşiği G > +6.0 puan + tek-seed gürültüsü max(2 × 0.0111, 0.02) (yalnız s0)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "bge_baseline_emotion",
+          "alt": 0.402,
+          "ust": 0.926,
+          "kaynak": "tek seed (s0): alt H21 kural 0a (çoğunluk 0.3520 + 0.05); üst v2-plan §3 KIRMIZI 0.926 → DUR"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "bge_kmeans_emotion",
+          "alt": 0.402,
+          "ust": 0.926,
+          "kaynak": "tek seed (s0): alt H21 kural 0a (çoğunluk 0.3520 + 0.05); üst v2-plan §3 KIRMIZI 0.926 → DUR"
+        },
+        {
+          "tur": "yon_vs",
+          "varyant": "bge_kmeans_emotion",
+          "referans": "bge_baseline_emotion",
+          "beklenen": "+",
+          "en_az": -0.17,
+          "kaynak": "kart beklenen G alt ucu -2.0 puan − tek-seed gürültüsü max(2 × H19 MPNet eşli fark std 0.075, 0.02)"
+        },
+        {
+          "tur": "tavan",
+          "varyant": "bge_kmeans_emotion",
+          "referans": "bge_baseline_emotion",
+          "en_cok": 0.21,
+          "kaynak": "kart görülmemiş eşiği G > +6.0 puan + tek-seed gürültüsü max(2 × 0.075, 0.02) (yalnız s0)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "bge_baseline_dbpedia14",
+          "alt": 0.122,
+          "ust": 0.99,
+          "kaynak": "tek seed (s0): alt H21 kural 0a (çoğunluk 0.0720 + 0.05); üst v2-plan §3 KIRMIZI 0.99 → DUR"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "bge_kmeans_dbpedia14",
+          "alt": 0.122,
+          "ust": 0.99,
+          "kaynak": "tek seed (s0): alt H21 kural 0a (çoğunluk 0.0720 + 0.05); üst v2-plan §3 KIRMIZI 0.99 → DUR"
+        },
+        {
+          "tur": "yon_vs",
+          "varyant": "bge_kmeans_dbpedia14",
+          "referans": "bge_baseline_dbpedia14",
+          "beklenen": "+",
+          "en_az": -0.02,
+          "kaynak": "kart beklenen G alt ucu +0.0 puan − tek-seed gürültüsü max(2 × H19 MPNet eşli fark std 0.0037, 0.02)"
+        },
+        {
+          "tur": "tavan",
+          "varyant": "bge_kmeans_dbpedia14",
+          "referans": "bge_baseline_dbpedia14",
+          "en_cok": 0.08,
+          "kaynak": "kart görülmemiş eşiği G > +6.0 puan + tek-seed gürültüsü max(2 × 0.0037, 0.02) (yalnız s0)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "e5_baseline_banking77",
+          "alt": 0.069,
+          "ust": 0.9057,
+          "kaynak": "tek seed (s0): alt H21 kural 0a (çoğunluk 0.0190 + 0.05); üst v2-plan §3 KIRMIZI 0.9057 → DUR"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "e5_kmeans_banking77",
+          "alt": 0.069,
+          "ust": 0.9057,
+          "kaynak": "tek seed (s0): alt H21 kural 0a (çoğunluk 0.0190 + 0.05); üst v2-plan §3 KIRMIZI 0.9057 → DUR"
+        },
+        {
+          "tur": "yon_vs",
+          "varyant": "e5_kmeans_banking77",
+          "referans": "e5_baseline_banking77",
+          "beklenen": "+",
+          "en_az": -0.0172,
+          "kaynak": "kart beklenen G alt ucu +0.5 puan − tek-seed gürültüsü max(2 × H19 MPNet eşli fark std 0.0111, 0.02)"
+        },
+        {
+          "tur": "tavan",
+          "varyant": "e5_kmeans_banking77",
+          "referans": "e5_baseline_banking77",
+          "en_cok": 0.0822,
+          "kaynak": "kart görülmemiş eşiği G > +6.0 puan + tek-seed gürültüsü max(2 × 0.0111, 0.02) (yalnız s0)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "e5_baseline_emotion",
+          "alt": 0.402,
+          "ust": 0.926,
+          "kaynak": "tek seed (s0): alt H21 kural 0a (çoğunluk 0.3520 + 0.05); üst v2-plan §3 KIRMIZI 0.926 → DUR"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "e5_kmeans_emotion",
+          "alt": 0.402,
+          "ust": 0.926,
+          "kaynak": "tek seed (s0): alt H21 kural 0a (çoğunluk 0.3520 + 0.05); üst v2-plan §3 KIRMIZI 0.926 → DUR"
+        },
+        {
+          "tur": "yon_vs",
+          "varyant": "e5_kmeans_emotion",
+          "referans": "e5_baseline_emotion",
+          "beklenen": "+",
+          "en_az": -0.17,
+          "kaynak": "kart beklenen G alt ucu -2.0 puan − tek-seed gürültüsü max(2 × H19 MPNet eşli fark std 0.075, 0.02)"
+        },
+        {
+          "tur": "tavan",
+          "varyant": "e5_kmeans_emotion",
+          "referans": "e5_baseline_emotion",
+          "en_cok": 0.21,
+          "kaynak": "kart görülmemiş eşiği G > +6.0 puan + tek-seed gürültüsü max(2 × 0.075, 0.02) (yalnız s0)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "e5_baseline_dbpedia14",
+          "alt": 0.122,
+          "ust": 0.99,
+          "kaynak": "tek seed (s0): alt H21 kural 0a (çoğunluk 0.0720 + 0.05); üst v2-plan §3 KIRMIZI 0.99 → DUR"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "e5_kmeans_dbpedia14",
+          "alt": 0.122,
+          "ust": 0.99,
+          "kaynak": "tek seed (s0): alt H21 kural 0a (çoğunluk 0.0720 + 0.05); üst v2-plan §3 KIRMIZI 0.99 → DUR"
+        },
+        {
+          "tur": "yon_vs",
+          "varyant": "e5_kmeans_dbpedia14",
+          "referans": "e5_baseline_dbpedia14",
+          "beklenen": "+",
+          "en_az": -0.02,
+          "kaynak": "kart beklenen G alt ucu +0.0 puan − tek-seed gürültüsü max(2 × H19 MPNet eşli fark std 0.0037, 0.02)"
+        },
+        {
+          "tur": "tavan",
+          "varyant": "e5_kmeans_dbpedia14",
+          "referans": "e5_baseline_dbpedia14",
+          "en_cok": 0.08,
+          "kaynak": "kart görülmemiş eşiği G > +6.0 puan + tek-seed gürültüsü max(2 × 0.0037, 0.02) (yalnız s0)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "mminilm_baseline_ttc4900",
+          "alt": 0.2015,
+          "ust": 0.97,
+          "kaynak": "tek seed (s0): alt H21 kural 0a (çoğunluk 0.1515 + 0.05); üst v2-plan §3 KIRMIZI 0.97 → DUR"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "mminilm_kmeans_ttc4900",
+          "alt": 0.2015,
+          "ust": 0.97,
+          "kaynak": "tek seed (s0): alt H21 kural 0a (çoğunluk 0.1515 + 0.05); üst v2-plan §3 KIRMIZI 0.97 → DUR"
+        },
+        {
+          "tur": "yon_vs",
+          "varyant": "mminilm_kmeans_ttc4900",
+          "referans": "mminilm_baseline_ttc4900",
+          "beklenen": "+",
+          "en_az": -0.14,
+          "kaynak": "kart beklenen G alt ucu -1.0 puan − tek-seed gürültüsü max(2 × H19 MPNet eşli fark std 0.065, 0.02)"
+        },
+        {
+          "tur": "tavan",
+          "varyant": "mminilm_kmeans_ttc4900",
+          "referans": "mminilm_baseline_ttc4900",
+          "en_cok": 0.19,
+          "kaynak": "kart görülmemiş eşiği G > +6.0 puan + tek-seed gürültüsü max(2 × 0.065, 0.02) (yalnız s0)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "grad_ckpt",
+          "alt": 1,
+          "ust": 1
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "hizli",
+          "alt": 0,
+          "ust": 0
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "n_shot",
+          "alt": 8,
+          "ust": 8
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "num_iterations",
+          "alt": 20,
+          "ust": 20,
+          "kaynak": "H21 kart: H19 ile aynı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "val_tek_sinif_orani",
+          "alt": 0.0,
+          "ust": 0.9,
+          "kaynak": "H21 kart kural 0a (tek sınıfa çöküş > %90)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "secim_sure_sn",
+          "alt": 0,
+          "ust": 120,
+          "kaynak": "v2-plan §3"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "max_vram_mb",
+          "alt": 100,
+          "ust": 4096,
+          "kaynak": "v2-plan §3 genel"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 1,
+          "ust": 805.7,
+          "kaynak": "v2-plan §3: < 2 × duman projeksiyonu (kmeans ×1.03); hücre başına sınır '_alan'da"
+        }
+      ]
+    },
+    "3": {
+      "aciklama": "TAM: s1–9 × 14 kol-hücre = 126 + teyit 2",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 128
+        },
+        {
+          "tur": "aralik",
+          "varyant": "bge_baseline_banking77",
+          "alt": 0.069,
+          "ust": 0.8532,
+          "kaynak": "ortalama (s1–9): alt H21 kart 0a düzeyi; üst = min(H19/H21 mutlak tavan 0.872, H19 MPNet kmeans val ort s0–9 0.8232 + 0.03) — kart 'Literatürde görülmemiş' (İNCELE; kart (c): TTC çok dilli gövdede yüksek seviye beklenir, İNCELE teşhisle çözülür, eşik gevşetilmez)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "bge_kmeans_banking77",
+          "alt": 0.069,
+          "ust": 0.8532,
+          "kaynak": "ortalama (s1–9): alt H21 kart 0a düzeyi; üst = min(H19/H21 mutlak tavan 0.872, H19 MPNet kmeans val ort s0–9 0.8232 + 0.03) — kart 'Literatürde görülmemiş' (İNCELE; kart (c): TTC çok dilli gövdede yüksek seviye beklenir, İNCELE teşhisle çözülür, eşik gevşetilmez)"
+        },
+        {
+          "tur": "tavan",
+          "varyant": "bge_kmeans_banking77",
+          "referans": "bge_baseline_banking77",
+          "en_cok": 0.06,
+          "kaynak": "H21 kart: herhangi bir hücrede G > +6.0 puan → İNCELE (burada s1–9 ortalaması; s0 dahil kesin G tahlilde)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "bge_baseline_emotion",
+          "alt": 0.402,
+          "ust": 0.608,
+          "kaynak": "ortalama (s1–9): alt H21 kart 0a düzeyi; üst = min(H19/H21 mutlak tavan 0.762, H19 MPNet kmeans val ort s0–9 0.578 + 0.03) — kart 'Literatürde görülmemiş' (İNCELE; kart (c): TTC çok dilli gövdede yüksek seviye beklenir, İNCELE teşhisle çözülür, eşik gevşetilmez)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "bge_kmeans_emotion",
+          "alt": 0.402,
+          "ust": 0.608,
+          "kaynak": "ortalama (s1–9): alt H21 kart 0a düzeyi; üst = min(H19/H21 mutlak tavan 0.762, H19 MPNet kmeans val ort s0–9 0.578 + 0.03) — kart 'Literatürde görülmemiş' (İNCELE; kart (c): TTC çok dilli gövdede yüksek seviye beklenir, İNCELE teşhisle çözülür, eşik gevşetilmez)"
+        },
+        {
+          "tur": "tavan",
+          "varyant": "bge_kmeans_emotion",
+          "referans": "bge_baseline_emotion",
+          "en_cok": 0.06,
+          "kaynak": "H21 kart: herhangi bir hücrede G > +6.0 puan → İNCELE (burada s1–9 ortalaması; s0 dahil kesin G tahlilde)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "bge_baseline_dbpedia14",
+          "alt": 0.122,
+          "ust": 0.973,
+          "kaynak": "ortalama (s1–9): alt H21 kart 0a düzeyi; üst = min(H19/H21 mutlak tavan 0.973, H19 MPNet kmeans val ort s0–9 0.9728 + 0.03) — kart 'Literatürde görülmemiş' (İNCELE; kart (c): TTC çok dilli gövdede yüksek seviye beklenir, İNCELE teşhisle çözülür, eşik gevşetilmez)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "bge_kmeans_dbpedia14",
+          "alt": 0.122,
+          "ust": 0.973,
+          "kaynak": "ortalama (s1–9): alt H21 kart 0a düzeyi; üst = min(H19/H21 mutlak tavan 0.973, H19 MPNet kmeans val ort s0–9 0.9728 + 0.03) — kart 'Literatürde görülmemiş' (İNCELE; kart (c): TTC çok dilli gövdede yüksek seviye beklenir, İNCELE teşhisle çözülür, eşik gevşetilmez)"
+        },
+        {
+          "tur": "tavan",
+          "varyant": "bge_kmeans_dbpedia14",
+          "referans": "bge_baseline_dbpedia14",
+          "en_cok": 0.06,
+          "kaynak": "H21 kart: herhangi bir hücrede G > +6.0 puan → İNCELE (burada s1–9 ortalaması; s0 dahil kesin G tahlilde)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "e5_baseline_banking77",
+          "alt": 0.069,
+          "ust": 0.8532,
+          "kaynak": "ortalama (s1–9): alt H21 kart 0a düzeyi; üst = min(H19/H21 mutlak tavan 0.872, H19 MPNet kmeans val ort s0–9 0.8232 + 0.03) — kart 'Literatürde görülmemiş' (İNCELE; kart (c): TTC çok dilli gövdede yüksek seviye beklenir, İNCELE teşhisle çözülür, eşik gevşetilmez)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "e5_kmeans_banking77",
+          "alt": 0.069,
+          "ust": 0.8532,
+          "kaynak": "ortalama (s1–9): alt H21 kart 0a düzeyi; üst = min(H19/H21 mutlak tavan 0.872, H19 MPNet kmeans val ort s0–9 0.8232 + 0.03) — kart 'Literatürde görülmemiş' (İNCELE; kart (c): TTC çok dilli gövdede yüksek seviye beklenir, İNCELE teşhisle çözülür, eşik gevşetilmez)"
+        },
+        {
+          "tur": "tavan",
+          "varyant": "e5_kmeans_banking77",
+          "referans": "e5_baseline_banking77",
+          "en_cok": 0.06,
+          "kaynak": "H21 kart: herhangi bir hücrede G > +6.0 puan → İNCELE (burada s1–9 ortalaması; s0 dahil kesin G tahlilde)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "e5_baseline_emotion",
+          "alt": 0.402,
+          "ust": 0.608,
+          "kaynak": "ortalama (s1–9): alt H21 kart 0a düzeyi; üst = min(H19/H21 mutlak tavan 0.762, H19 MPNet kmeans val ort s0–9 0.578 + 0.03) — kart 'Literatürde görülmemiş' (İNCELE; kart (c): TTC çok dilli gövdede yüksek seviye beklenir, İNCELE teşhisle çözülür, eşik gevşetilmez)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "e5_kmeans_emotion",
+          "alt": 0.402,
+          "ust": 0.608,
+          "kaynak": "ortalama (s1–9): alt H21 kart 0a düzeyi; üst = min(H19/H21 mutlak tavan 0.762, H19 MPNet kmeans val ort s0–9 0.578 + 0.03) — kart 'Literatürde görülmemiş' (İNCELE; kart (c): TTC çok dilli gövdede yüksek seviye beklenir, İNCELE teşhisle çözülür, eşik gevşetilmez)"
+        },
+        {
+          "tur": "tavan",
+          "varyant": "e5_kmeans_emotion",
+          "referans": "e5_baseline_emotion",
+          "en_cok": 0.06,
+          "kaynak": "H21 kart: herhangi bir hücrede G > +6.0 puan → İNCELE (burada s1–9 ortalaması; s0 dahil kesin G tahlilde)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "e5_baseline_dbpedia14",
+          "alt": 0.122,
+          "ust": 0.973,
+          "kaynak": "ortalama (s1–9): alt H21 kart 0a düzeyi; üst = min(H19/H21 mutlak tavan 0.973, H19 MPNet kmeans val ort s0–9 0.9728 + 0.03) — kart 'Literatürde görülmemiş' (İNCELE; kart (c): TTC çok dilli gövdede yüksek seviye beklenir, İNCELE teşhisle çözülür, eşik gevşetilmez)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "e5_kmeans_dbpedia14",
+          "alt": 0.122,
+          "ust": 0.973,
+          "kaynak": "ortalama (s1–9): alt H21 kart 0a düzeyi; üst = min(H19/H21 mutlak tavan 0.973, H19 MPNet kmeans val ort s0–9 0.9728 + 0.03) — kart 'Literatürde görülmemiş' (İNCELE; kart (c): TTC çok dilli gövdede yüksek seviye beklenir, İNCELE teşhisle çözülür, eşik gevşetilmez)"
+        },
+        {
+          "tur": "tavan",
+          "varyant": "e5_kmeans_dbpedia14",
+          "referans": "e5_baseline_dbpedia14",
+          "en_cok": 0.06,
+          "kaynak": "H21 kart: herhangi bir hücrede G > +6.0 puan → İNCELE (burada s1–9 ortalaması; s0 dahil kesin G tahlilde)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "mminilm_baseline_ttc4900",
+          "alt": 0.2015,
+          "ust": 0.6267,
+          "kaynak": "ortalama (s1–9): alt H21 kart 0a düzeyi; üst = min(H19/H21 mutlak tavan 0.934, H19 MPNet kmeans val ort s0–9 0.5967 + 0.03) — kart 'Literatürde görülmemiş' (İNCELE; kart (c): TTC çok dilli gövdede yüksek seviye beklenir, İNCELE teşhisle çözülür, eşik gevşetilmez)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "mminilm_kmeans_ttc4900",
+          "alt": 0.2015,
+          "ust": 0.6267,
+          "kaynak": "ortalama (s1–9): alt H21 kart 0a düzeyi; üst = min(H19/H21 mutlak tavan 0.934, H19 MPNet kmeans val ort s0–9 0.5967 + 0.03) — kart 'Literatürde görülmemiş' (İNCELE; kart (c): TTC çok dilli gövdede yüksek seviye beklenir, İNCELE teşhisle çözülür, eşik gevşetilmez)"
+        },
+        {
+          "tur": "tavan",
+          "varyant": "mminilm_kmeans_ttc4900",
+          "referans": "mminilm_baseline_ttc4900",
+          "en_cok": 0.06,
+          "kaynak": "H21 kart: herhangi bir hücrede G > +6.0 puan → İNCELE (burada s1–9 ortalaması; s0 dahil kesin G tahlilde)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "grad_ckpt",
+          "alt": 1,
+          "ust": 1
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "hizli",
+          "alt": 0,
+          "ust": 0
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "n_shot",
+          "alt": 8,
+          "ust": 8
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "num_iterations",
+          "alt": 20,
+          "ust": 20,
+          "kaynak": "H21 kart: H19 ile aynı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "val_tek_sinif_orani",
+          "alt": 0.0,
+          "ust": 0.9,
+          "kaynak": "H21 kart kural 0a (tek sınıfa çöküş > %90)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "secim_sure_sn",
+          "alt": 0,
+          "ust": 120,
+          "kaynak": "v2-plan §3"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "max_vram_mb",
+          "alt": 100,
+          "ust": 4096,
+          "kaynak": "v2-plan §3 genel"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 1,
+          "ust": 805.7,
+          "kaynak": "v2-plan §3: < 2 × duman projeksiyonu (kmeans ×1.03); hücre başına sınır '_alan'da"
+        }
+      ]
+    }
+  }
+}

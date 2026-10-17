@@ -1,0 +1,42 @@
+{
+  "zaman": "2026-10-03T14:43:37",
+  "makine": "DESKTOP-8JQSS5K",
+  "os": "Windows 10 (AMD64)",
+  "python": "3.11.9",
+  "python_yolu": "~\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+  "gpu": {
+    "nvidia_smi": true,
+    "gpular": [
+      {
+        "ad": "NVIDIA GeForce GTX 1650",
+        "bellek_mb": 4096,
+        "kullanilan_mb": 30,
+        "kullanim_yuzde": 0
+      }
+    ],
+    "surucu": "560.70",
+    "cuda_surucu": null
+  },
+  "torch": {
+    "kurulu": false,
+    "hata": "No module named 'torch'"
+  },
+  "kaynak": {
+    "ram_gb": 7.8,
+    "disk_bos_gb": 31.5
+  },
+  "paketler": {},
+  "araclar": {
+    "git": true,
+    "uv": true,
+    "conda": false,
+    "pip": true,
+    "ssh": true,
+    "nvcc": false,
+    "docker": false
+  },
+  "karar": {
+    "cikis_kodu": 20,
+    "ozet": "torch KURULU DEĞİL — ortam kurulmadan koşum başlatılamaz"
+  }
+}

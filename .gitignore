@@ -1,0 +1,25 @@
+# never commit: environments, run outputs, raw data, caches, weights, locks, credentials
+env/
+.venv/
+runs/
+runs_kaggle/
+runs_arsiv/
+data/*/*.parquet
+**/cache/
+**/onbellek/
+*.npz
+preds_*
+*_kilitli*
+.test_kilidi*
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+__pycache__/
+*.pyc
+kaggle.json
+.env
+*.log
+*.pid
+kaggle/paket*/

@@ -1,0 +1,222 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:   2%|▏         | 4/199 [00:00<00:05, 37.73it/s]Loading weights:   5%|▍         | 9/199 [00:00<00:04, 43.28it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 672.74it/s]
+[gomme-ek] sst2: 68 yeni secim gomuldu -> gomme_kmeans_sst2.npz
+[gomme-ek] cr: 36 yeni secim gomuldu -> gomme_kmeans_cr.npz
+[gomme-ek] trec: 124 yeni secim gomuldu -> gomme_kmeans_trec.npz
+[gomme-ek] agnews: 187 yeni secim gomuldu -> gomme_kmeans_agnews.npz
+[yazildi] <WS>\sonuclar\hata-kirilim-kmeans-s0-19.csv (80 satir)
+
+=== 0. Denge kontrolu (secim.json sinif_basina) ===
+       dengeli      
+           sum count
+veri                
+agnews      20    20
+cr          20    20
+sst2        20    20
+trec        20    20
+acc_kontrol == val_acc: True
+
+=== 1. Seed varyansi ===
+           ort     std     min     max  aralik  medyan
+veri                                                  
+agnews  0.8597  0.0113  0.8370  0.8760  0.0390  0.8605
+cr      0.9036  0.0143  0.8698  0.9320  0.0621  0.9053
+sst2    0.8866  0.0128  0.8601  0.9048  0.0447  0.8882
+trec    0.8120  0.0165  0.7873  0.8433  0.0560  0.8116
+sst2: siralama (seed:acc)  s8:0.8601, s11:0.8704, s5:0.8739, s10:0.8750, s1:0.8761, s18:0.8761, s19:0.8773, s7:0.8784, s15:0.8807, s16:0.8865, s12:0.8899, s2:0.8911, s9:0.8945, s13:0.8956, s17:0.8991, s3:0.9002, s6:0.9002, s0:0.9002, s4:0.9014, s14:0.9048
+  en kotu s8 z=-2.07; digerlerinin ort=0.8880 std=0.0115
+cr: siralama (seed:acc)  s14:0.8698, s18:0.8757, s13:0.8846, s9:0.8964, s19:0.8964, s17:0.8994, s15:0.9024, s0:0.9024, s3:0.9053, s1:0.9053, s6:0.9053, s11:0.9083, s4:0.9083, s12:0.9112, s2:0.9112, s8:0.9112, s16:0.9112, s7:0.9172, s10:0.9172, s5:0.9320
+  en kotu s14 z=-2.37; digerlerinin ort=0.9053 std=0.0122
+trec: siralama (seed:acc)  s17:0.7873, s14:0.7910, s8:0.7910, s0:0.7948, s11:0.7966, s4:0.8004, s5:0.8022, s1:0.8078, s18:0.8097, s10:0.8116, s3:0.8116, s6:0.8116, s19:0.8172, s16:0.8190, s2:0.8190, s13:0.8209, s9:0.8302, s15:0.8321, s12:0.8433, s7:0.8433
+  en kotu s17 z=-1.50; digerlerinin ort=0.8133 std=0.0159
+agnews: siralama (seed:acc)  s3:0.8370, s16:0.8430, s8:0.8450, s1:0.8480, s11:0.8490, s2:0.8540, s19:0.8560, s10:0.8560, s15:0.8570, s5:0.8600, s13:0.8610, s6:0.8620, s9:0.8650, s7:0.8670, s0:0.8690, s18:0.8690, s4:0.8730, s12:0.8730, s17:0.8740, s14:0.8760
+  en kotu s3 z=-2.01; digerlerinin ort=0.8609 std=0.0102
+
+=== 2. Kume ozellikleri vs val_acc: veri ici Spearman rho (p) n=10 ===
+                             sst2            cr          trec        agnews      havuz_n40 ort_rho  isaret+
+uzunluk_ort          -0.06 (0.80)  -0.38 (0.10)  +0.20 (0.39)  -0.08 (0.74)  -0.09 (0.416)   -0.08        1
+uzunluk_std          -0.22 (0.35)  -0.20 (0.39)  -0.25 (0.30)  -0.10 (0.69)  -0.24 (0.035)   -0.19        0
+uzunluk_z            -0.06 (0.80)  -0.38 (0.10)  +0.20 (0.39)  -0.08 (0.74)  -0.09 (0.416)   -0.08        1
+tipiklik_ort         -0.07 (0.78)  -0.16 (0.51)  +0.41 (0.07)  -0.06 (0.79)  +0.03 (0.780)   +0.03        1
+tipiklik_min         -0.08 (0.73)  +0.24 (0.32)  -0.09 (0.72)  +0.00 (1.00)  +0.03 (0.776)   +0.02        2
+marj_ort             +0.16 (0.51)  +0.08 (0.75)  -0.21 (0.38)  +0.04 (0.88)  -0.02 (0.836)   +0.02        3
+n_marj_negatif       -0.43 (0.06)  -0.02 (0.93)  +0.07 (0.77)  -0.32 (0.17)  -0.19 (0.087)   -0.18        1
+yogunluk_ort         -0.05 (0.84)  -0.20 (0.41)  +0.06 (0.82)  -0.19 (0.43)  -0.07 (0.550)   -0.09        1
+yogunluk_min         -0.18 (0.44)  -0.23 (0.32)  +0.42 (0.07)  -0.41 (0.07)  -0.08 (0.496)   -0.10        1
+n_knn_uyumsuz        -0.45 (0.04)  -0.10 (0.68)  -0.18 (0.44)  -0.26 (0.27)  -0.27 (0.017)   -0.25        0
+cesitlilik_ic        +0.12 (0.61)  +0.27 (0.25)  -0.34 (0.14)  -0.03 (0.90)  +0.01 (0.921)   +0.00        2
+kapsama              -0.15 (0.52)  -0.16 (0.49)  +0.17 (0.46)  -0.07 (0.77)  +0.01 (0.936)   -0.05        1
+kapsama_min_sinif    -0.04 (0.87)  -0.23 (0.32)  +0.16 (0.51)  -0.35 (0.13)  -0.11 (0.347)   -0.12        1
+merkez_ayrim         +0.10 (0.68)  +0.15 (0.52)  -0.47 (0.04)  -0.19 (0.42)  -0.14 (0.207)   -0.10        2
+merkez_ayrim_min     +0.10 (0.68)  +0.15 (0.52)  -0.21 (0.38)  -0.06 (0.81)  -0.06 (0.614)   -0.00        2
+merkez_hiza          -0.14 (0.55)  +0.19 (0.43)  +0.32 (0.17)  -0.20 (0.40)  +0.06 (0.600)   +0.04        2
+max_ikili_benzerlik  +0.09 (0.71)  +0.02 (0.93)  -0.53 (0.02)  -0.10 (0.66)  -0.13 (0.266)   -0.13        2
+vekil_ncm_havuz      +0.69 (0.00)  +0.56 (0.01)  -0.18 (0.44)  -0.02 (0.94)  +0.23 (0.042)   +0.26        2
+vekil_lr_havuz       +0.39 (0.09)  +0.52 (0.02)  -0.43 (0.06)  +0.14 (0.56)  +0.14 (0.200)   +0.15        3
+tani_lr_val          +0.22 (0.36)  +0.61 (0.00)  -0.22 (0.35)  -0.08 (0.75)  +0.11 (0.339)   +0.13        2
+
+=== 2b. Ozellik ort (veri bazinda) ===
+veri                  agnews       cr     sst2     trec
+uzunluk_ort          42.1062  17.1156  13.9812   9.2469
+uzunluk_std          11.3635   9.5181   8.2809   3.3090
+uzunluk_z             0.4222  -0.1881  -0.5732  -0.2505
+tipiklik_ort          0.4316   0.6149   0.6916   0.5295
+tipiklik_min          0.2579   0.4467   0.4964   0.1940
+marj_ort              0.2100   0.1920   0.1479   0.0880
+n_marj_negatif        0.7000   0.1500   0.3000   8.6500
+yogunluk_ort          0.4938   0.7135   0.6801   0.5508
+yogunluk_min          0.3601   0.5704   0.5392   0.3815
+n_knn_uyumsuz         0.8500   1.2000   0.3000  10.4000
+cesitlilik_ic         0.8351   0.6392   0.5086   0.7344
+kapsama               0.3152   0.4865   0.4823   0.4162
+kapsama_min_sinif     0.3027   0.4496   0.4762   0.3059
+merkez_ayrim          0.7322   0.4314   0.3173   0.5162
+merkez_ayrim_min      0.6404   0.4314   0.3173   0.3548
+merkez_hiza           0.8326   0.9274   0.9288   0.8864
+max_ikili_benzerlik   0.4914   0.6524   0.7440   0.6376
+vekil_ncm_havuz       0.8120   0.8799   0.8544   0.6177
+vekil_lr_havuz        0.8151   0.8603   0.8482   0.6261
+tani_lr_val           0.8204   0.8629   0.8587   0.6326
+
+=== 3. Sinif bazinda kirilim ===
+-- sst2 sinif dogrulugu (seed'ler arasi) --
+                    ort     std     min     max
+acc_s0_negative  0.8968  0.0393  0.7967  0.9579
+acc_s1_positive  0.8767  0.0457  0.7658  0.9482
+   karisiklik (10 seed toplam, satir=gercek, satir-normalize):
+          negative  positive
+negative     0.897     0.103
+positive     0.123     0.877
+   en buyuk karisikliklar (gercek->tahmin, hata kutlesi payi): positive->negative: 1095 (55.4%); negative->positive: 883 (44.6%)
+-- cr sinif dogrulugu (seed'ler arasi) --
+                    ort     std     min     max
+acc_s0_negative  0.8976  0.0390  0.7724  0.9350
+acc_s1_positive  0.9070  0.0318  0.8326  0.9721
+   karisiklik (10 seed toplam, satir=gercek, satir-normalize):
+          negative  positive
+negative     0.898     0.102
+positive     0.093     0.907
+   en buyuk karisikliklar (gercek->tahmin, hata kutlesi payi): positive->negative: 400 (61.3%); negative->positive: 252 (38.7%)
+-- trec sinif dogrulugu (seed'ler arasi) --
+                ort     std     min     max
+acc_s0_DESC  0.6874  0.0747  0.5739  0.8174
+acc_s1_ENTY  0.7677  0.0663  0.6210  0.8871
+acc_s2_ABBR  0.9312  0.0858  0.7500  1.0000
+acc_s3_HUM   0.8112  0.0392  0.7521  0.8678
+acc_s4_NUM   0.9529  0.0179  0.9070  0.9767
+acc_s5_LOC   0.8957  0.0295  0.8537  0.9634
+   karisiklik (10 seed toplam, satir=gercek, satir-normalize):
+       DESC   ENTY   ABBR    HUM    NUM    LOC
+DESC  0.687  0.108  0.136  0.014  0.047  0.007
+ENTY  0.128  0.768  0.059  0.024  0.011  0.010
+ABBR  0.044  0.025  0.931  0.000  0.000  0.000
+HUM   0.026  0.117  0.004  0.811  0.007  0.036
+NUM   0.016  0.030  0.000  0.001  0.953  0.001
+LOC   0.051  0.050  0.000  0.004  0.000  0.896
+   en buyuk karisikliklar (gercek->tahmin, hata kutlesi payi): ENTY->DESC: 317 (15.7%); DESC->ABBR: 313 (15.5%); HUM->ENTY: 282 (14.0%); DESC->ENTY: 248 (12.3%)
+-- agnews sinif dogrulugu (seed'ler arasi) --
+                    ort     std    min    max
+acc_s0_World     0.8990  0.0185  0.840  0.928
+acc_s1_Sports    0.9448  0.0251  0.856  0.976
+acc_s2_Business  0.8098  0.0339  0.708  0.880
+acc_s3_Sci/Tech  0.7852  0.0467  0.700  0.888
+   karisiklik (10 seed toplam, satir=gercek, satir-normalize):
+          World  Sports  Business  Sci/Tech
+World     0.899   0.037     0.033     0.031
+Sports    0.023   0.945     0.012     0.019
+Business  0.052   0.016     0.810     0.122
+Sci/Tech  0.058   0.012     0.145     0.785
+   en buyuk karisikliklar (gercek->tahmin, hata kutlesi payi): Sci/Tech->Business: 723 (25.8%); Business->Sci/Tech: 612 (21.8%); Sci/Tech->World: 290 (10.3%); Business->World: 260 (9.3%)
+
+=== 4. Kalibrasyon ===
+           ece         guven_ort         guven_dogru         guven_yanlis             auc         val_acc        
+          mean     std      mean     std        mean     std         mean     std    mean     std    mean     std
+veri                                                                                                             
+agnews  0.0316  0.0073    0.8417  0.0112      0.8678  0.0107       0.6819  0.0188  0.9645  0.0036  0.8597  0.0113
+cr      0.0445  0.0105    0.9065  0.0084      0.9186  0.0079       0.7927  0.0247  0.9640  0.0051  0.9036  0.0143
+sst2    0.0288  0.0073    0.8934  0.0082      0.9069  0.0071       0.7872  0.0183  0.9499  0.0086  0.8866  0.0128
+trec    0.0633  0.0127    0.8438  0.0121      0.8761  0.0101       0.7054  0.0238  0.9680  0.0045  0.8120  0.0165
+  sst2: spearman(ece, val_acc)=-0.14  spearman(auc, val_acc)=+0.80
+  cr: spearman(ece, val_acc)=-0.09  spearman(auc, val_acc)=+0.70
+  trec: spearman(ece, val_acc)=-0.68  spearman(auc, val_acc)=+0.38
+  agnews: spearman(ece, val_acc)=+0.23  spearman(auc, val_acc)=+0.72
+  ikili: oracle-esik acc ve pozitif tahmin orani (val pozitif orani: sst2 444/872=0.509, cr 215/338=0.636)
+veri  seed  val_acc    auc  tani_oracle_esik_acc  pozitif_tahmin_orani
+sst2     0   0.9002 0.9572                0.9025                0.5218
+sst2     1   0.8761 0.9447                0.8865                0.4610
+sst2     2   0.8911 0.9514                0.8991                0.4553
+sst2     3   0.9002 0.9529                0.9025                0.4920
+sst2     4   0.9014 0.9612                0.9151                0.4679
+sst2     5   0.8739 0.9530                0.8945                0.5826
+sst2     6   0.9002 0.9609                0.9025                0.5126
+sst2     7   0.8784 0.9427                0.8842                0.4725
+sst2     8   0.8601 0.9395                0.8819                0.4106
+sst2     9   0.8945 0.9587                0.9002                0.5161
+sst2    10   0.8750 0.9445                0.8888                0.4438
+sst2    11   0.8704 0.9311                0.8773                0.4805
+sst2    12   0.8899 0.9512                0.8945                0.5161
+sst2    13   0.8956 0.9574                0.9060                0.5470
+sst2    14   0.9048 0.9558                0.9060                0.5057
+sst2    15   0.8807 0.9425                0.8842                0.4633
+sst2    16   0.8865 0.9523                0.9002                0.5401
+sst2    17   0.8991 0.9601                0.9037                0.5069
+sst2    18   0.8761 0.9391                0.8784                0.5046
+sst2    19   0.8773 0.9419                0.8830                0.5401
+  cr     0   0.9024 0.9638                0.9172                0.6036
+  cr     1   0.9053 0.9630                0.9112                0.6361
+  cr     2   0.9112 0.9646                0.9201                0.6361
+  cr     3   0.9053 0.9683                0.9142                0.5888
+  cr     4   0.9083 0.9604                0.9172                0.5917
+  cr     5   0.9320 0.9698                0.9349                0.6213
+  cr     6   0.9053 0.9656                0.9231                0.6006
+  cr     7   0.9172 0.9691                0.9172                0.6361
+  cr     8   0.9112 0.9671                0.9231                0.6065
+  cr     9   0.8964 0.9684                0.9231                0.5917
+  cr    10   0.9172 0.9670                0.9320                0.6302
+  cr    11   0.9083 0.9707                0.9201                0.6331
+  cr    12   0.9112 0.9649                0.9142                0.6538
+  cr    13   0.8846 0.9591                0.8935                0.6213
+  cr    14   0.8698 0.9553                0.9172                0.5533
+  cr    15   0.9024 0.9627                0.9112                0.5976
+  cr    16   0.9112 0.9690                0.9201                0.6006
+  cr    17   0.8994 0.9511                0.9024                0.7012
+  cr    18   0.8757 0.9597                0.9024                0.5710
+  cr    19   0.8964 0.9612                0.9053                0.6095
+
+=== 5. Hiz / bellek ===
+       egitim_sn               toplam_sn               vram_egitim_mb                 vram_ayrilan_mb                
+            mean    min    max      mean    min    max           mean     min     max            mean     min     max
+veri                                                                                                                 
+agnews     152.6  106.6  192.8     246.1  198.2  284.7         2130.6  2117.6  2157.4          2384.1  2300.0  2634.0
+cr          26.8   19.7   32.1      43.6   36.8   49.0         2107.3  2102.4  2125.4          2306.1  2282.0  2338.0
+sst2        25.9   21.0   28.6      51.9   47.0   54.3         2104.6  2102.2  2106.8          2303.5  2280.0  2320.0
+trec        52.1   48.4   64.4      68.7   65.6   80.5         2102.7  2101.3  2105.3          2316.3  2310.0  2334.0
+
+=== 6. En kotu 2 vs en iyi 2 seed (veri basina) ===
+-- sst2 --
+ seed  val_acc  uzunluk_ort  tipiklik_ort  marj_ort  n_marj_negatif  yogunluk_ort  n_knn_uyumsuz  cesitlilik_ic  kapsama  merkez_ayrim  merkez_hiza  vekil_lr_havuz  tani_lr_val
+    8   0.8601      12.8125        0.6850    0.1533               0        0.6659              0         0.5200   0.4844        0.3574       0.9291          0.8282       0.8521
+   11   0.8704      15.1250        0.7024    0.1482               0        0.6766              0         0.4957   0.4829        0.3091       0.9339          0.8353       0.8475
+    4   0.9014      15.7500        0.6728    0.1553               0        0.6595              0         0.5238   0.4794        0.3854       0.9175          0.8146       0.8463
+   14   0.9048      14.0000        0.6911    0.1535               0        0.6778              0         0.5089   0.4795        0.3304       0.9280          0.8612       0.8681
+   10-seed ort: {'val_acc': 0.8866, 'uzunluk_ort': 13.9812, 'tipiklik_ort': 0.6916, 'marj_ort': 0.1479, 'n_marj_negatif': 0.3, 'yogunluk_ort': 0.6801, 'n_knn_uyumsuz': 0.3, 'cesitlilik_ic': 0.5086, 'kapsama': 0.4823, 'merkez_ayrim': 0.3173, 'merkez_hiza': 0.9288, 'vekil_lr_havuz': 0.8482, 'tani_lr_val': 0.8587}
+-- cr --
+ seed  val_acc  uzunluk_ort  tipiklik_ort  marj_ort  n_marj_negatif  yogunluk_ort  n_knn_uyumsuz  cesitlilik_ic  kapsama  merkez_ayrim  merkez_hiza  vekil_lr_havuz  tani_lr_val
+   14   0.8698      18.1250        0.6135    0.1943               0        0.7166              1         0.6280   0.4801        0.4691       0.9157          0.8470       0.8491
+   18   0.8757      19.7500        0.6279    0.1928               0        0.7211              2         0.6179   0.4894        0.4051       0.9290          0.8311       0.8314
+   10   0.9172      18.0625        0.6200    0.1810               0        0.6963              1         0.6423   0.4835        0.3914       0.9378          0.8623       0.8728
+    5   0.9320      15.1875        0.6172    0.1879               0        0.7137              2         0.6469   0.4878        0.4173       0.9372          0.8779       0.8787
+   10-seed ort: {'val_acc': 0.9036, 'uzunluk_ort': 17.1156, 'tipiklik_ort': 0.6149, 'marj_ort': 0.192, 'n_marj_negatif': 0.15, 'yogunluk_ort': 0.7135, 'n_knn_uyumsuz': 1.2, 'cesitlilik_ic': 0.6392, 'kapsama': 0.4865, 'merkez_ayrim': 0.4314, 'merkez_hiza': 0.9274, 'vekil_lr_havuz': 0.8603, 'tani_lr_val': 0.8629}
+-- trec --
+ seed  val_acc  uzunluk_ort  tipiklik_ort  marj_ort  n_marj_negatif  yogunluk_ort  n_knn_uyumsuz  cesitlilik_ic  kapsama  merkez_ayrim  merkez_hiza  vekil_lr_havuz  tani_lr_val
+   17   0.7873       9.2083        0.5257    0.0897               5        0.5417             11         0.7345   0.4097        0.5427       0.8818          0.6382       0.6343
+   14   0.7910       8.8958        0.5212    0.0892               9        0.5597              9         0.7407   0.4168        0.5465       0.8794          0.6374       0.6306
+   12   0.8433       8.9792        0.5266    0.0809               9        0.5513              8         0.7291   0.4158        0.5266       0.8758          0.6114       0.6343
+    7   0.8433       9.6458        0.5297    0.0903              10        0.5581              8         0.7350   0.4176        0.5160       0.8869          0.6043       0.6250
+   10-seed ort: {'val_acc': 0.812, 'uzunluk_ort': 9.2469, 'tipiklik_ort': 0.5295, 'marj_ort': 0.088, 'n_marj_negatif': 8.65, 'yogunluk_ort': 0.5508, 'n_knn_uyumsuz': 10.4, 'cesitlilik_ic': 0.7344, 'kapsama': 0.4162, 'merkez_ayrim': 0.5162, 'merkez_hiza': 0.8864, 'vekil_lr_havuz': 0.6261, 'tani_lr_val': 0.6326}
+-- agnews --
+ seed  val_acc  uzunluk_ort  tipiklik_ort  marj_ort  n_marj_negatif  yogunluk_ort  n_knn_uyumsuz  cesitlilik_ic  kapsama  merkez_ayrim  merkez_hiza  vekil_lr_havuz  tani_lr_val
+    3    0.837      42.4688        0.4370    0.1995               2        0.4941              1         0.8277   0.3162        0.7227       0.8334          0.8141        0.823
+   16    0.843      42.8438        0.4286    0.2083               0        0.5107              0         0.8384   0.3172        0.7444       0.8316          0.8120        0.829
+   17    0.874      42.5312        0.4502    0.2207               0        0.4950              0         0.8257   0.3197        0.7151       0.8547          0.8206        0.826
+   14    0.876      42.2500        0.4240    0.2099               0        0.4786              0         0.8429   0.3130        0.7623       0.8286          0.8178        0.826
+   10-seed ort: {'val_acc': 0.8597, 'uzunluk_ort': 42.1062, 'tipiklik_ort': 0.4316, 'marj_ort': 0.21, 'n_marj_negatif': 0.7, 'yogunluk_ort': 0.4938, 'n_knn_uyumsuz': 0.85, 'cesitlilik_ic': 0.8351, 'kapsama': 0.3152, 'merkez_ayrim': 0.7322, 'merkez_hiza': 0.8326, 'vekil_lr_havuz': 0.8151, 'tani_lr_val': 0.8204}

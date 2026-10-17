@@ -1,0 +1,112 @@
+{
+  "_CR_VAL_TAVANI": {
+    "deger": 0.909,
+    "durum": "KULLANICI ONAYLADI 2026-10-04 (0.909)",
+    "kaynak": "tur2-plan.md + H03b kartı: T_CR = R20_CR 0.8901 + Tunstall 2022 T2 (N64 90.4 − N8 88.5 = +1.9) = 0.909; AG 0.8290 + 5.1 = 0.880. tur3-plan.md: aynen kullanılır."
+  },
+  "_tur1_2_dersleri": "Tur 1–2 dersleri uygulandı: (1) Ortalama tavanları (CR 0.909/AG 0.880, Δ>+3 eşikleri) YALNIZ aşama 3'te ve n=10 ortalamaya; aşama 3 son aşama olduğundan kapı otomatik koşmaz, şef elle koşar ve aşama-3 İHLAL'i kartın (1) İNCELE tetiğidir (tur3-plan §2: 'yalnız UYARI', kararı kart verir). (2) Aşama 2 'aralik' alt = kartın tek-koşum alt sınırı (manipülasyonun BEKLENEN ZARARINI kapsar; H09 R20 min − 12, H10 K0 min − 8), ust = tek-koşum sızıntı tavanı (o verideki tüm geçerli koşumların max'ı + 3 puan). beklenti_kontrol 'aralik'ı ortalamaya uyguladığı için aynı sınırlar TEK KOŞUM düzeyinde '_tek_kosum' alanında ve varyantlar/_ortak/denetim_tur3_kosum.py ile sınanır (şef her aşama kapısının yanında koşar). (3) 'farkli_seedler_farkli' kuralı KONMADI: n=338 val'de tesadüfi eşit doğruluk yanlış alarm verdi (tur2b); seed bağlılığı havuz_idx ile koşumdan ÖNCE (denetim_tur3.py) ve SONRA (denetim_tur3_kosum.py (d): eşit doğrulukta macro-F1/tahmin farkı raporlanır) denetlenir. (4) Kapı yalnız config.kuyruk == <ad> koşumlarını okur; kesilip -v2 açılırsa scripts/kapi_birlesik.py --yetim-disla.",
+  "_kartta_olup_betikte_olmayan": "Eşli Δ/C/T istatistikleri, std oranı (<0.30 → İNCELE), Jaccard, ebeveyn (başka kuyruk) kıyasları, 2×2 etkileşim → deney-tahlilci kart betiğiyle. Seçim düzeyi (seed bağlılığı, 8/sınıf, seçilen∩val=∩test=∅, ebeveyn eşleşmesi, H09 önyükleme=K0 ve BT en küçük 4, H08 (0c) tek-değişken ve plasebo, H10 alt örneklem = kmeans ve en yakın 8, R5) koşumdan ÖNCE GEÇTİ: varyantlar/_ortak/denetim/secim_denetimi_tur3_<veri>.json; mevcut varyantların s0–19 seçimleri (rastgele, kmeans, kmeansrast, temiz10, vekil8) tur 1–2 secim.json ile BİREBİR (aynı dosyalar, R_* alanları).",
+  "_aciklama": "ÖN-KAYIT (K4b tur 3, kuyruk tur3a: H07 temiz10 taze-seed s10–19 × 4 veri = 40, yalnız aşama 3 — kod değişmedi, tur 1'de aşama 2/3 kapılarını geçti; H07 Bütçe). Kart mtime'ından SONRA, hiçbir tur3a koşumundan ÖNCE yazıldı (2026-10-04, deney-yürütücü). Ebeveyn: rastgele_taze_<v> aynı seed (K0, tur1-v3). Ad temiz10_<v> tur 1 ile ortak → kapı yalnız kuyruk tur3a'yı okur; tahlilde seed 10–19 süzülür. tur2c-v2 (H06) bitmeden başlatılmaz (GPU tek).",
+  "_tek_kosum": {
+    "temiz10_sst2": {
+      "alt": 0.8009,
+      "ust": 0.9348
+    },
+    "temiz10_cr": {
+      "alt": 0.8169,
+      "ust": 0.962
+    },
+    "temiz10_trec": {
+      "alt": 0.6571,
+      "ust": 0.8882
+    },
+    "temiz10_agnews": {
+      "alt": 0.705,
+      "ust": 0.906
+    }
+  },
+  "metrik": "val_accuracy",
+  "yon": "max",
+  "asama": {
+    "3": {
+      "aciklama": "TAM — temiz10_<v> s10–19 × 4 = 40. Ortalama sınırları kartın görülmemiş eşikleri (İNCELE tetiği).",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "kollar_farkli"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 40
+        },
+        {
+          "tur": "aralik",
+          "varyant": "temiz10_sst2",
+          "alt": 0.8009,
+          "ust": 0.9191,
+          "kaynak": "alt: H07 Bütçe (iii) K0 min 0.8509 − 5 puan; ust: min(K0 ort 0.8891 + 3.0 puan (kart: Δ_v > +3.0), val-kalibre tavan —)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "temiz10_cr",
+          "alt": 0.8169,
+          "ust": 0.909,
+          "kaynak": "alt: H07 Bütçe (iii) K0 min 0.8669 − 5 puan; ust: min(K0 ort 0.897 + 3.0 puan (kart: Δ_v > +3.0), val-kalibre tavan 0.909); CR_VAL_TAVANI"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "temiz10_trec",
+          "alt": 0.6571,
+          "ust": 0.811,
+          "kaynak": "alt: H07 Bütçe (iii) K0 min 0.7071 − 5 puan; ust: min(K0 ort 0.781 + 3.0 puan (kart: Δ_v > +3.0), val-kalibre tavan —)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "temiz10_agnews",
+          "alt": 0.705,
+          "ust": 0.8517,
+          "kaynak": "alt: H07 Bütçe (iii) K0 min 0.755 − 5 puan; ust: min(K0 ort 0.8217 + 3.0 puan (kart: Δ_v > +3.0), val-kalibre tavan 0.88)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "max_vram_mb",
+          "alt": 100,
+          "ust": 4096
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "grad_ckpt",
+          "alt": 1,
+          "ust": 1
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "hizli",
+          "alt": 0,
+          "ust": 0
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "n_egitim",
+          "alt": 16,
+          "ust": 48
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 1,
+          "ust": 351.8,
+          "kaynak": "H07 Bütçe (i): 2 × tur 1 temiz10 egitim_sure_sn maks 175.92 s (AG)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "secim_sure_sn",
+          "alt": 0,
+          "ust": 120
+        }
+      ]
+    }
+  }
+}

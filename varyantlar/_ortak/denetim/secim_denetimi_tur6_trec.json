@@ -1,0 +1,106 @@
+{
+ "veri": "trec",
+ "regresyon": {
+  "rastgele": {
+   "birebir": 10,
+   "kosum_yok": 0
+  },
+  "kmeans": {
+   "birebir": 10,
+   "kosum_yok": 0
+  },
+  "kmeansrast": {
+   "birebir": 10,
+   "kosum_yok": 0
+  },
+  "tipik8": {
+   "birebir": 10,
+   "kosum_yok": 0
+  },
+  "kmeanstam": {
+   "birebir": 10,
+   "kosum_yok": 0
+  }
+ },
+ "typiclust": {
+  "kmeans_ortak": {
+   "10": 29,
+   "11": 24,
+   "12": 23,
+   "13": 24,
+   "14": 23,
+   "15": 20,
+   "16": 24,
+   "17": 22,
+   "18": 23,
+   "19": 23
+  },
+  "kmeans_ile_birebir": 0,
+  "jaccard_ort": 0.0765,
+  "birebir_ayni_cift": 0
+ },
+ "kcenter": {
+  "kmeans_ortak": {
+   "10": 5,
+   "11": 4,
+   "12": 3,
+   "13": 3,
+   "14": 1,
+   "15": 3,
+   "16": 5,
+   "17": 3,
+   "18": 2,
+   "19": 1
+  },
+  "kmeans_ile_birebir": 0,
+  "jaccard_ort": 0.0917,
+  "birebir_ayni_cift": 0
+ },
+ "bulgular": [
+  [
+   "OK",
+   "R rastgele",
+   "10/10 birebir (koşum yok: 0)"
+  ],
+  [
+   "OK",
+   "R kmeans",
+   "10/10 birebir (koşum yok: 0)"
+  ],
+  [
+   "OK",
+   "R kmeansrast",
+   "10/10 birebir (koşum yok: 0)"
+  ],
+  [
+   "OK",
+   "R tipik8",
+   "10/10 birebir (koşum yok: 0)"
+  ],
+  [
+   "OK",
+   "R kmeanstam",
+   "10/10 birebir (koşum yok: 0)"
+  ],
+  [
+   "OK",
+   "typiclust seed",
+   "s10–19 ort. Jaccard 0.076; birebir aynı çift 0/45; s10≠s11: True"
+  ],
+  [
+   "OK",
+   "typiclust T/K",
+   "10 seed × 8/sınıf, ∩val, alt örneklem, yeniden hesap denetlendi"
+  ],
+  [
+   "OK",
+   "kcenter seed",
+   "s10–19 ort. Jaccard 0.092; birebir aynı çift 0/45; s10≠s11: True"
+  ],
+  [
+   "OK",
+   "kcenter T/K",
+   "10 seed × 8/sınıf, ∩val, alt örneklem, yeniden hesap denetlendi"
+  ]
+ ]
+}

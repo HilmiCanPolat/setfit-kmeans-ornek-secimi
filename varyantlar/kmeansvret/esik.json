@@ -1,0 +1,82 @@
+{
+  "_aciklama": "H12 τ_v: np.quantile(vekil8_<v> s0–9 secim.json tani.skorlar (80 rastgele aday), 0.125). Bir kez yazılır, sonra DEĞİŞMEZ (kart (0c)). Val okunmadı.",
+  "q": 0.125,
+  "esik": {
+    "sst2": {
+      "tau": 0.770151875,
+      "n_skor": 80,
+      "skor_min": 0.660983,
+      "skor_medyan": 0.8121240000000001,
+      "skor_maks": 0.853634,
+      "kaynak_kosumlar": [
+        "20261003-232421_vekil8_sst2_s0",
+        "20261003-233109_vekil8_sst2_s1",
+        "20261003-233742_vekil8_sst2_s2",
+        "20261003-234441_vekil8_sst2_s3",
+        "20261003-235136_vekil8_sst2_s4",
+        "20261003-235752_vekil8_sst2_s5",
+        "20261004-000432_vekil8_sst2_s6",
+        "20261004-001108_vekil8_sst2_s7",
+        "20261004-001756_vekil8_sst2_s8",
+        "20261004-002426_vekil8_sst2_s9"
+      ]
+    },
+    "cr": {
+      "tau": 0.803274875,
+      "n_skor": 80,
+      "skor_min": 0.729784,
+      "skor_medyan": 0.8346735000000001,
+      "skor_maks": 0.874811,
+      "kaynak_kosumlar": [
+        "20261003-232519_vekil8_cr_s0",
+        "20261003-233212_vekil8_cr_s1",
+        "20261003-233844_vekil8_cr_s2",
+        "20261003-234542_vekil8_cr_s3",
+        "20261003-235232_vekil8_cr_s4",
+        "20261003-235852_vekil8_cr_s5",
+        "20261004-000536_vekil8_cr_s6",
+        "20261004-001207_vekil8_cr_s7",
+        "20261004-001855_vekil8_cr_s8",
+        "20261004-002526_vekil8_cr_s9"
+      ]
+    },
+    "trec": {
+      "tau": 0.5378596250000001,
+      "n_skor": 80,
+      "skor_min": 0.513391,
+      "skor_medyan": 0.5616785,
+      "skor_maks": 0.601013,
+      "kaynak_kosumlar": [
+        "20261003-232610_vekil8_trec_s0",
+        "20261003-233312_vekil8_trec_s1",
+        "20261003-233945_vekil8_trec_s2",
+        "20261003-234625_vekil8_trec_s3",
+        "20261003-235327_vekil8_trec_s4",
+        "20261003-235950_vekil8_trec_s5",
+        "20261004-000630_vekil8_trec_s6",
+        "20261004-001300_vekil8_trec_s7",
+        "20261004-001950_vekil8_trec_s8",
+        "20261004-002628_vekil8_trec_s9"
+      ]
+    },
+    "agnews": {
+      "tau": 0.703,
+      "n_skor": 80,
+      "skor_min": 0.6355,
+      "skor_medyan": 0.735684,
+      "skor_maks": 0.7925,
+      "kaynak_kosumlar": [
+        "20261003-232729_vekil8_agnews_s0",
+        "20261003-233426_vekil8_agnews_s1",
+        "20261003-234100_vekil8_agnews_s2",
+        "20261003-234745_vekil8_agnews_s3",
+        "20261003-235442_vekil8_agnews_s4",
+        "20261004-000105_vekil8_agnews_s5",
+        "20261004-000746_vekil8_agnews_s6",
+        "20261004-001410_vekil8_agnews_s7",
+        "20261004-002106_vekil8_agnews_s8",
+        "20261004-002741_vekil8_agnews_s9"
+      ]
+    }
+  }
+}

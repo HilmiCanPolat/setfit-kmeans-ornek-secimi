@@ -1,0 +1,256 @@
+{
+  "_CR_VAL_TAVANI": {
+    "deger": 0.909,
+    "durum": "KULLANICI ONAYLADI 2026-10-04 (0.909)",
+    "kaynak": "tur2-plan.md + H03b kartı: T_CR = R20_CR 0.8901 + Tunstall 2022 T2 (N64 90.4 − N8 88.5 = +1.9) = 0.909; AG 0.8290 + 5.1 = 0.880. tur3-plan.md: aynen kullanılır."
+  },
+  "_tur1_2_dersleri": "Tur 1–2 dersleri uygulandı: (1) Ortalama tavanları (CR 0.909/AG 0.880, Δ>+3 eşikleri) YALNIZ aşama 3'te ve n=10 ortalamaya; aşama 3 son aşama olduğundan kapı otomatik koşmaz, şef elle koşar ve aşama-3 İHLAL'i kartın (1) İNCELE tetiğidir (tur3-plan §2: 'yalnız UYARI', kararı kart verir). (2) Aşama 2 'aralik' alt = kartın tek-koşum alt sınırı (manipülasyonun BEKLENEN ZARARINI kapsar; H09 R20 min − 12, H10 K0 min − 8), ust = tek-koşum sızıntı tavanı (o verideki tüm geçerli koşumların max'ı + 3 puan). beklenti_kontrol 'aralik'ı ortalamaya uyguladığı için aynı sınırlar TEK KOŞUM düzeyinde '_tek_kosum' alanında ve varyantlar/_ortak/denetim_tur3_kosum.py ile sınanır (şef her aşama kapısının yanında koşar). (3) 'farkli_seedler_farkli' kuralı KONMADI: n=338 val'de tesadüfi eşit doğruluk yanlış alarm verdi (tur2b); seed bağlılığı havuz_idx ile koşumdan ÖNCE (denetim_tur3.py) ve SONRA (denetim_tur3_kosum.py (d): eşit doğrulukta macro-F1/tahmin farkı raporlanır) denetlenir. (4) Kapı yalnız config.kuyruk == <ad> koşumlarını okur; kesilip -v2 açılırsa scripts/kapi_birlesik.py --yetim-disla.",
+  "_kartta_olup_betikte_olmayan": "Eşli Δ/C/T istatistikleri, std oranı (<0.30 → İNCELE), Jaccard, ebeveyn (başka kuyruk) kıyasları, 2×2 etkileşim → deney-tahlilci kart betiğiyle. Seçim düzeyi (seed bağlılığı, 8/sınıf, seçilen∩val=∩test=∅, ebeveyn eşleşmesi, H09 önyükleme=K0 ve BT en küçük 4, H08 (0c) tek-değişken ve plasebo, H10 alt örneklem = kmeans ve en yakın 8, R5) koşumdan ÖNCE GEÇTİ: varyantlar/_ortak/denetim/secim_denetimi_tur3_<veri>.json; mevcut varyantların s0–19 seçimleri (rastgele, kmeans, kmeansrast, temiz10, vekil8) tur 1–2 secim.json ile BİREBİR (aynı dosyalar, R_* alanları).",
+  "_aciklama": "ÖN-KAYIT (K4b tur 3, kuyruk tur3b: H09 belirsiz4; duman 4 + ön-uçuş 8 + tam 40 = 52). Kart mtime'ından SONRA, hiçbir belirsiz4 koşumundan ÖNCE yazıldı (2026-10-04). Beklenen yön NEGATİF (Δ̄_taze −2.0…+0.5): alt sınırlar zararı kapsayacak kadar geniş (R20 min − 12); aşama 2'de ihlal → önce seçim tanısı (H06 emsali), eşik gevşetilmez. Foreground duman YAPILMADI (GPU tur2c-v2 ile meşguldü); duman aşama 1 satırlarında. tur3a bitmeden başlatılmaz.",
+  "_tek_kosum": {
+    "belirsiz4_sst2": {
+      "alt": 0.7309,
+      "ust": 0.9348
+    },
+    "onucus_belirsiz4_sst2": {
+      "alt": 0.7309,
+      "ust": 0.9348
+    },
+    "belirsiz4_cr": {
+      "alt": 0.6581,
+      "ust": 0.962
+    },
+    "onucus_belirsiz4_cr": {
+      "alt": 0.6581,
+      "ust": 0.962
+    },
+    "belirsiz4_trec": {
+      "alt": 0.5871,
+      "ust": 0.8882
+    },
+    "onucus_belirsiz4_trec": {
+      "alt": 0.5871,
+      "ust": 0.8882
+    },
+    "belirsiz4_agnews": {
+      "alt": 0.635,
+      "ust": 0.906
+    },
+    "onucus_belirsiz4_agnews": {
+      "alt": 0.635,
+      "ust": 0.906
+    }
+  },
+  "metrik": "val_accuracy",
+  "yon": "max",
+  "asama": {
+    "1": {
+      "aciklama": "DUMAN (--hizli: num_iterations=2, val ilk 200) — kod yolu çalışıyor mu; doğruluk kararı yok.",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.0,
+          "ust": 1.0,
+          "kaynak": "metrik tanımı gereği [0,1]"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 4
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "hizli",
+          "alt": 1,
+          "ust": 1
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "grad_ckpt",
+          "alt": 1,
+          "ust": 1
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "max_vram_mb",
+          "alt": 100,
+          "ust": 4096
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "n_egitim",
+          "alt": 16,
+          "ust": 48
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "secim_sure_sn",
+          "alt": 0,
+          "ust": 120
+        }
+      ]
+    },
+    "2": {
+      "aciklama": "ÖN-UÇUŞ — onucus_belirsiz4_<v> s10–11 × 4 = 8, tam protokol. n=2 → mekanik + alt sınır + sızıntı tavanı (ortalama tavanı YOK).",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "kollar_farkli"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 8
+        },
+        {
+          "tur": "aralik",
+          "varyant": "onucus_belirsiz4_sst2",
+          "alt": 0.7309,
+          "ust": 0.9348,
+          "kaynak": "alt: H09 Bütçe: R20 min 0.8509 − 12 puan (beklenen zararı kapsar: rastgelede en büyük tek-küme çöküşü −11.7, CR s8; belirsizlik böyle kümeleri sistematik üretebilir); ust: tek-koşum sızıntı tavanı: o verideki tüm geçerli koşumların max'ı 0.9048 (temiz10_sst2 s8) + 3 puan (n=2 ortalama; tek koşum _tek_kosum'da)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "onucus_belirsiz4_cr",
+          "alt": 0.6581,
+          "ust": 0.962,
+          "kaynak": "alt: H09 Bütçe: R20 min 0.7781 − 12 puan (beklenen zararı kapsar: rastgelede en büyük tek-küme çöküşü −11.7, CR s8; belirsizlik böyle kümeleri sistematik üretebilir); ust: tek-koşum sızıntı tavanı: o verideki tüm geçerli koşumların max'ı 0.932 (kmeans_cr s5) + 3 puan (n=2 ortalama; tek koşum _tek_kosum'da)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "onucus_belirsiz4_trec",
+          "alt": 0.5871,
+          "ust": 0.8882,
+          "kaynak": "alt: H09 Bütçe: R20 min 0.7071 − 12 puan (beklenen zararı kapsar: rastgelede en büyük tek-küme çöküşü −11.7, CR s8; belirsizlik böyle kümeleri sistematik üretebilir); ust: tek-koşum sızıntı tavanı: o verideki tüm geçerli koşumların max'ı 0.8582 (rastgele_taze_trec s19) + 3 puan (n=2 ortalama; tek koşum _tek_kosum'da)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "onucus_belirsiz4_agnews",
+          "alt": 0.635,
+          "ust": 0.906,
+          "kaynak": "alt: H09 Bütçe: R20 min 0.755 − 12 puan (beklenen zararı kapsar: rastgelede en büyük tek-küme çöküşü −11.7, CR s8; belirsizlik böyle kümeleri sistematik üretebilir); ust: tek-koşum sızıntı tavanı: o verideki tüm geçerli koşumların max'ı 0.876 (kmeans_agnews s14) + 3 puan (n=2 ortalama; tek koşum _tek_kosum'da)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "max_vram_mb",
+          "alt": 100,
+          "ust": 4096
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "grad_ckpt",
+          "alt": 1,
+          "ust": 1
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "hizli",
+          "alt": 0,
+          "ust": 0
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "n_egitim",
+          "alt": 16,
+          "ust": 48
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 1,
+          "ust": 413.1,
+          "kaynak": "H09 Bütçe: 2 × K0 egitim_sure_sn maks 206.57 s (AG)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "secim_sure_sn",
+          "alt": 0,
+          "ust": 120
+        }
+      ]
+    },
+    "3": {
+      "aciklama": "TAM — belirsiz4_<v> s10–19 × 4 = 40. Ortalama sınırları kartın görülmemiş eşikleri (İNCELE tetiği).",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "kollar_farkli"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 40
+        },
+        {
+          "tur": "aralik",
+          "varyant": "belirsiz4_sst2",
+          "alt": 0.7309,
+          "ust": 0.9191,
+          "kaynak": "alt: H09 Bütçe: R20 min 0.8509 − 12 puan (beklenen zararı kapsar: rastgelede en büyük tek-küme çöküşü −11.7, CR s8; belirsizlik böyle kümeleri sistematik üretebilir); ust: min(K0 ort 0.8891 + 3.0 puan (kart: Δ_v > +3.0), val-kalibre tavan —) (H09 görülmemiş: D_v > +3.0)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "belirsiz4_cr",
+          "alt": 0.6581,
+          "ust": 0.909,
+          "kaynak": "alt: H09 Bütçe: R20 min 0.7781 − 12 puan (beklenen zararı kapsar: rastgelede en büyük tek-küme çöküşü −11.7, CR s8; belirsizlik böyle kümeleri sistematik üretebilir); ust: min(K0 ort 0.897 + 3.0 puan (kart: Δ_v > +3.0), val-kalibre tavan 0.909) (H09 görülmemiş: D_v > +3.0); CR_VAL_TAVANI"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "belirsiz4_trec",
+          "alt": 0.5871,
+          "ust": 0.811,
+          "kaynak": "alt: H09 Bütçe: R20 min 0.7071 − 12 puan (beklenen zararı kapsar: rastgelede en büyük tek-küme çöküşü −11.7, CR s8; belirsizlik böyle kümeleri sistematik üretebilir); ust: min(K0 ort 0.781 + 3.0 puan (kart: Δ_v > +3.0), val-kalibre tavan —) (H09 görülmemiş: D_v > +3.0)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "belirsiz4_agnews",
+          "alt": 0.635,
+          "ust": 0.8517,
+          "kaynak": "alt: H09 Bütçe: R20 min 0.755 − 12 puan (beklenen zararı kapsar: rastgelede en büyük tek-küme çöküşü −11.7, CR s8; belirsizlik böyle kümeleri sistematik üretebilir); ust: min(K0 ort 0.8217 + 3.0 puan (kart: Δ_v > +3.0), val-kalibre tavan 0.88) (H09 görülmemiş: D_v > +3.0)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "max_vram_mb",
+          "alt": 100,
+          "ust": 4096
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "grad_ckpt",
+          "alt": 1,
+          "ust": 1
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "hizli",
+          "alt": 0,
+          "ust": 0
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "n_egitim",
+          "alt": 16,
+          "ust": 48
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 1,
+          "ust": 413.1,
+          "kaynak": "H09 Bütçe: 2 × K0 egitim_sure_sn maks 206.57 s (AG)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "secim_sure_sn",
+          "alt": 0,
+          "ust": 120
+        }
+      ]
+    }
+  }
+}

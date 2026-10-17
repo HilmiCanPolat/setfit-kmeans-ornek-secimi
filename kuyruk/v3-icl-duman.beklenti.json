@@ -1,0 +1,42 @@
+{
+  "kart": "hipotezler/H24.md",
+  "olusturma": "2026-10-12T23:12:43",
+  "metrik": "val_accuracy",
+  "yon": "max",
+  "not": "Duman doğrulukları karar girdisi DEĞİL (basamak3-plan §2-1): doğruluk kuralı yok; yalnız mekanik/biçim/determinizm.",
+  "asama": {
+    "1": {
+      "aciklama": "b3duman: 3 veri × (icl_sifir + icl_baseline s0), val ilk 100 + tekrar",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 6
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "gecersiz_oran",
+          "alt": 0.0,
+          "ust": 0.1,
+          "kaynak": "kart (0b)/plan §2-1: geçersiz > %10 → şablon/ayrıştırma düzeltmesi yalnız H24b ile"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "tekrar_tahmin_uyusma",
+          "alt": 0.99,
+          "ust": 1.0,
+          "kaynak": "plan §2-1: aynı 100 örneğin tekrarı, uyuşma ≥ %99 (mini determinizm)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "tek_degisken_yerel_ok",
+          "alt": 1.0,
+          "ust": 1.0,
+          "kaynak": "kart (0c): önek/etiket dizisi/demo havuz_idx/şablon sha = yerel ön-hesap (beklenen_onek.json)"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "metrik": "n_onbellek",
+  "yon": "max",
+  "_aciklama": "ÖN-KAYIT h26-g0 (H26 kart sırası: h26-g0 → duman → h26-r): enron, amzcf, imdb MPNet gömme önbelleği (varyantlar/_ortak/gomme.py kur, DEĞİŞTİRİLMEDEN; v2-g0-yerel emsali). Kademeli değil (tek aşama). Önbellek varsa yeniden kurulmaz; npz sha256 metrics.json'a yazılır ve h26-k boyunca sabit kalır. Havuz > 20000 (enron, imdb): ana_idx 20k (RandomState 1234) ∪ ref 2000 = 20000 (ref ⊂ ana; CPU'da önceden hesaplandı).",
+  "asama": {
+    "3": {
+      "aciklama": "3 önbellek",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 3
+        },
+        {
+          "tur": "aralik",
+          "varyant": "gomme_enron",
+          "alt": 20000,
+          "ust": 20000,
+          "kaynak": "data_manifest_v3 havuz 27156 > 20000 → gomme.ana_idx 20k ∪ ref_idx 2000 (CPU hesabı 20000)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "gomme_amzcf",
+          "alt": 4497,
+          "ust": 4497,
+          "kaynak": "data_manifest_v3 havuz boyu 4497 (tam havuz)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "gomme_imdb",
+          "alt": 20000,
+          "ust": 20000,
+          "kaynak": "data_manifest_v3 havuz 23781 > 20000 → 20k ∪ ref (CPU hesabı 20000)"
+        }
+      ]
+    }
+  }
+}

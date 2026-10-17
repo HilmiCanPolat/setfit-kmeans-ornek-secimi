@@ -1,0 +1,290 @@
+{
+  "_CR_VAL_TAVANI": {
+    "deger": 0.909,
+    "durum": "KULLANICI ONAYLADI 2026-10-04",
+    "kaynak": "tur4b.beklenti.json _CR_VAL_TAVANI (R20_CR 0.8901 + Tunstall 2022 T2 +1.9)"
+  },
+  "_tur1_4_dersleri": "(1) Ortalama tavanları/alarmları yalnız aşama 3 'aralik' ortalamasına; tek koşum ayrı kapıda (varyantlar/_ortak/denetim_tur4_kosum.py --kuyruk tur4f, '_tek_kosum' maks + 3 puan sızıntı / donuk min − 3 puan alt). (2) 'farkli_seedler_farkli' KONMADI (tur2b yanlış alarmı); seed bağlılığı havuz_idx ile (denetim (d)) ve '_ebeveyn_secim' ile (e). (3) Kapı yalnız config.kuyruk == tur4f koşumlarını okur. (4) Bayrak regresyonu hem 'aralik' (±1e-9) hem '_plasebo' (preds_val birebir). (5) Canlı kesicide alt_sinir YOK: MiniLM donuk düzeyi CR'de çoğunluk oranının altına inebiliyor (tur4b: alt_sinir 0.6861 ↔ koşumlar 0.615; yarış koşulunda yanlış rc=95 riski).",
+  "_on_denetim": "Seçim düzeyi koşumdan ÖNCE GEÇTİ (CPU, CUDA_VISIBLE_DEVICES boş): varyantlar/_ortak/denetim/secim_denetimi_tur4f.json — rakip_kos.SECIMLER (--body-lr eklendikten sonra) sst2/cr × rastgele/kmeans × s10–19 = tur4b minilm_<kol>_<v> secim.json 40/40 birebir; CLI --yalniz-secim --body-lr 1e-4 kmeans CR s10 = tur4b birebir.",
+  "metrik": "val_accuracy",
+  "yon": "max",
+  "_aciklama": "ÖN-KAYIT (K4b, kuyruk tur4f: H13b MiniLM body lr 1e-4; aşama 1 = regresyon 1 + duman 1, aşama 3 = 40). Kart hipotezler/H13b.md mtime'ından SONRA, hiçbir tur4f koşumundan ÖNCE yazıldı. Tek değişken --body-lr 1e-4; komut tur4b ile aynı. Aşama 3 'aralik'/'tavan' İHLAL'i kartın (1) İNCELE tetiğidir; karar kuralları kartta.",
+  "_tek_kosum": {
+    "minilm_lr_rastgele_sst2": {
+      "alt": 0.5572,
+      "ust": 0.9348
+    },
+    "minilm_lr_kmeans_sst2": {
+      "alt": 0.5572,
+      "ust": 0.9348
+    },
+    "minilm_lr_rastgele_cr": {
+      "alt": 0.5765,
+      "ust": 0.962
+    },
+    "minilm_lr_kmeans_cr": {
+      "alt": 0.5765,
+      "ust": 0.962
+    },
+    "regr_minilm_kmeans_cr": {
+      "alt": 0.5765,
+      "ust": 0.962
+    },
+    "duman_minilm_lr_kmeans_cr": {
+      "alt": 0.0,
+      "ust": 1.0
+    }
+  },
+  "_alan": {
+    "minilm_lr_rastgele_sst2": {
+      "govde": "minilm6",
+      "govde_rev": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "body_lr": 0.0001,
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "param_sayisi": [
+        22000000.0,
+        23500000.0
+      ],
+      "n_egitim": 16,
+      "govde_adim": [
+        40,
+        40
+      ]
+    },
+    "minilm_lr_kmeans_sst2": {
+      "govde": "minilm6",
+      "govde_rev": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "body_lr": 0.0001,
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "param_sayisi": [
+        22000000.0,
+        23500000.0
+      ],
+      "n_egitim": 16,
+      "govde_adim": [
+        40,
+        40
+      ]
+    },
+    "minilm_lr_rastgele_cr": {
+      "govde": "minilm6",
+      "govde_rev": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "body_lr": 0.0001,
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "param_sayisi": [
+        22000000.0,
+        23500000.0
+      ],
+      "n_egitim": 16,
+      "govde_adim": [
+        40,
+        40
+      ]
+    },
+    "minilm_lr_kmeans_cr": {
+      "govde": "minilm6",
+      "govde_rev": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "body_lr": 0.0001,
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "param_sayisi": [
+        22000000.0,
+        23500000.0
+      ],
+      "n_egitim": 16,
+      "govde_adim": [
+        40,
+        40
+      ]
+    },
+    "regr_minilm_kmeans_cr": {
+      "govde": "minilm6",
+      "govde_rev": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "body_lr": 2e-05,
+      "hizli": 0,
+      "govde_adim": [
+        40,
+        40
+      ]
+    },
+    "duman_minilm_lr_kmeans_cr": {
+      "govde": "minilm6",
+      "govde_rev": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "body_lr": 0.0001,
+      "hizli": 1,
+      "param_sayisi": [
+        22000000.0,
+        23500000.0
+      ]
+    }
+  },
+  "_ebeveyn_secim": {
+    "minilm_lr_rastgele_sst2": "minilm_rastgele_sst2",
+    "minilm_lr_kmeans_sst2": "minilm_kmeans_sst2",
+    "minilm_lr_rastgele_cr": "minilm_rastgele_cr",
+    "minilm_lr_kmeans_cr": "minilm_kmeans_cr",
+    "regr_minilm_kmeans_cr": "minilm_kmeans_cr",
+    "duman_minilm_lr_kmeans_cr": "minilm_kmeans_cr"
+  },
+  "_plasebo": {
+    "regr_minilm_kmeans_cr/s10": "20261004-222612_minilm_kmeans_cr_s10"
+  },
+  "asama": {
+    "1": {
+      "aciklama": "REGRESYON (--body-lr 2e-5 açık, MiniLM kmeans CR s10 = tur4b birebir) + DUMAN (--hizli --body-lr 1e-4, kmeans CR s10)",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 2
+        },
+        {
+          "tur": "aralik",
+          "varyant": "regr_minilm_kmeans_cr",
+          "alt": 0.7544378688224852,
+          "ust": 0.7544378708224851,
+          "kaynak": "H13b uygulama notu: --body-lr varsayılanı eski davranış bit-bit → 20261004-222612_minilm_kmeans_cr_s10 val_accuracy (±1e-9)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "duman_minilm_lr_kmeans_cr",
+          "alt": 0.0,
+          "ust": 1.0,
+          "kaynak": "metrik tanımı [0,1]"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "hizli",
+          "alt": 0,
+          "ust": 1
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "body_lr",
+          "alt": 2e-05,
+          "ust": 0.0001
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "grad_ckpt",
+          "alt": 1,
+          "ust": 1
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "max_vram_mb",
+          "alt": 100,
+          "ust": 4096
+        }
+      ]
+    },
+    "3": {
+      "aciklama": "TAM minilm_lr_{rastgele,kmeans}_{sst2,cr} s10–19 = 40",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "kollar_farkli"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 40
+        },
+        {
+          "tur": "aralik",
+          "varyant": "minilm_lr_rastgele_sst2",
+          "alt": 0.5966,
+          "ust": 0.8891,
+          "kaynak": "H13b kart: alt = min(donuk MiniLM ort 0.6466, H13 ort 0.6764) − 5 puan (donuk düzeyi kapsar); ust = MPNet aynı kol (rastgele_taze_sst2) s10–19 ort 0.8891 (kart (a) alarm)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "minilm_lr_kmeans_sst2",
+          "alt": 0.626,
+          "ust": 0.8856,
+          "kaynak": "H13b kart: alt = min(donuk MiniLM ort 0.6760, H13 ort 0.7042) − 5 puan (donuk düzeyi kapsar); ust = MPNet aynı kol (kmeans_sst2) s10–19 ort 0.8856 (kart (a) alarm)"
+        },
+        {
+          "tur": "tavan",
+          "varyant": "minilm_lr_kmeans_sst2",
+          "referans": "minilm_lr_rastgele_sst2",
+          "en_cok": 0.04,
+          "kaynak": "H13b kart (c): G^lr SST-2 > +4 (H03 kuralı) / CR > +5 (literatur-cipa §5) → İNCELE"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "minilm_lr_rastgele_cr",
+          "alt": 0.6305,
+          "ust": 0.897,
+          "kaynak": "H13b kart: alt = min(donuk MiniLM ort 0.6805, H13 ort 0.7317) − 5 puan (donuk düzeyi kapsar); ust = MPNet aynı kol (rastgele_taze_cr) s10–19 ort 0.8970 (kart (a) alarm); CR mutlak 0.909 (kart (b), kullanıcı onaylı)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "minilm_lr_kmeans_cr",
+          "alt": 0.6302,
+          "ust": 0.8976,
+          "kaynak": "H13b kart: alt = min(donuk MiniLM ort 0.6802, H13 ort 0.7373) − 5 puan (donuk düzeyi kapsar); ust = MPNet aynı kol (kmeans_cr) s10–19 ort 0.8976 (kart (a) alarm); CR mutlak 0.909 (kart (b), kullanıcı onaylı)"
+        },
+        {
+          "tur": "tavan",
+          "varyant": "minilm_lr_kmeans_cr",
+          "referans": "minilm_lr_rastgele_cr",
+          "en_cok": 0.05,
+          "kaynak": "H13b kart (c): G^lr SST-2 > +4 (H03 kuralı) / CR > +5 (literatur-cipa §5) → İNCELE"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "grad_ckpt",
+          "alt": 1,
+          "ust": 1
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "max_vram_mb",
+          "alt": 100,
+          "ust": 4096
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "hizli",
+          "alt": 0,
+          "ust": 0
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "body_lr",
+          "alt": 0.0001,
+          "ust": 0.0001,
+          "kaynak": "H13b tek değişken"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "govde_adim",
+          "alt": 40,
+          "ust": 40,
+          "kaynak": "SST-2/CR 2.5·N·C = 40 (tur4b)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "param_sayisi",
+          "alt": 22000000.0,
+          "ust": 23500000.0,
+          "kaynak": "all-MiniLM-L6-v2 22.7M"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 1,
+          "ust": 32.6,
+          "kaynak": "4 × tur4b MiniLM SST-2/CR eğitim maks 8.15 s (adım sayısı aynı; takılma yakalayıcı)"
+        }
+      ]
+    }
+  }
+}

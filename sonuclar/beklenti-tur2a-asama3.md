@@ -1,0 +1,266 @@
+﻿# Beklenti Kapısı — kuyruk `tur2a` aşama 3 → **GEÇTİ**
+*2026-10-04 14:01* · metrik `val_accuracy` (max) · beklenti: `tur2a.beklenti.json` · 40 koşum
+
+| varyant | n | ort | seed değerleri | ort süre (s) |
+|---|---|---|---|---|
+| kmeans_sst2 | 10 | 0.8856 | 0.875, 0.8704, 0.8899, 0.8956, 0.9048, 0.8807, 0.8865, 0.8991, 0.8761, 0.8773 | 53.3 |
+| kmeans_cr | 10 | 0.8976 | 0.9172, 0.9083, 0.9112, 0.8846, 0.8698, 0.9024, 0.9112, 0.8994, 0.8757, 0.8964 | 45.0 |
+| kmeans_trec | 10 | 0.8129 | 0.8116, 0.7966, 0.8433, 0.8209, 0.791, 0.8321, 0.819, 0.7873, 0.8097, 0.8172 | 69.7 |
+| kmeans_agnews | 10 | 0.8614 | 0.856, 0.849, 0.873, 0.861, 0.876, 0.857, 0.843, 0.874, 0.869, 0.856 | 243.6 |
+
+## Kurallar
+| seviye | kural | bulgu |
+|---|---|---|
+| 🟢 OK | sonlu | tüm değerler sonlu |
+| 🟢 OK | farkli_seedler_farkli | kmeans_sst2: seed'ler farklı |
+| 🟢 OK | farkli_seedler_farkli | kmeans_cr: seed'ler farklı |
+| 🟢 OK | farkli_seedler_farkli | kmeans_trec: seed'ler farklı |
+| 🟢 OK | farkli_seedler_farkli | kmeans_agnews: seed'ler farklı |
+| 🟢 OK | kollar_farkli | kollar birbirinden farklı |
+| 🟢 OK | min_kosum | 40 başarılı koşum (en az 40) |
+| 🟢 OK | aralik | kmeans_sst2: ort 0.8856 ∈ [0.801, 0.9258] (alt: H03b Bütçe satırı (K0 s10–19 min − 5 puan); ust: R20 0.8858 + 4.0 puan (H03b: SST-2 Δ^R_v > +4.0, §5 k-means üst sınırı +2'nin 2 katı)) |
+| 🟢 OK | aralik | kmeans_cr: ort 0.8976 ∈ [0.817, 0.909] (CR val-kalibre tavanı = _CR_VAL_TAVANI.deger (0.909; KULLANICI ONAYI BEKLİYOR; red → 0.904); alt: H03b Bütçe satırı (K0 s10–19 min − 5 puan); ust: CR_VAL_TAVANI (H03b görülmemiş eşiği, n=10 ortalama)) |
+| 🟢 OK | aralik | kmeans_trec: ort 0.8129 ∈ [0.657, 0.8238] (alt: H03b Bütçe satırı (K0 s10–19 min − 5 puan); ust: R20 0.7838 + 4.0 puan (H03b: TREC Δ^R_v > +4.0)) |
+| 🟢 OK | aralik | kmeans_agnews: ort 0.8614 ∈ [0.705, 0.88] (alt: H03b Bütçe satırı (K0 s10–19 min − 5 puan); ust: AG ort ≥ 0.880 = R20 0.8290 + 5.1 (H03b; Tunstall 2022 T2 N64−N8)) |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s10 max_vram_mb=2103 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s10 max_vram_mb=2122 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s10 max_vram_mb=2102 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s10 max_vram_mb=2122 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s11 max_vram_mb=2106 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s11 max_vram_mb=2125 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s11 max_vram_mb=2103 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s11 max_vram_mb=2133 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s12 max_vram_mb=2105 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s12 max_vram_mb=2104 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s12 max_vram_mb=2105 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s12 max_vram_mb=2121 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s13 max_vram_mb=2106 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s13 max_vram_mb=2106 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s13 max_vram_mb=2102 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s13 max_vram_mb=2128 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s14 max_vram_mb=2105 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s14 max_vram_mb=2106 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s14 max_vram_mb=2102 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s14 max_vram_mb=2123 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s15 max_vram_mb=2102 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s15 max_vram_mb=2103 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s15 max_vram_mb=2102 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s15 max_vram_mb=2123 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s16 max_vram_mb=2103 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s16 max_vram_mb=2102 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s16 max_vram_mb=2101 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s16 max_vram_mb=2129 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s17 max_vram_mb=2105 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s17 max_vram_mb=2108 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s17 max_vram_mb=2105 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s17 max_vram_mb=2128 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s18 max_vram_mb=2105 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s18 max_vram_mb=2105 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s18 max_vram_mb=2105 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s18 max_vram_mb=2146 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s19 max_vram_mb=2104 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s19 max_vram_mb=2105 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s19 max_vram_mb=2102 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s19 max_vram_mb=2140 ∈ [100,4096] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s10 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s10 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s10 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s10 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s11 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s11 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s11 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s11 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s12 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s12 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s12 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s12 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s13 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s13 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s13 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s13 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s14 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s14 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s14 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s14 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s15 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s15 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s15 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s15 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s16 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s16 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s16 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s16 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s17 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s17 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s17 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s17 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s18 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s18 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s18 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s18 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s19 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s19 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s19 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s19 grad_ckpt=1 ∈ [1,1] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s10 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s10 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s10 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s10 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s11 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s11 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s11 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s11 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s12 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s12 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s12 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s12 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s13 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s13 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s13 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s13 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s14 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s14 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s14 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s14 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s15 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s15 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s15 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s15 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s16 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s16 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s16 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s16 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s17 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s17 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s17 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s17 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s18 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s18 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s18 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s18 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s19 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s19 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s19 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s19 hizli=0 ∈ [0,0] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s10 n_egitim=16 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s10 n_egitim=16 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s10 n_egitim=48 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s10 n_egitim=32 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s11 n_egitim=16 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s11 n_egitim=16 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s11 n_egitim=48 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s11 n_egitim=32 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s12 n_egitim=16 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s12 n_egitim=16 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s12 n_egitim=48 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s12 n_egitim=32 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s13 n_egitim=16 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s13 n_egitim=16 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s13 n_egitim=48 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s13 n_egitim=32 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s14 n_egitim=16 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s14 n_egitim=16 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s14 n_egitim=48 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s14 n_egitim=32 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s15 n_egitim=16 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s15 n_egitim=16 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s15 n_egitim=48 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s15 n_egitim=32 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s16 n_egitim=16 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s16 n_egitim=16 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s16 n_egitim=48 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s16 n_egitim=32 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s17 n_egitim=16 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s17 n_egitim=16 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s17 n_egitim=48 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s17 n_egitim=32 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s18 n_egitim=16 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s18 n_egitim=16 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s18 n_egitim=48 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s18 n_egitim=32 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s19 n_egitim=16 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s19 n_egitim=16 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s19 n_egitim=48 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s19 n_egitim=32 ∈ [16,48] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s10 egitim_sure_sn=24.26 ∈ [1,385.6] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s10 egitim_sure_sn=28.01 ∈ [1,385.6] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s10 egitim_sure_sn=51.77 ∈ [1,385.6] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s10 egitim_sure_sn=183.6 ∈ [1,385.6] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s11 egitim_sure_sn=27.85 ∈ [1,385.6] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s11 egitim_sure_sn=31.06 ∈ [1,385.6] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s11 egitim_sure_sn=50.8 ∈ [1,385.6] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s11 egitim_sure_sn=106.6 ∈ [1,385.6] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s12 egitim_sure_sn=24.81 ∈ [1,385.6] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s12 egitim_sure_sn=24.59 ∈ [1,385.6] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s12 egitim_sure_sn=50.65 ∈ [1,385.6] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s12 egitim_sure_sn=131.3 ∈ [1,385.6] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s13 egitim_sure_sn=25.48 ∈ [1,385.6] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s13 egitim_sure_sn=28.75 ∈ [1,385.6] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s13 egitim_sure_sn=51.2 ∈ [1,385.6] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s13 egitim_sure_sn=145.2 ∈ [1,385.6] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s14 egitim_sure_sn=23.45 ∈ [1,385.6] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s14 egitim_sure_sn=28.34 ∈ [1,385.6] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s14 egitim_sure_sn=51.3 ∈ [1,385.6] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s14 egitim_sure_sn=150.4 ∈ [1,385.6] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s15 egitim_sure_sn=27.69 ∈ [1,385.6] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s15 egitim_sure_sn=24.14 ∈ [1,385.6] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s15 egitim_sure_sn=56.41 ∈ [1,385.6] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s15 egitim_sure_sn=182.7 ∈ [1,385.6] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s16 egitim_sure_sn=25.76 ∈ [1,385.6] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s16 egitim_sure_sn=24.31 ∈ [1,385.6] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s16 egitim_sure_sn=51.77 ∈ [1,385.6] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s16 egitim_sure_sn=121.4 ∈ [1,385.6] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s17 egitim_sure_sn=26.16 ∈ [1,385.6] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s17 egitim_sure_sn=26.18 ∈ [1,385.6] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s17 egitim_sure_sn=51.2 ∈ [1,385.6] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s17 egitim_sure_sn=173.7 ∈ [1,385.6] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s18 egitim_sure_sn=28.38 ∈ [1,385.6] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s18 egitim_sure_sn=29.81 ∈ [1,385.6] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s18 egitim_sure_sn=52.17 ∈ [1,385.6] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s18 egitim_sure_sn=187.2 ∈ [1,385.6] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s19 egitim_sure_sn=26.13 ∈ [1,385.6] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s19 egitim_sure_sn=24.51 ∈ [1,385.6] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s19 egitim_sure_sn=50.45 ∈ [1,385.6] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s19 egitim_sure_sn=121.3 ∈ [1,385.6] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s10 secim_sure_sn=0.481 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s10 secim_sure_sn=0.373 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s10 secim_sure_sn=0.432 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s10 secim_sure_sn=0.714 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s11 secim_sure_sn=0.407 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s11 secim_sure_sn=0.381 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s11 secim_sure_sn=0.417 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s11 secim_sure_sn=0.717 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s12 secim_sure_sn=0.441 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s12 secim_sure_sn=0.367 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s12 secim_sure_sn=0.361 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s12 secim_sure_sn=0.74 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s13 secim_sure_sn=0.39 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s13 secim_sure_sn=0.411 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s13 secim_sure_sn=0.38 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s13 secim_sure_sn=0.73 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s14 secim_sure_sn=0.348 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s14 secim_sure_sn=0.363 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s14 secim_sure_sn=0.415 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s14 secim_sure_sn=0.727 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s15 secim_sure_sn=0.352 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s15 secim_sure_sn=0.362 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s15 secim_sure_sn=0.385 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s15 secim_sure_sn=0.669 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s16 secim_sure_sn=0.329 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s16 secim_sure_sn=0.28 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s16 secim_sure_sn=0.466 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s16 secim_sure_sn=0.625 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s17 secim_sure_sn=0.326 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s17 secim_sure_sn=0.366 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s17 secim_sure_sn=0.363 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s17 secim_sure_sn=0.587 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s18 secim_sure_sn=0.381 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s18 secim_sure_sn=0.369 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s18 secim_sure_sn=0.441 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s18 secim_sure_sn=0.746 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | kmeans_sst2/s19 secim_sure_sn=0.415 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | kmeans_cr/s19 secim_sure_sn=0.365 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | kmeans_trec/s19 secim_sure_sn=0.372 ∈ [0,120] |
+| 🟢 OK | ikincil_aralik | kmeans_agnews/s19 secim_sure_sn=0.715 ∈ [0,120] |
+
+yazıldı: <WS>\sonuclar\beklenti-tur2a-asama3.md

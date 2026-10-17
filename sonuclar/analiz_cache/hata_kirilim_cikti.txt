@@ -1,0 +1,475 @@
+﻿[yazildi] <WS>\sonuclar\hata-kirilim.csv (40 satir)
+
+=== 0. Denge kontrolu (secim.json sinif_basina) ===
+       dengeli      
+           sum count
+veri                
+agnews      10    10
+cr          10    10
+sst2        10    10
+trec        10    10
+acc_kontrol == val_acc: True
+
+=== 1. Seed varyansi ===
+           ort     std     min     max  aralik  medyan
+veri                                                  
+agnews  0.8362  0.0157  0.8030  0.8590  0.0560  0.8365
+cr      0.8831  0.0401  0.7781  0.9142  0.1361  0.8964
+sst2    0.8825  0.0161  0.8532  0.9002  0.0470  0.8882
+trec    0.7866  0.0189  0.7593  0.8190  0.0597  0.7854
+sst2: siralama (seed:acc)  s3:0.8532, s1:0.8635, s5:0.8670, s8:0.8796, s4:0.8853, s0:0.8911, s7:0.8933, s2:0.8956, s9:0.8956, s6:0.9002
+  en kotu s3 z=-1.82; digerlerinin ort=0.8857 std=0.0131
+cr: siralama (seed:acc)  s8:0.7781, s9:0.8609, s2:0.8817, s6:0.8846, s4:0.8964, s1:0.8964, s3:0.9024, s7:0.9053, s0:0.9112, s5:0.9142
+  en kotu s8 z=-2.62; digerlerinin ort=0.8948 std=0.0167
+trec: siralama (seed:acc)  s1:0.7593, s2:0.7649, s0:0.7724, s6:0.7817, s3:0.7854, s8:0.7854, s7:0.7892, s4:0.7966, s9:0.8116, s5:0.8190
+  en kotu s1 z=-1.44; digerlerinin ort=0.7896 std=0.0173
+agnews: siralama (seed:acc)  s2:0.8030, s8:0.8210, s4:0.8320, s7:0.8340, s5:0.8360, s6:0.8370, s3:0.8430, s0:0.8470, s1:0.8500, s9:0.8590
+  en kotu s2 z=-2.11; digerlerinin ort=0.8399 std=0.0112
+
+=== 2. Kume ozellikleri vs val_acc: veri ici Spearman rho (p) n=10 ===
+                             sst2            cr          trec        agnews      havuz_n40 ort_rho  isaret+
+uzunluk_ort          +0.25 (0.49)  -0.27 (0.45)  +0.08 (0.83)  +0.54 (0.11)  +0.12 (0.443)   +0.15        3
+uzunluk_std          +0.18 (0.63)  -0.49 (0.15)  +0.32 (0.37)  +0.44 (0.20)  +0.10 (0.541)   +0.11        3
+uzunluk_z            +0.25 (0.49)  -0.27 (0.45)  +0.08 (0.83)  +0.54 (0.11)  +0.12 (0.443)   +0.15        3
+tipiklik_ort         -0.28 (0.43)  +0.15 (0.68)  +0.06 (0.87)  -0.27 (0.45)  -0.02 (0.913)   -0.08        2
+tipiklik_min         +0.53 (0.12)  -0.04 (0.92)  -0.01 (0.97)  +0.56 (0.09)  +0.31 (0.050)   +0.26        2
+marj_ort             -0.15 (0.69)  +0.12 (0.74)  -0.02 (0.95)  +0.04 (0.91)  +0.09 (0.571)   -0.00        2
+n_marj_negatif       -0.14 (0.70)  -0.01 (0.97)  +0.01 (0.97)  -0.01 (0.97)  -0.11 (0.501)   -0.04        1
+yogunluk_ort         -0.42 (0.23)  -0.21 (0.56)  +0.24 (0.50)  -0.09 (0.80)  -0.12 (0.459)   -0.12        1
+yogunluk_min         +0.15 (0.68)  +0.12 (0.74)  -0.15 (0.68)  -0.35 (0.33)  -0.03 (0.854)   -0.06        2
+n_knn_uyumsuz        +0.03 (0.92)  -0.25 (0.49)  -0.06 (0.86)  -0.36 (0.31)  -0.17 (0.308)   -0.16        1
+cesitlilik_ic        +0.31 (0.38)  -0.04 (0.92)  +0.16 (0.66)  +0.01 (0.99)  +0.09 (0.586)   +0.11        3
+kapsama              -0.21 (0.57)  +0.18 (0.61)  +0.26 (0.47)  -0.24 (0.51)  +0.04 (0.808)   +0.00        2
+kapsama_min_sinif    +0.06 (0.87)  +0.57 (0.08)  +0.70 (0.02)  -0.47 (0.17)  +0.25 (0.121)   +0.22        3
+merkez_ayrim         +0.00 (1.00)  -0.16 (0.66)  -0.27 (0.45)  -0.14 (0.70)  -0.13 (0.414)   -0.14        0
+merkez_ayrim_min     +0.00 (1.00)  -0.16 (0.66)  +0.39 (0.27)  -0.73 (0.02)  -0.17 (0.288)   -0.13        1
+merkez_hiza          +0.13 (0.71)  +0.15 (0.69)  +0.10 (0.78)  -0.25 (0.49)  +0.07 (0.680)   +0.03        3
+max_ikili_benzerlik  -0.24 (0.50)  -0.21 (0.57)  +0.14 (0.70)  +0.20 (0.58)  -0.04 (0.822)   -0.03        2
+vekil_ncm_havuz      +0.29 (0.42)  -0.03 (0.93)  +0.50 (0.14)  -0.06 (0.87)  +0.22 (0.169)   +0.17        2
+vekil_lr_havuz       +0.47 (0.17)  +0.15 (0.69)  +0.55 (0.10)  -0.08 (0.83)  +0.35 (0.025)   +0.27        3
+tani_lr_val          +0.70 (0.02)  +0.49 (0.15)  +0.32 (0.37)  -0.16 (0.65)  +0.44 (0.004)   +0.34        3
+
+=== 2b. Ozellik ort (veri bazinda) ===
+veri                  agnews       cr     sst2     trec
+uzunluk_ort          37.5000  19.7812  20.0125  10.0896
+uzunluk_std           8.9132  11.1863   9.8517   4.0900
+uzunluk_z            -0.0346   0.0407   0.0746  -0.0347
+tipiklik_ort          0.3173   0.4756   0.5140   0.4508
+tipiklik_min          0.1104   0.2528   0.2703   0.1383
+marj_ort              0.1228   0.1299   0.0840   0.0617
+n_marj_negatif        4.6000   1.4000   2.3000  12.2000
+yogunluk_ort          0.3947   0.5867   0.5382   0.4862
+yogunluk_min          0.2816   0.4596   0.3928   0.3390
+n_knn_uyumsuz         3.9000   1.6000   2.7000  18.5000
+cesitlilik_ic         0.9012   0.7738   0.7332   0.7925
+kapsama               0.2467   0.4035   0.4117   0.3602
+kapsama_min_sinif     0.2260   0.3775   0.4004   0.2656
+merkez_ayrim          0.7767   0.4933   0.3690   0.5709
+merkez_ayrim_min      0.6589   0.4933   0.3690   0.4232
+merkez_hiza           0.6899   0.8370   0.8593   0.8132
+max_ikili_benzerlik   0.4273   0.5547   0.5345   0.6771
+vekil_ncm_havuz       0.7349   0.8367   0.7977   0.5520
+vekil_lr_havuz        0.7311   0.8330   0.7957   0.5597
+tani_lr_val           0.7256   0.8352   0.8053   0.5707
+
+=== 3. Sinif bazinda kirilim ===
+-- sst2 sinif dogrulugu (seed'ler arasi) --
+                    ort     std     min     max
+acc_s0_negative  0.8752  0.0419  0.7991  0.9229
+acc_s1_positive  0.8894  0.0375  0.8108  0.9324
+   karisiklik (10 seed toplam, satir=gercek, satir-normalize):
+          negative  positive
+negative     0.875     0.125
+positive     0.111     0.889
+   en buyuk karisikliklar (gercek->tahmin, hata kutlesi payi): negative->positive: 534 (52.1%); positive->negative: 491 (47.9%)
+-- cr sinif dogrulugu (seed'ler arasi) --
+                    ort     std    min     max
+acc_s0_negative  0.8512  0.0468  0.748  0.9187
+acc_s1_positive  0.9014  0.0782  0.707  0.9628
+   karisiklik (10 seed toplam, satir=gercek, satir-normalize):
+          negative  positive
+negative     0.851     0.149
+positive     0.099     0.901
+   en buyuk karisikliklar (gercek->tahmin, hata kutlesi payi): positive->negative: 212 (53.7%); negative->positive: 183 (46.3%)
+-- trec sinif dogrulugu (seed'ler arasi) --
+                ort     std     min     max
+acc_s0_DESC  0.5939  0.1167  0.4087  0.7652
+acc_s1_ENTY  0.7419  0.0799  0.5565  0.8387
+acc_s2_ABBR  0.8750  0.1179  0.6250  1.0000
+acc_s3_HUM   0.8339  0.0591  0.7025  0.8926
+acc_s4_NUM   0.9244  0.0432  0.8372  0.9767
+acc_s5_LOC   0.9012  0.0599  0.7927  0.9878
+   karisiklik (10 seed toplam, satir=gercek, satir-normalize):
+       DESC   ENTY   ABBR    HUM    NUM    LOC
+DESC  0.594  0.187  0.153  0.017  0.037  0.011
+ENTY  0.127  0.742  0.045  0.056  0.006  0.024
+ABBR  0.075  0.050  0.875  0.000  0.000  0.000
+HUM   0.021  0.083  0.002  0.834  0.006  0.054
+NUM   0.020  0.048  0.001  0.001  0.924  0.006
+LOC   0.016  0.068  0.001  0.012  0.001  0.901
+   en buyuk karisikliklar (gercek->tahmin, hata kutlesi payi): DESC->ENTY: 215 (18.8%); DESC->ABBR: 176 (15.4%); ENTY->DESC: 157 (13.7%); HUM->ENTY: 100 (8.7%)
+-- agnews sinif dogrulugu (seed'ler arasi) --
+                    ort     std    min    max
+acc_s0_World     0.8856  0.0315  0.828  0.920
+acc_s1_Sports    0.9668  0.0161  0.936  0.988
+acc_s2_Business  0.7968  0.0573  0.680  0.852
+acc_s3_Sci/Tech  0.6956  0.0778  0.556  0.800
+   karisiklik (10 seed toplam, satir=gercek, satir-normalize):
+          World  Sports  Business  Sci/Tech
+World     0.886   0.043     0.036     0.035
+Sports    0.019   0.967     0.010     0.005
+Business  0.058   0.024     0.797     0.122
+Sci/Tech  0.097   0.012     0.196     0.696
+   en buyuk karisikliklar (gercek->tahmin, hata kutlesi payi): Sci/Tech->Business: 490 (29.9%); Business->Sci/Tech: 304 (18.6%); Sci/Tech->World: 242 (14.8%); Business->World: 145 (8.9%)
+
+=== 4. Kalibrasyon ===
+           ece         guven_ort         guven_dogru         guven_yanlis             auc         val_acc        
+          mean     std      mean     std        mean     std         mean     std    mean     std    mean     std
+veri                                                                                                             
+agnews  0.0396  0.0169    0.8100  0.0213      0.8394  0.0225       0.6595  0.0307  0.9577  0.0069  0.8362  0.0157
+cr      0.0381  0.0137    0.8982  0.0354      0.9112  0.0298       0.8027  0.0469  0.9456  0.0149  0.8831  0.0401
+sst2    0.0327  0.0104    0.8769  0.0218      0.8914  0.0211       0.7668  0.0185  0.9468  0.0126  0.8825  0.0161
+trec    0.0719  0.0168    0.8395  0.0155      0.8735  0.0143       0.7136  0.0210  0.9573  0.0093  0.7866  0.0189
+  sst2: spearman(ece, val_acc)=+0.14  spearman(auc, val_acc)=+0.80
+  cr: spearman(ece, val_acc)=-0.66  spearman(auc, val_acc)=+0.47
+  trec: spearman(ece, val_acc)=-0.81  spearman(auc, val_acc)=+0.77
+  agnews: spearman(ece, val_acc)=+0.62  spearman(auc, val_acc)=+0.72
+  ikili: oracle-esik acc ve pozitif tahmin orani (val pozitif orani: sst2 444/872=0.509, cr 215/338=0.636)
+veri  seed  val_acc    auc  tani_oracle_esik_acc  pozitif_tahmin_orani
+sst2     0   0.8911 0.9558                0.9025                0.5424
+sst2     1   0.8635 0.9292                0.8716                0.5516
+sst2     2   0.8956 0.9507                0.9014                0.5080
+sst2     3   0.8532 0.9246                0.8658                0.4633
+sst2     4   0.8853 0.9534                0.8991                0.5298
+sst2     5   0.8670 0.9337                0.8796                0.5734
+sst2     6   0.9002 0.9557                0.9037                0.4851
+sst2     7   0.8933 0.9567                0.9025                0.4828
+sst2     8   0.8796 0.9501                0.8876                0.4782
+sst2     9   0.8956 0.9576                0.9014                0.5264
+  cr     0   0.9112 0.9536                0.9142                0.6716
+  cr     1   0.8964 0.9582                0.9083                0.6509
+  cr     2   0.8817 0.9499                0.9112                0.5769
+  cr     3   0.9024 0.9566                0.9112                0.6331
+  cr     4   0.8964 0.9564                0.9053                0.6391
+  cr     5   0.9142 0.9510                0.9201                0.6746
+  cr     6   0.8846 0.9303                0.9053                0.7041
+  cr     7   0.9053 0.9445                0.9083                0.6479
+  cr     8   0.7781 0.9103                0.8609                0.4852
+  cr     9   0.8609 0.9457                0.8935                0.5917
+
+=== 5. Hiz / bellek ===
+       egitim_sn              toplam_sn               vram_egitim_mb                 vram_ayrilan_mb                
+            mean   min    max      mean    min    max           mean     min     max            mean     min     max
+veri                                                                                                                
+agnews     120.4  81.3  166.7     212.0  172.8  258.2         2130.8  2122.0  2140.2          2379.4  2292.0  2674.0
+cr          31.6  22.2   41.3      48.2   39.0   57.9         2113.4  2102.2  2136.4          2298.2  2278.0  2320.0
+sst2        31.7  28.7   39.5      57.1   54.2   64.6         2111.4  2103.0  2137.6          2307.2  2296.0  2330.0
+trec        56.0  52.1   62.7      72.2   68.6   79.2         2103.4  2101.3  2105.8          2318.4  2312.0  2332.0
+
+=== 6. En kotu 2 vs en iyi 2 seed (veri basina) ===
+-- sst2 --
+ seed  val_acc  uzunluk_ort  tipiklik_ort  marj_ort  n_marj_negatif  yogunluk_ort  n_knn_uyumsuz  cesitlilik_ic  kapsama  merkez_ayrim  merkez_hiza  vekil_lr_havuz  tani_lr_val
+    3   0.8532      19.4375        0.5114    0.0706               3        0.5434              3         0.7247   0.4093        0.3361       0.8454          0.7618       0.7764
+    1   0.8635      20.2500        0.5358    0.1136               1        0.5632              1         0.6999   0.4130        0.4402       0.8629          0.7865       0.7810
+    9   0.8956      16.9375        0.5053    0.1267               0        0.5315              1         0.7503   0.4220        0.4766       0.8631          0.8465       0.8727
+    6   0.9002      23.8750        0.4849    0.0671               3        0.5078              3         0.7705   0.3944        0.3576       0.8498          0.7917       0.8108
+   10-seed ort: {'val_acc': 0.8825, 'uzunluk_ort': 20.0125, 'tipiklik_ort': 0.514, 'marj_ort': 0.084, 'n_marj_negatif': 2.3, 'yogunluk_ort': 0.5382, 'n_knn_uyumsuz': 2.7, 'cesitlilik_ic': 0.7332, 'kapsama': 0.4117, 'merkez_ayrim': 0.369, 'merkez_hiza': 0.8593, 'vekil_lr_havuz': 0.7957, 'tani_lr_val': 0.8053}
+-- cr --
+ seed  val_acc  uzunluk_ort  tipiklik_ort  marj_ort  n_marj_negatif  yogunluk_ort  n_knn_uyumsuz  cesitlilik_ic  kapsama  merkez_ayrim  merkez_hiza  vekil_lr_havuz  tani_lr_val
+    8   0.7781      23.2500        0.4627    0.0722               3        0.5724              4         0.7480   0.3870        0.3971       0.7874          0.7014       0.7071
+    9   0.8609      22.7500        0.4418    0.1161               1        0.6049              1         0.8077   0.3956        0.5159       0.8152          0.8188       0.8195
+    0   0.9112      22.2500        0.4589    0.0924               2        0.5790              1         0.7865   0.3995        0.3884       0.8217          0.8104       0.8402
+    5   0.9142      19.6875        0.4796    0.1485               1        0.5660              1         0.7482   0.4016        0.5192       0.8156          0.8558       0.8550
+   10-seed ort: {'val_acc': 0.8831, 'uzunluk_ort': 19.7812, 'tipiklik_ort': 0.4756, 'marj_ort': 0.1299, 'n_marj_negatif': 1.4, 'yogunluk_ort': 0.5867, 'n_knn_uyumsuz': 1.6, 'cesitlilik_ic': 0.7738, 'kapsama': 0.4035, 'merkez_ayrim': 0.4933, 'merkez_hiza': 0.837, 'vekil_lr_havuz': 0.833, 'tani_lr_val': 0.8352}
+-- trec --
+ seed  val_acc  uzunluk_ort  tipiklik_ort  marj_ort  n_marj_negatif  yogunluk_ort  n_knn_uyumsuz  cesitlilik_ic  kapsama  merkez_ayrim  merkez_hiza  vekil_lr_havuz  tani_lr_val
+    1   0.7593       9.3125        0.4843    0.0848              10        0.5000             14         0.7641   0.3684        0.5801       0.8414          0.5703       0.5840
+    2   0.7649      10.4375        0.4440    0.0623              10        0.4842             23         0.7956   0.3534        0.5885       0.8032          0.5641       0.5746
+    9   0.8116      10.5208        0.4634    0.0648              12        0.5020             19         0.7812   0.3621        0.5477       0.8247          0.5693       0.6007
+    5   0.8190       9.1875        0.4625    0.0746               9        0.4885             18         0.7857   0.3726        0.5957       0.8273          0.5849       0.5914
+   10-seed ort: {'val_acc': 0.7866, 'uzunluk_ort': 10.0896, 'tipiklik_ort': 0.4508, 'marj_ort': 0.0617, 'n_marj_negatif': 12.2, 'yogunluk_ort': 0.4862, 'n_knn_uyumsuz': 18.5, 'cesitlilik_ic': 0.7925, 'kapsama': 0.3602, 'merkez_ayrim': 0.5709, 'merkez_hiza': 0.8132, 'vekil_lr_havuz': 0.5597, 'tani_lr_val': 0.5707}
+-- agnews --
+ seed  val_acc  uzunluk_ort  tipiklik_ort  marj_ort  n_marj_negatif  yogunluk_ort  n_knn_uyumsuz  cesitlilik_ic  kapsama  merkez_ayrim  merkez_hiza  vekil_lr_havuz  tani_lr_val
+    2    0.803      36.8125        0.3241    0.1192               6        0.4058              7         0.9058   0.2550        0.7625       0.7095          0.7394        0.728
+    8    0.821      34.4688        0.3297    0.1528               2        0.3996              2         0.8959   0.2519        0.8239       0.7104          0.7530        0.757
+    1    0.850      37.9062        0.3357    0.1353               5        0.3921              5         0.8932   0.2478        0.7767       0.7182          0.7480        0.753
+    9    0.859      38.5000        0.3080    0.1310               1        0.3881              1         0.9059   0.2471        0.7592       0.6746          0.7515        0.740
+   10-seed ort: {'val_acc': 0.8362, 'uzunluk_ort': 37.5, 'tipiklik_ort': 0.3173, 'marj_ort': 0.1228, 'n_marj_negatif': 4.6, 'yogunluk_ort': 0.3947, 'n_knn_uyumsuz': 3.9, 'cesitlilik_ic': 0.9012, 'kapsama': 0.2467, 'merkez_ayrim': 0.7767, 'merkez_hiza': 0.6899, 'vekil_lr_havuz': 0.7311, 'tani_lr_val': 0.7256}
+
+=== 7. Ornek duzeyi: CR s8 ve karsilastirma seed'leri ===
+-- sst2 s3 val_acc=0.8532 --
+           label  uzunluk  tipiklik   marj  yogunluk  knn_ayni_oran                                                                                       metin
+havuz_idx                                                                                                                                                      
+307            1       24     0.504  0.006     0.492            0.6  a suffocating rape-payback horror show that hinges on the subgenre 's most enabling victim
+5538           1       24     0.534  0.103     0.551            0.9  art-house to the core , read my lips is a genre-curling crime story that revives the free-
+542            1       20     0.598  0.156     0.588            1.0  it 's a fine , focused piece of work that reopens an interesting controversy and never suc
+4894           1       14     0.477  0.044     0.554            0.9                    a solid cast , assured direction and complete lack of modern day irony .
+5657           1        5     0.579  0.256     0.614            1.0                                                                  it 's always enthralling .
+2659           1       23     0.560  0.059     0.614            1.0  fast and funny , an action cartoon that 's suspenseful enough for older kids but not too s
+3671           1       13     0.521  0.054     0.592            0.9                a fascinating , unnerving examination of the delusions of one unstable man .
+5454           1       15     0.188  0.021     0.373            0.5             once folks started hanging out at the barbershop , they never wanted to leave .
+874            0       31     0.634  0.068     0.583            0.6  this mild-mannered farce , directed by one of its writers , john c. walsh , is corny in a 
+6138           0       24     0.370 -0.022     0.440            0.4  for the future , one hopes mr. plympton will find room for one more member of his little b
+3803           0        4     0.406  0.115     0.447            0.8                                                                   feral and uncomfortable .
+1447           0        7     0.445 -0.038     0.491            0.3                                            remember back when thrillers actually thrilled ?
+4929           0       30     0.686  0.231     0.683            1.0  it looks like an action movie , but it 's so poorly made , on all levels , that it does n'
+6325           0       12     0.522  0.056     0.532            0.6                          i have n't seen such self-amused trash since freddy got fingered .
+6398           0       36     0.582  0.064     0.606            0.6  not counting a few gross-out comedies i 've been trying to forget , this is the first film
+3385           0       29     0.576 -0.043     0.535            0.4  ` cq may one day be fondly remembered as roman coppola 's brief pretentious period before 
+-- sst2 s6 val_acc=0.9002 --
+           label  uzunluk  tipiklik   marj  yogunluk  knn_ayni_oran                                                                                       metin
+havuz_idx                                                                                                                                                      
+1189           1       39     0.555 -0.019     0.606            0.5  adolescents will be adequately served by the movie 's sophomoric blend of shenanigans and 
+5411           1       25     0.460  0.100     0.437            0.9  canada 's arctic light shines bright on this frozen tundra soap opera that breathes extrao
+925            1       17     0.464  0.126     0.481            0.9    the early and middle passages are surprising in how much they engage and even touch us .
+6069           1       49     0.557  0.028     0.524            0.4  -lrb- clooney 's -rrb- debut can be accused of being a bit undisciplined , but it has a tr
+3753           1       32     0.658  0.039     0.625            0.8  there are n't many conclusive answers in the film , but there is an interesting story of p
+2560           1       33     0.360 -0.022     0.457            0.4  the fourth `` pokemon '' is a diverting -- if predictable -- adventure suitable for a mati
+6038           1       26     0.393  0.032     0.425            0.5  unlike most anime , whose most ardent fans outside japan seem to be introverted young men 
+4341           1       10     0.556  0.155     0.618            1.0                            spielberg 's realization of a near-future america is masterful .
+1543           0       24     0.264 -0.037     0.405            0.7  maybe you 'll be lucky , and there 'll be a power outage during your screening so you can 
+3357           0       13     0.456  0.079     0.456            0.7                       please , someone , stop eric schaeffer before he makes another film .
+2697           0       20     0.378  0.167     0.434            1.0  michele is a such a brainless flibbertigibbet that it 's hard to take her spiritual quest 
+1018           0       19     0.571  0.005     0.589            0.7  call me a cynic , but there 's something awfully deadly about any movie with a life-affirm
+6298           0       34     0.495  0.134     0.485            0.9  the trouble with making this queen a thoroughly modern maiden is that it also makes her ap
+557            0       21     0.653  0.146     0.587            0.9  like the hanks character , he 's a slow study : the action is stilted and the tabloid ener
+5911           0        6     0.425  0.014     0.461            0.4                                                         bottom-rung new jack city wannabe .
+321            0       14     0.513  0.127     0.534            0.8                              it 's not a motion picture ; it 's an utterly static picture .
+-- cr s8 val_acc=0.7781 --
+           label  uzunluk  tipiklik   marj  yogunluk  knn_ayni_oran                                                                                       metin
+havuz_idx                                                                                                                                                      
+201            1       61     0.635  0.090     0.633            1.0  i am now staring at an array of stuff including zen micro player , stereo earbud headphone
+2375           1       20     0.325  0.104     0.597            0.6  i like some local stations , stern , and npr , and so the radio seemed like a great option
+747            1       14     0.718  0.156     0.742            0.9                otherwise , i am extremely please with the creative zen micro 5gb mp3 player
+322            1       42     0.354  0.072     0.617            0.8  using the software itunes is relatively simple , you just plug the usb cable in , wait you
+537            1       10     0.612  0.199     0.648            1.0                                               2 it is easy enough for my grandmother to use
+335            1       26     0.413  0.010     0.546            0.8  the box is upstairs , and in the farthest room i get connected at 11 18m speed that is sim
+1763           1        8     0.394 -0.008     0.526            0.6                                                          the memory ( 40 gb ) is staggering
+713            1       13     0.611  0.145     0.633            1.0                                 it works well with my vip adapter , which is also a linksys
+614            0       13     0.247  0.074     0.521            0.8                                         that ' s when it went from oder less , to odorous !
+764            0       43     0.596  0.107     0.579            0.8  putting the micro into your pocket could trigger just about anything ( unless the hold fea
+878            0       37     0.351  0.044     0.503            0.3  sometimes the pictures are on the dark side , but i ' m able to fix that using the photosh
+1392           0       17     0.467  0.170     0.551            0.4         the downside being that the tito can only connect at 802 11b speeds and not 802 11g
+1244           0       23     0.509 -0.063     0.568            0.3  the karma is only 5 more , it ' s small , had a 20 gig drive and supports more formats inc
+495            0        9     0.401  0.087     0.462            1.0                                                      now i know why they are pieces of junk
+1800           0       19     0.388  0.145     0.434            0.8  luckily the soft start helped before it took the wood and tossed it or worse case , a fing
+2092           0       17     0.382 -0.176     0.598            0.0                            it could be a little bit bigger , but it ' s easy to get used to
+-- cr s5 val_acc=0.9142 --
+           label  uzunluk  tipiklik   marj  yogunluk  knn_ayni_oran                                                                                       metin
+havuz_idx                                                                                                                                                      
+1929           1       17     0.571  0.065     0.522            0.7                      there is an alarm , i still havent used it yet , but it should be good
+1119           1       11     0.339 -0.006     0.542            0.7                                  this router works at 54mbps that ' s megabyte not kilobyte
+1461           1       23     0.638  0.105     0.637            0.8  overall , the micro is a solid device and i haven ' t fell into a problem with it yet knoc
+848            1       23     0.595  0.124     0.544            0.4  remote you can stand it on end ( harder to lose ) , and it ' s far better designed than th
+2358           1        6     0.687  0.249     0.764            1.0                                                                   this is a great product !
+335            1       26     0.413  0.010     0.546            0.8  the box is upstairs , and in the farthest room i get connected at 11 18m speed that is sim
+1179           1       34     0.543  0.124     0.597            1.0  the same 4mp chip from the 4500 camera , plus a 3x zoom with the ability to expand upon th
+232            1       21     0.449  0.104     0.531            0.9  i actually took a friends word on it and went with this champ when registering and i am gl
+1470           0       11     0.257  0.228     0.509            1.0                                   they have the worst service of any of the major companies
+2102           0       16     0.524  0.239     0.637            0.9  the headphone jack failure seems to occur just about when the warranty period is to expire
+23             0       21     0.526  0.167     0.536            1.0  creating playlists using the included software to minimize issue 3 was n ' t as easy as i 
+1743           0       18     0.229  0.070     0.525            0.7  but now that she is eating solids the odor is escaping out and we are constantly using fre
+959            0       11     0.473  0.218     0.530            0.9                        the only other problem was that security for the wireless connection
+977            0        9     0.423  0.308     0.550            1.0                                        first , it failed whenever connecting to get updates
+83             0       27     0.640  0.219     0.608            0.9  one bad thing though , i find the remote control a bit flimsy and i predict it will most p
+2177           0       41     0.368  0.148     0.477            0.8  i had a question about the pros and cons of turning off the norton firewall vs the windows
+-- trec s1 val_acc=0.7593 --
+           label  uzunluk  tipiklik   marj  yogunluk  knn_ayni_oran                                                                                       metin
+havuz_idx                                                                                                                                                      
+1672           0        9     0.297 -0.020     0.522            0.5                                               How does one correctly pronounce ` qigong ' ?
+1122           0        5     0.335 -0.046     0.348            0.4                                                                   What is graduate school ?
+4129           0       10     0.441 -0.039     0.455            0.4                                                        How does Cos Cob , CT get its name ?
+2593           0       10     0.441 -0.030     0.515            0.2                                         What are Kythnos , Siphnos , Seriphos and Mykonos ?
+4316           0       14     0.437  0.075     0.452            0.6                       What are those little blue reflectors in the middle of the road for ?
+1744           0        6     0.443 -0.127     0.519            0.0                                                                    What 's the Red Planet ?
+2658           0        6     0.385  0.037     0.414            0.7                                                             What is a mathematical factor ?
+88             0        7     0.366  0.002     0.444            0.6                                                              What is the meaning of Jesus ?
+4712           1       12     0.375 -0.095     0.462            0.4                         What Muhammad Ali maneuver was George Foreman the first victim of ?
+229            1       13     0.345  0.042     0.404            0.6                                       Which mosquito 's bite draws blood , DT NN CC DT NN .
+2199           1       10     0.563  0.040     0.522            0.7                                  What Ernest Hemingway novel had the working title Fiesta ?
+636            1       13     0.478  0.086     0.510            0.7                      What kind of animals are Dorsets , Lincolns , Oxfords and Southdowns ?
+1040           1       10     0.471  0.008     0.537            0.8                                     What Marx Brothers movie centers on a stolen painting ?
+3771           1       10     0.376 -0.055     0.487            0.4                                            What was lost and regained by poet John Milton ?
+4500           1        9     0.541  0.024     0.600            0.4                                                  In what war was the first submarine used ?
+846            1       15     0.515 -0.025     0.480            0.6           What sports event is Meyer Wolfsheim supposed to have fixed in The Great Gatsby ?
+1149           2       15     0.456  0.048     0.414            0.3                            What do the letters ZIP stand for in the phrase `` ZIP code '' ?
+3618           2       12     0.556  0.070     0.460            0.4                                        What does the T.S. stand for in T.S. Eliot 's name ?
+468            2        6     0.640  0.188     0.495            0.9                                                                  What does SIDS stand for ?
+4501           2        7     0.545  0.187     0.424            0.7                                                          CPR is the abbreviation for what ?
+3534           2        6     0.566  0.100     0.465            0.8                                                                 What does snafu stand for ?
+1693           2        6     0.543  0.150     0.558            0.4                                                                   What does CNN stand for ?
+2451           2       10     0.649  0.072     0.508            0.4                                                 What does A&W of root beer fame stand for ?
+2108           2       11     0.667  0.190     0.506            0.6                              What is the acronym for the National Bureau of Investigation ?
+4328           3        9     0.520  0.210     0.568            0.9                                                  Who was the prophet of the Jewish people ?
+1977           3       19     0.458  0.109     0.542            0.8  Who played for the Chicago Bears , Houston Oilers and Oakland Raiders in a 26-year pro foo
+4575           3       12     0.653  0.228     0.587            0.8                              Who portrayed George M. Cohan in 1942 's Yankee Doodle Dandy ?
+3068           3        5     0.597  0.178     0.485            1.0                                                                        Who was Red Grange ?
+3595           3        7     0.597  0.221     0.536            1.0                                                      Who was Sherlock Holmes 's archenemy ?
+1071           3        7     0.369  0.182     0.583            0.9                                                           Name the lawyer for Randy Craft .
+4574           3        8     0.565  0.155     0.548            0.6                                           Who moderated the first Kennedy-Nixon TV debate ?
+393            3       16     0.483  0.174     0.494            0.6               Who danced into stardom with Fred Astaire in 1941 's You 'll Never Get Rich ?
+1877           4        7     0.467  0.032     0.587            0.4                                                        When was the first Barbie produced ?
+696            4       10     0.533  0.083     0.478            0.9                                                   How many fingers are used to draw a bow ?
+4798           4        8     0.382  0.131     0.395            0.5                                           How much did the Iran-Contra investigation cost ?
+2311           4        8     0.386  0.061     0.443            0.5                                                   When do MORMONS believe Christ was born ?
+2603           4       11     0.453  0.148     0.483            0.7                                                What 's men 's par on a 455-yard golf hole ?
+3010           4        9     0.557  0.175     0.559            0.5                                                 How many Russians have landed on the moon ?
+1540           4        5     0.333  0.082     0.425            0.8                                                                  When was Yemen reunified ?
+4578           4        5     0.410 -0.110     0.462            0.4                                                                 When was Nostradamus born ?
+1686           5        9     0.542  0.119     0.568            0.8                                                  What river does the Grand Coulee Dam dam ?
+2568           5        6     0.357 -0.009     0.403            0.1                                                             Where is your corpus callosum ?
+3428           5       13     0.373  0.099     0.451            0.6                                     Where could I go to take a ride on a steam locomotive ?
+3234           5        9     0.582  0.203     0.633            0.8                                                     Where is the largest dam in the world ?
+4764           5        6     0.534  0.192     0.703            0.9                                                           On what continent is Mozambique ?
+2231           5        9     0.613  0.232     0.582            0.9                                                     What is the snowiest city in the U.S. ?
+2714           5       12     0.606  0.200     0.552            1.0                      What natural attractions draw the most visitors in the United States ?
+1204           5        5     0.439  0.098     0.431            0.8                                                                        Where is Ocho Rios ?
+-- trec s5 val_acc=0.8190 --
+           label  uzunluk  tipiklik   marj  yogunluk  knn_ayni_oran                                                                                 metin
+havuz_idx                                                                                                                                                
+114            0       11     0.403  0.026     0.426            0.2                    What is the historical relationship of Catholic Church and bingo ?
+3488           0        8     0.373  0.038     0.465            0.7                                                     What is `` cat scratch fever '' ?
+3960           0       18     0.161 -0.198     0.432            0.3  How can I call a friend in another country when I do not know the telephone number ?
+3637           0        8     0.538  0.060     0.494            0.2                                                What is the history of the hairdryer ?
+1341           0        6     0.330 -0.003     0.389            0.2                                                      Why are haunted houses popular ?
+1323           0        8     0.474  0.102     0.531            0.2                                                      What is the origin of the atom ?
+935            0       15     0.495  0.039     0.453            0.3                   What is the origin of the term `` The Brooklyn Side '' in bowling ?
+2042           0        4     0.381  0.024     0.389            0.8                                                                   What is hypertext ?
+945            1        7     0.517 -0.019     0.516            0.5                                                    What is California 's state bird ?
+3865           1       10     0.432  0.023     0.505            0.7                                   What 's the most extensively grown and eaten food ?
+1928           1        9     0.458  0.012     0.491            0.6                                            What are the names of the different toes ?
+3104           1        6     0.407  0.021     0.410            0.3                                                     What does Knight Ridder publish ?
+3881           1        9     0.415  0.061     0.437            0.4                                             What was the sequel to The Pink Panther ?
+1799           1       11     0.287 -0.085     0.455            0.4                                What does the method called `` cold fusion '' create ?
+460            1       10     0.547 -0.026     0.551            0.4                                              What was the name of Betty Boop 's dog ?
+50             1       11     0.459 -0.047     0.488            0.6                                   What 's the only color Johnny Cash wears on stage ?
+1568           2        8     0.628  0.184     0.470            0.6                                          What is the abbreviation of General Motors ?
+1693           2        6     0.543  0.150     0.558            0.4                                                             What does CNN stand for ?
+468            2        6     0.640  0.188     0.495            0.9                                                            What does SIDS stand for ?
+2130           2       13     0.632  0.177     0.548            0.5          What is the abbreviated term used for the National Bureau of Investigation ?
+3860           2        6     0.573  0.110     0.443            0.2                                                             What does BMW stand for ?
+2234           2        6     0.560  0.093     0.455            0.4                                                          What does SHIELD stand for ?
+3659           2        6     0.551  0.076     0.428            0.5                                                              What does IQ stand for ?
+2317           2        8     0.656  0.192     0.512            0.7                                            What does the abbreviation IOC stand for ?
+1100           3       14     0.535  0.160     0.626            0.9                         Who was the king who was forced to agree to the Magna Carta ?
+340            3       18     0.318  0.021     0.383            1.0            Who declared : `` I am down on whores and I shan 't stop ripping them '' ?
+3281           3       10     0.362  0.059     0.443            0.3                                     What tennis player has the nickname `` Nasty '' ?
+2763           3        8     0.320 -0.069     0.476            0.5                                          What company sells the most greeting cards ?
+798            3       10     0.472  0.225     0.524            0.7                               Who is actress Goldie Hawn 's current actor boyfriend ?
+770            3       13     0.252  0.041     0.321            0.7                            What U.S. Congressman said : `` Keep the faith , baby '' .
+4122           3        6     0.502  0.063     0.513            0.7                                                         Who wrote The Ugly Duckling ?
+3515           3        8     0.559  0.183     0.535            0.8                                                    What is Jimmy Olsen 's full name ?
+3597           4       15     0.298  0.134     0.325            0.4  How many years of schooling after highschool does it take to become a neurosurgeon ?
+855            4       12     0.504  0.068     0.622            0.5                            How many home runs did Lou Gehrig have during his career ?
+3882           4        7     0.564  0.044     0.594            0.5                                                      How many people live in cities ?
+3163           4        9     0.474  0.014     0.580            0.4                                       When was the Brandenburg Gate in Berlin built ?
+1885           4       10     0.495  0.028     0.538            0.6                                      What year did nylon stockings first go on sale ?
+2497           4        9     0.409 -0.060     0.465            0.7                                                How far is it from Phoenix to Blythe ?
+4037           4        8     0.482  0.132     0.577            0.7                                           When did the last Americans leave Vietnam ?
+1175           4       14     0.530  0.154     0.476            0.9              How many rows of sprocket holes does a roll of 35-millimeter film have ?
+176            5        6     0.476  0.212     0.541            1.0                                                        Where is the Kalahari desert ?
+2997           5        8     0.171 -0.013     0.341            0.2                                                     Where can I find lyrics for R&B ?
+4105           5        6     0.499  0.180     0.484            0.8                                                              Where is the Taj Mahal ?
+2300           5        7     0.528  0.167     0.520            0.9                                        What state capital comes last alphabetically ?
+2944           5        9     0.441  0.093     0.401            0.1                                        Where does the song Anything Goes take place ?
+825            5        8     0.570  0.251     0.715            0.9                                           Name the largest country in South America .
+1686           5        9     0.542  0.119     0.568            0.8                                            What river does the Grand Coulee Dam dam ?
+1733           5        7     0.432  0.178     0.541            1.0                                                What are the biggest Indian airports ?
+-- agnews s2 val_acc=0.8030 --
+           label  uzunluk  tipiklik   marj  yogunluk  knn_ayni_oran                                                                                       metin
+havuz_idx                                                                                                                                                      
+12605          2       46     0.216 -0.043     0.297            0.4  Truckers call off strike following agreement with Govt NEW DELHI: The All India Motor Tran
+14101          2       37     0.224  0.026     0.323            0.8  INTERVIEW: Gwalia Has Been Approached By Gold Ops Buyers PERTH (Dow Jones)--Financially di
+92725          2       38     0.327  0.177     0.411            0.9  Industrial Production Leaps in October (Reuters) Reuters - U.S. industrial output leaped 0
+110490         2       39     0.424  0.091     0.484            0.9  Proctor  amp; Gamble, National Semiconductor move market higher By George Chamberlin , Dai
+64574          2       29     0.380  0.098     0.441            0.9  Is Oil Heading For \$100? NEW YORK - Yesterday, in writing about the rise in oil prices--w
+60904          2       31     0.380  0.168     0.463            1.0  United hopes debt plan will fly United Airlines reached an agreement with creditors that, 
+36645          2       40     0.256  0.108     0.384            1.0  Boeing lands 200 7E7 down payments Boeing has received down payments for up to 200 of its 
+115623         2       35     0.405 -0.037     0.402            0.3  Business: Sprint-Nextel Merger Washington Post business columnist Steven Pearlstein will b
+23600          3       27     0.358  0.217     0.434            0.9  Skype Puts VoIP on PDAs Internet telephony provider Skype Technologies has released a fina
+46069          3       54     0.209  0.050     0.281            0.4  USDA Expands Healthy Lunch Program By ALLISON SCHLESINGER    PITTSBURGH (AP) -- An expansi
+65971          3       25     0.379  0.209     0.437            1.0  Intel Developing Optical Connect for Laptops, Servers (PC World) PC World - Optical links 
+61088          3       39     0.371  0.161     0.466            0.9  IBM Announces New P5 Servers That Can Run Linux The up to 64-way eServer p5 595 will be th
+47123          3       41     0.148 -0.162     0.385            0.3  Study Reveals 'Demographic Catastrophe' in Darfur (Reuters) Reuters - Researchers called t
+45610          3       29     0.276 -0.025     0.355            0.3  Inspector General Says E.P.A. Rule Aids Polluters Legal actions against major polluters ha
+94154          3       43     0.135 -0.050     0.336            0.8  Humans born to be endurance runners: anthropologists LONDON - It #39;s our ability to run,
+45786          3       27     0.247  0.004     0.361            0.7  UK aims to be major space player Science minister Lord Sainsbury says the UK will remain k
+108804         1       47     0.342  0.151     0.381            1.0  The long goodbye It hit Julie Foudy not when she saw the 90,125 in the Rose Bowl for the f
+19317          1       29     0.459  0.239     0.365            1.0  Tremblay and Alexander tough it out Kathy Tremblay hoped to score a top-five finish in yes
+24965          1       40     0.516  0.320     0.471            0.8  Great matchup to end US Open Roger Federer -- and the summer #39;s best performer -- Lleyt
+97173          1       39     0.349  0.188     0.360            1.0  Injuries Deplete Rams Defensive Secondary (AP) AP - The St. Louis Rams' defensive backfiel
+82532          1       32     0.314  0.146     0.524            1.0  Red Sox offer Martinez two-year deal: report CBC SPORTS ONLINE - The Boston Red Sox have r
+55122          1       35     0.465  0.288     0.400            1.0  Trojans Hang On to Spoil Stellar Day for Cal Quarterback Aaron Rodgers tied an N.C.A.A. re
+11107          1       37     0.416  0.118     0.414            0.9  You can do it too, S #39;pore If Greece, with 10m people, can pull off the Games at the 11
+79556          1       30     0.314  0.184     0.350            0.8  Lehman to be next captain The PGA of America is expected to introduce Tom Lehman as the ne
+36831          0       33     0.395  0.246     0.569            1.0  Report: Two Italian female hostages executed in Iraq Another group of militants claimed Th
+10982          0       42     0.232  0.179     0.328            0.8  South African Police: Thatcher Preparing to Flee Before Arrest South African police say th
+1342           0       42     0.348  0.181     0.335            0.3  Russian Court Rejects Researchers' Appeal (AP) AP - The Russian Supreme Court on Tuesday r
+41778          0       40     0.379  0.264     0.551            1.0  Ten killed in US air strike, bombing in Iraq MOSUL (Iraq): Two people were killed and five
+54410          0       35     0.207  0.153     0.431            0.6  Green campaigner wins peace prize A Kenyan environmentalist and human rights campaigner ha
+41434          0       32     0.386  0.230     0.335            0.9  comment: Fallouts from Farooqis killing Nawabshah, the hometown of the incarcerated spouse
+99893          0       36     0.074 -0.258     0.376            0.0  UFJ Forecasts Loss; Mitsubishi Tokyo Profit Declines (Update1) UFJ Holdings Inc. widened i
+38461          0       49     0.435  0.193     0.537            1.0  With focus on Iran, Brazil gets no favors RIO DE JANEIRO With Brazil hoping to begin opera
+-- agnews s9 val_acc=0.8590 --
+           label  uzunluk  tipiklik   marj  yogunluk  knn_ayni_oran                                                                                       metin
+havuz_idx                                                                                                                                                      
+51205          2       42     0.353  0.205     0.453            0.9  Yukos #39;s Biggest Production Unit Gets \$951 Million Tax Bill Russia #39;s Tax Ministry 
+9083           2       37     0.295  0.057     0.407            0.8  ATA says its not leaving Midway Airport INDIANAPOLIS ATA Airlines is denying reports that 
+26686          2       32     0.400  0.190     0.477            1.0  Treasuries Slip After Retail Report (Reuters) Reuters - Treasuries prices turned lower on\
+99449          2       45     0.370  0.126     0.423            1.0  Delta exchange offer expires, volume lower than goal Delta Air Lines Inc. announced Wednes
+66960          2       28     0.165  0.032     0.412            0.7  Martha Stewart appeals conviction Attorneys for Martha Stewart have appealed her convictio
+86894          2       33     0.228  0.032     0.409            0.8  WTO rules against US gambling ban The WTO case was brought by the Caribbean state of Antig
+58790          2       50     0.365  0.079     0.350            0.5  Global Competitiveness Survey Highlights NEW YORK - It doesn #39;t look like Britannia wil
+3922           2       40     0.254  0.070     0.492            0.7  Google Rises in Market Debut (Reuters) Reuters - Shares of Google Inc. (GOOG.O) rose 15\pe
+15004          3       41     0.200  0.041     0.329            0.7  VeriSign Takes ICANN to State Court VeriSign Inc. is continuing its legal fight against th
+103878         3       29     0.308  0.125     0.331            1.0  Downloader.GK 'Worst Trojan of 2004' (NewsFactor) NewsFactor - The Downloader.GK Trojan wa
+89099          3       43     0.269  0.027     0.331            0.9  Superconductors take an odd turn Physicists in the US and Japan have seen the best evidenc
+16538          3       57     0.360  0.214     0.425            1.0  Toogle: Cool Google Image Search Implementation Toogle: Cool Google Image Search Implement
+98991          3       29     0.352  0.029     0.377            0.7  Bill Aims to Protect Joint Patents Patents that result from collaboration between universi
+83690          3       64     0.528  0.230     0.456            0.7  Keeping Internet Phone Service Simple Two former MCI executives, Joyce Dorris and Paul Eri
+60542          3       29     0.331  0.213     0.394            1.0  Halo 2 leaked AGENTS FOR Microsoft are investigating how its forthcoming Halo 2 game was p
+37940          3       57     0.293  0.025     0.380            0.9  Tracking Online Marketing ROI Using CPA Tracking Online Marketing ROI Using CPA\\As the on
+103234         1       33     0.358  0.145     0.350            0.9  Woolmer hopes to spring a surprise A youthful Pakistan cricket squad arrived in Perth Mond
+107617         1       46     0.320  0.145     0.400            0.8  NBA Sues to Stop Review of Brawl Suspensions The National Basketball Association has filed
+98284          1       38     0.448  0.277     0.429            1.0  Soccer: Barca #39;s behind us, bring on Bayer, says Real #39;s Raul MADRID : Real Madrid c
+113538         1       36     0.369  0.245     0.370            1.0  Pennington shoulders blame in loss to Steelers Chad Pennington put yesterday #39;s 17-6 lo
+99623          1       36     0.270  0.069     0.424            1.0  France and Russia head for final MOSCOW, Russia -- France and Russia both secured two sing
+64243          1       38     0.237  0.264     0.347            1.0  Notre Dame Wins Women's Soccer Title (AP) AP - Notre Dame won its second NCAA women's socc
+103906         1       47     0.476  0.396     0.461            1.0  Favre has big game, but defense pitches in to beat Rams 45-17 The defense that couldnt see
+101390         1       39     0.372  0.227     0.404            1.0  Ohno, Yang Take Golds in Short Track Yang, Yang, left, of China takes an outside turn agai
+69587          0       20     0.159  0.137     0.337            0.7  Bird flu eagles killed in Belgium Belgian authorities destroy two Asian eagles infected wi
+56387          0       42     0.212  0.023     0.267            0.6  Manila's Cardinal Sin Rushed to Hospital  MANILA (Reuters) - Cardinal Jaime Sin, the power
+29044          0       45     0.338  0.058     0.372            0.5  Bribes cited in downing of Russian jets MOSCOW -- Two Chechen women suspected of blowing u
+88007          0       22     0.163  0.161     0.256            0.7  Bavaria bans teacher headscarves The German state of Bavaria is the latest federal states 
+56467          0       42     0.272  0.098     0.386            0.8  Jiang pushes increased China-France contacts in Shanghai, meets &lt;b&gt;...&lt;/b&gt; SHA
+67019          0       19     0.106 -0.175     0.341            0.2  China Inc. Quickly Raising Global Profile (AP) AP - Never heard of Sanjiu? Bluestar? Baost
+65296          0       27     0.333  0.205     0.376            0.9  Iraq kidnapping prompts CARE suspension The British-based CARE charity suspended its work 
+77630          0       46     0.351  0.219     0.455            1.0  Deadliest day for US in 6 months Eight Marines were killed and nine others wounded west of
+-- sst2: secilen tum ornekler (birlesim n=160) yuzdelikler; marj<0 orani=0.144, knn_ayni<0.5 orani=0.169
+      tipiklik   marj  yogunluk  knn_ayni_oran  uzunluk
+0.05     0.269 -0.026     0.407            0.3     6.00
+0.25     0.439  0.033     0.482            0.6    13.00
+0.50     0.521  0.081     0.535            0.8    19.00
+0.75     0.589  0.135     0.596            1.0    26.00
+0.95     0.701  0.217     0.682            1.0    38.05
+-- cr: secilen tum ornekler (birlesim n=156) yuzdelikler; marj<0 orani=0.090, knn_ayni<0.5 orani=0.096
+      tipiklik   marj  yogunluk  knn_ayni_oran  uzunluk
+0.05     0.260 -0.011     0.478            0.4      6.0
+0.25     0.395  0.080     0.530            0.7     12.0
+0.50     0.499  0.137     0.586            0.8     18.0
+0.75     0.570  0.195     0.635            1.0     24.0
+0.95     0.643  0.253     0.731            1.0     44.5
+-- trec: secilen tum ornekler (birlesim n=445) yuzdelikler; marj<0 orani=0.261, knn_ayni<0.5 orani=0.382
+      tipiklik   marj  yogunluk  knn_ayni_oran  uzunluk
+0.05     0.248 -0.104     0.373            0.1      5.0
+0.25     0.373 -0.003     0.429            0.3      7.0
+0.50     0.457  0.054     0.486            0.6      9.0
+0.75     0.533  0.134     0.532            0.8     12.0
+0.95     0.612  0.210     0.607            1.0     18.0
+-- agnews: secilen tum ornekler (birlesim n=319) yuzdelikler; marj<0 orani=0.144, knn_ayni<0.5 orani=0.122
+      tipiklik   marj  yogunluk  knn_ayni_oran  uzunluk
+0.05     0.160 -0.086     0.298            0.2     23.0
+0.25     0.257  0.049     0.340            0.7     31.0
+0.50     0.322  0.131     0.386            0.9     38.0
+0.75     0.379  0.210     0.437            1.0     42.0
+0.95     0.459  0.307     0.514            1.0     52.0

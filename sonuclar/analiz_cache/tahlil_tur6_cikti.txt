@@ -1,0 +1,83 @@
+
+===== H17 typiclust: Y = typiclust-kmeans, D = typiclust-K0
+sst2: n 10 ort typiclust 0.8847 (std 2.27, min 0.8337) km 0.8856 K0 0.8891 | Y -0.08 GA[-1.12,+0.78] kazanır 7/10 eşit 0 p_t 0.879 (Holm 0.879) p_w 0.824 (Holm 0.824) | D -0.44 GA[-2.25,+1.15] p_t 0.642 (Holm 0.642) p_w 1 (Holm 1)
+   çiftler(puan) [np.float64(-1.38), np.float64(-3.67), np.float64(0.8), np.float64(0.46), np.float64(0.92), np.float64(1.15), np.float64(0.23), np.float64(-1.38), np.float64(1.83), np.float64(0.23)]; jaccard 0.034 aynı-ikili 0; kmeans ortak {'10': 7, '11': 5, '12': 9, '13': 6, '14': 7, '15': 8, '16': 9, '17': 2, '18': 5, '19': 8} birebir 0; 0b tutarlı 10/10; denetim ihlal 0; bit-bit ebeveyn 0
+   f1 {typiclust: 0.8845, kmeans: 0.8854, rastgele_taze: 0.8887} ece {typiclust: 0.0269, kmeans: 0.0280, rastgele_taze: 0.0338}
+   seçim {'typiclust': {'uzunluk': 12.29375, 'merkez_cos': 0.761476, 'sablon': None}, 'kmeans': {'uzunluk': 13.96875, 'merkez_cos': 0.779215, 'sablon': None}, 'rastgele_taze': {'uzunluk': 19.46875, 'merkez_cos': None, 'sablon': None}}; süre {'secim': 0.5084, 'egitim': 24.695999999999998, 'egitim_kmeans': 25.997000000000003, 'toplam': 507.86999999999995, 'vram': 2107.0, 'grad_ckpt': [1]}
+   sınıf neg: 0.911 vs kmeans 0.888 (+2.3, p 0.051) / rastgele_taze 0.878 (+3.3); poz: 0.859 vs kmeans 0.883 (-2.4, p 0.17) / rastgele_taze 0.900 (-4.0)
+cr: n 10 ort typiclust 0.9050 (std 1.36, min 0.8817) km 0.8976 K0 0.8970 | Y +0.74 GA[-0.15,+1.72] kazanır 7/10 eşit 1 p_t 0.174 (Holm 0.523) p_w 0.195 (Holm 0.586) | D +0.80 GA[-0.18,+1.83] p_t 0.181 (Holm 0.362) p_w 0.32 (Holm 0.641)
+   çiftler(puan) [np.float64(0.3), np.float64(0.59), np.float64(0.59), np.float64(3.85), np.float64(2.07), np.float64(0.0), np.float64(-1.18), np.float64(0.59), np.float64(2.07), np.float64(-1.48)]; jaccard 0.111 aynı-ikili 0; kmeans ortak {'10': 5, '11': 3, '12': 5, '13': 6, '14': 7, '15': 6, '16': 4, '17': 5, '18': 5, '19': 7} birebir 0; 0b tutarlı 10/10; denetim ihlal 0; bit-bit ebeveyn 1
+   f1 {typiclust: 0.8991, kmeans: 0.8906, rastgele_taze: 0.8895} ece {typiclust: 0.0334, kmeans: 0.0471, rastgele_taze: 0.0451}
+   seçim {'typiclust': {'uzunluk': 13.5625, 'merkez_cos': 0.7681387500000001, 'sablon': None}, 'kmeans': {'uzunluk': 17.70625, 'merkez_cos': 0.7945200625, 'sablon': None}, 'rastgele_taze': {'uzunluk': 21.6375, 'merkez_cos': None, 'sablon': None}}; süre {'secim': 0.4343, 'egitim': 23.947000000000003, 'egitim_kmeans': 26.97, 'toplam': 410.97, 'vram': 2106.4, 'grad_ckpt': [1]}
+   sınıf neg: 0.909 vs kmeans 0.885 (+2.4, p 0.2) / rastgele_taze 0.873 (+3.6); poz: 0.903 vs kmeans 0.905 (-0.2, p 0.97) / rastgele_taze 0.911 (-0.8)
+trec: n 10 ort typiclust 0.8032 (std 2.25, min 0.7612) km 0.8129 K0 0.7810 | Y -0.97 GA[-2.41,+0.45] kazanır 3/10 eşit 0 p_t 0.239 (Holm 0.523) p_w 0.232 (Holm 0.586) | D +2.22 GA[+0.22,+4.05] p_t 0.0596 (Holm 0.179) p_w 0.0625 (Holm 0.188)
+   çiftler(puan) [np.float64(0.19), np.float64(-1.31), np.float64(-4.85), np.float64(-0.75), np.float64(-2.99), np.float64(-0.37), np.float64(-3.92), np.float64(3.36), np.float64(-0.19), np.float64(1.12)]; jaccard 0.076 aynı-ikili 0; kmeans ortak {'10': 29, '11': 24, '12': 23, '13': 24, '14': 23, '15': 20, '16': 24, '17': 22, '18': 23, '19': 23} birebir 0; 0b tutarlı 10/10; denetim ihlal 0; bit-bit ebeveyn 0
+   f1 {typiclust: 0.7577, kmeans: 0.7634, rastgele_taze: 0.7356} ece {typiclust: 0.0589, kmeans: 0.0613, rastgele_taze: 0.0788}
+   seçim {'typiclust': {'uzunluk': 9.0125, 'merkez_cos': 0.7181475625000001, 'sablon': 0.3854166666666667}, 'kmeans': {'uzunluk': 9.070833333333335, 'merkez_cos': 0.7355938958333332, 'sablon': 0.3833333333333333}, 'rastgele_taze': {'uzunluk': 9.95416666666667, 'merkez_cos': None, 'sablon': 0.3583333333333333}}; süre {'secim': 0.607, 'egitim': 50.629000000000005, 'egitim_kmeans': 51.772000000000006, 'toplam': 677.3699999999999, 'vram': 2105.2, 'grad_ckpt': [1]}
+   sınıf DESC: 0.669 vs kmeans 0.696 (-2.7, p 0.77) / rastgele_taze 0.642 (+2.7); ENTY: 0.756 vs kmeans 0.754 (+0.2, p 1) / rastgele_taze 0.652 (+10.5); ABBR: 0.900 vs kmeans 0.938 (-3.8, p 0.25) / rastgele_taze 0.887 (+1.2); HUM: 0.823 vs kmeans 0.824 (-0.1, p 0.98) / rastgele_taze 0.855 (-3.2); NUM: 0.937 vs kmeans 0.950 (-1.3, p 0.094) / rastgele_taze 0.930 (+0.7); LOC: 0.883 vs kmeans 0.894 (-1.1, p 0.31) / rastgele_taze 0.895 (-1.2)
+agnews: n 10 ort typiclust 0.8504 (std 1.42, min 0.8300) km 0.8614 K0 0.8217 | Y -1.10 GA[-1.73,-0.41] kazanır 2/10 eşit 0 p_t 0.0125 (Holm 0.0499) p_w 0.0176 (Holm 0.0703) | D +2.87 GA[+0.86,+5.14] p_t 0.0354 (Holm 0.141) p_w 0.0293 (Holm 0.117)
+   çiftler(puan) [np.float64(-1.9), np.float64(-0.9), np.float64(-2.4), np.float64(0.6), np.float64(-1.3), np.float64(-1.8), np.float64(-1.3), np.float64(-0.5), np.float64(-2.3), np.float64(0.8)]; jaccard 0.022 aynı-ikili 0; kmeans ortak {'10': 9, '11': 5, '12': 8, '13': 4, '14': 8, '15': 11, '16': 5, '17': 8, '18': 8, '19': 10} birebir 0; 0b tutarlı 10/10; denetim ihlal 0; bit-bit ebeveyn 0
+   f1 {typiclust: 0.8494, kmeans: 0.8608, rastgele_taze: 0.8195} ece {typiclust: 0.0276, kmeans: 0.0297, rastgele_taze: 0.0355}
+   seçim {'typiclust': {'uzunluk': 41.98125, 'merkez_cos': 0.6085182187499999, 'sablon': None}, 'kmeans': {'uzunluk': 41.99375, 'merkez_cos': 0.6602119375, 'sablon': None}, 'rastgele_taze': {'uzunluk': 37.653125, 'merkez_cos': None, 'sablon': None}}; süre {'secim': 0.9051, 'egitim': 140.67199999999997, 'egitim_kmeans': 150.33700000000002, 'toplam': 2330.0600000000004, 'vram': 2144.2, 'grad_ckpt': [1]}
+   sınıf World: 0.897 vs kmeans 0.901 (-0.4, p 0.55) / rastgele_taze 0.865 (+3.2); Sports: 0.947 vs kmeans 0.946 (+0.2, p 0.74) / rastgele_taze 0.960 (-1.2); Business: 0.757 vs kmeans 0.812 (-5.5, p 0.0059) / rastgele_taze 0.756 (+0.1); Sci/Tech: 0.800 vs kmeans 0.787 (+1.4, p 0.32) / rastgele_taze 0.706 (+9.4)
+TOPLU {'bar': -0.0035269487816873527, 'z_ort': -0.2840663067965331, 'z_wilcoxon_p': 0.21421616446130876, 'n': 40, 'ik_bar': 0.013632965013162295, 'ik_z_wilcoxon_p': 0.015764082859539476, 'n_min': 10}
+KARAR {'tavan': [], 'yetersiz': False, 'TYPICLUST_USTUN': False, 'DENK_t': False, 'DENK_w': True, 'KMEANS_USTUN': False, 'karar': 'KARMA'}
+
+===== H18 kcenter: K = kcenter-rastgele_taze, M = kmeans-kcenter
+sst2: n 10 ort kcenter 0.8425 (std 5.53, min 0.7236) km 0.8856 K0 0.8891 | K -4.66 GA[-8.33,-1.57] kazanır 2/10 eşit 1 p_t 0.0317 (Holm 0.0635) p_w 0.0195 (Holm 0.0391) | M +4.30 GA[+1.30,+7.69] p_t 0.0361 (Holm 0.0722) p_w 0.0234 (Holm 0.0469)
+   çiftler(puan) [np.float64(-1.95), np.float64(-17.2), np.float64(-10.44), np.float64(-5.85), np.float64(-8.26), np.float64(-1.83), np.float64(0.23), np.float64(0.0), np.float64(-2.06), np.float64(0.8)]; jaccard 0.050 aynı-ikili 0; kmeans ortak {'10': 2, '11': 0, '12': 2, '13': 1, '14': 1, '15': 2, '16': 0, '17': 1, '18': 1, '19': 0} birebir 0; 0b tutarlı 10/10; denetim ihlal 0; bit-bit ebeveyn 1
+   f1 {kcenter: 0.8400, rastgele_taze: 0.8887, kmeans: 0.8854} ece {kcenter: 0.0924, rastgele_taze: 0.0338, kmeans: 0.0280}
+   seçim {'kcenter': {'uzunluk': 13.51875, 'merkez_cos': 0.2873254375, 'sablon': None}, 'kmeans': {'uzunluk': 13.96875, 'merkez_cos': 0.779215, 'sablon': None}, 'rastgele_taze': {'uzunluk': 19.46875, 'merkez_cos': None, 'sablon': None}}; süre {'secim': 0.2378, 'egitim': 26.061, 'egitim_kmeans': 25.997000000000003, 'toplam': 516.9799999999999, 'vram': 2108.9, 'grad_ckpt': [1]}
+   sınıf neg: 0.854 vs rastgele_taze 0.878 (-2.4, p 0.92) / kmeans 0.888 (-3.3); poz: 0.831 vs rastgele_taze 0.900 (-6.8, p 0.16) / kmeans 0.883 (-5.2)
+cr: n 10 ort kcenter 0.8459 (std 8.70, min 0.6361) km 0.8976 K0 0.8970 | K -5.12 GA[-11.04,-0.68] kazanır 2/10 eşit 2 p_t 0.102 (Holm 0.102) p_w 0.0781 (Holm 0.0781) | M +5.18 GA[+0.65,+11.12] p_t 0.103 (Holm 0.103) p_w 0.168 (Holm 0.168)
+   çiftler(puan) [np.float64(-5.03), np.float64(-27.22), np.float64(-3.55), np.float64(-10.95), np.float64(-0.89), np.float64(0.0), np.float64(2.66), np.float64(-7.99), np.float64(1.78), np.float64(0.0)]; jaccard 0.122 aynı-ikili 0; kmeans ortak {'10': 0, '11': 0, '12': 1, '13': 0, '14': 1, '15': 0, '16': 0, '17': 0, '18': 0, '19': 1} birebir 0; 0b tutarlı 10/10; denetim ihlal 0; bit-bit ebeveyn 2
+   f1 {kcenter: 0.8277, rastgele_taze: 0.8895, kmeans: 0.8906} ece {kcenter: 0.0779, rastgele_taze: 0.0451, kmeans: 0.0471}
+   seçim {'kcenter': {'uzunluk': 16.95625, 'merkez_cos': 0.2707055625, 'sablon': None}, 'kmeans': {'uzunluk': 17.70625, 'merkez_cos': 0.7945200625, 'sablon': None}, 'rastgele_taze': {'uzunluk': 21.6375, 'merkez_cos': None, 'sablon': None}}; süre {'secim': 0.20400000000000001, 'egitim': 27.654000000000003, 'egitim_kmeans': 26.97, 'toplam': 443.49999999999994, 'vram': 2125.3, 'grad_ckpt': [1]}
+   sınıf neg: 0.733 vs rastgele_taze 0.873 (-14.1, p 0.002) / kmeans 0.885 (-15.3); poz: 0.911 vs rastgele_taze 0.911 (+0.0, p 0.83) / kmeans 0.905 (+0.6)
+trec: n 10 ort kcenter 0.6948 (std 2.72, min 0.6325) km 0.8129 K0 0.7810 | K -8.62 GA[-11.23,-6.27] kazanır 0/10 eşit 0 p_t 0.000119 (Holm 0.000476) p_w 0.00195 (Holm 0.00781) | M +11.81 GA[+10.24,+13.19] p_t 1.19e-07 (Holm 4.75e-07) p_w 0.00195 (Holm 0.00781)
+   çiftler(puan) [np.float64(-10.07), np.float64(-13.99), np.float64(-3.17), np.float64(-11.75), np.float64(-7.46), np.float64(-5.97), np.float64(-6.53), np.float64(-5.04), np.float64(-5.97), np.float64(-16.23)]; jaccard 0.092 aynı-ikili 0; kmeans ortak {'10': 5, '11': 4, '12': 3, '13': 3, '14': 1, '15': 3, '16': 5, '17': 3, '18': 2, '19': 1} birebir 0; 0b tutarlı 10/10; denetim ihlal 0; bit-bit ebeveyn 0
+   f1 {kcenter: 0.6454, rastgele_taze: 0.7356, kmeans: 0.7634} ece {kcenter: 0.1322, rastgele_taze: 0.0788, kmeans: 0.0613}
+   seçim {'kcenter': {'uzunluk': 10.466666666666667, 'merkez_cos': 0.3059241875, 'sablon': 0.30416666666666664}, 'kmeans': {'uzunluk': 9.070833333333335, 'merkez_cos': 0.7355938958333332, 'sablon': 0.3833333333333333}, 'rastgele_taze': {'uzunluk': 9.95416666666667, 'merkez_cos': None, 'sablon': 0.3583333333333333}}; süre {'secim': 0.2525, 'egitim': 56.016999999999996, 'egitim_kmeans': 51.772000000000006, 'toplam': 728.0100000000001, 'vram': 2105.7, 'grad_ckpt': [1]}
+   sınıf DESC: 0.427 vs rastgele_taze 0.642 (-21.5, p 0.0039) / kmeans 0.696 (-26.9); ENTY: 0.562 vs rastgele_taze 0.652 (-9.0, p 0.1) / kmeans 0.754 (-19.2); ABBR: 0.963 vs rastgele_taze 0.887 (+7.5, p 0.28) / kmeans 0.938 (+2.5); HUM: 0.908 vs rastgele_taze 0.855 (+5.3, p 0.055) / kmeans 0.824 (+8.4); NUM: 0.935 vs rastgele_taze 0.930 (+0.5, p 0.74) / kmeans 0.950 (-1.5); LOC: 0.678 vs rastgele_taze 0.895 (-21.7, p 0.0059) / kmeans 0.894 (-21.6)
+agnews: n 10 ort kcenter 0.7481 (std 4.94, min 0.6740) km 0.8614 K0 0.8217 | K -7.36 GA[-10.42,-4.38] kazanır 0/10 eşit 0 p_t 0.00153 (Holm 0.00458) p_w 0.00195 (Holm 0.00781) | M +11.33 GA[+8.61,+13.99] p_t 2.88e-05 (Holm 8.64e-05) p_w 0.00195 (Holm 0.00781)
+   çiftler(puan) [np.float64(-12.2), np.float64(-10.1), np.float64(-13.9), np.float64(-3.2), np.float64(-1.0), np.float64(-14.9), np.float64(-7.6), np.float64(-2.8), np.float64(-1.7), np.float64(-6.2)]; jaccard 0.022 aynı-ikili 0; kmeans ortak {'10': 0, '11': 0, '12': 1, '13': 0, '14': 0, '15': 1, '16': 0, '17': 1, '18': 1, '19': 1} birebir 0; 0b tutarlı 10/10; denetim ihlal 0; bit-bit ebeveyn 0
+   f1 {kcenter: 0.7462, rastgele_taze: 0.8195, kmeans: 0.8608} ece {kcenter: 0.1474, rastgele_taze: 0.0355, kmeans: 0.0297}
+   seçim {'kcenter': {'uzunluk': 36.259375, 'merkez_cos': 0.19412640624999997, 'sablon': None}, 'kmeans': {'uzunluk': 41.99375, 'merkez_cos': 0.6602119375, 'sablon': None}, 'rastgele_taze': {'uzunluk': 37.653125, 'merkez_cos': None, 'sablon': None}}; süre {'secim': 0.429, 'egitim': 120.58099999999999, 'egitim_kmeans': 150.33700000000002, 'toplam': 2125.52, 'vram': 2293.7, 'grad_ckpt': [1]}
+   sınıf World: 0.775 vs rastgele_taze 0.865 (-9.0, p 0.043) / kmeans 0.901 (-12.6); Sports: 0.926 vs rastgele_taze 0.960 (-3.4, p 0.098) / kmeans 0.946 (-2.0); Business: 0.663 vs rastgele_taze 0.756 (-9.3, p 0.13) / kmeans 0.812 (-14.9); Sci/Tech: 0.628 vs rastgele_taze 0.706 (-7.8, p 0.16) / kmeans 0.787 (-15.8)
+TOPLU {'bar': -0.06438427370773298, 'z_ort': -2.5515006649926257, 'z_wilcoxon_p': 1.1426763913349519e-06, 'n': 40, 'ik_bar': 0.08154418750258263, 'ik_z_wilcoxon_p': 5.852836206525889e-07, 'n_min': 10}
+KARAR {'tavan': [], 'yetersiz': False, 'holm_neg_t': np.int64(2), 'holm_neg_w': np.int64(3), 'DOGRULANDI_t': True, 'DOGRULANDI_w': True, 'NOTR': False, 'YANLISLANDI': False, 'kmeans_gecer': True, 'karar': 'DOĞRULANDI'}
+
+2x2 bağlam: {
+"sst2": {
+"typiclust": 0.8847477064220183,
+"kcenter": 0.8425458715596331,
+"kmeans": 0.8855504587155962,
+"rastgele_taze": 0.8891055045871559,
+"kmeansrast": null,
+"tipik8": null
+},
+"cr": {
+"typiclust": 0.9050295857988166,
+"kcenter": 0.8458579881656805,
+"kmeans": 0.8976331360946744,
+"rastgele_taze": 0.8970414201183432,
+"kmeansrast": 0.8819526627218934,
+"tipik8": 0.8946745562130178
+},
+"trec": {
+"typiclust": 0.8031716417910447,
+"kcenter": 0.6947761194029851,
+"kmeans": 0.8128731343283583,
+"rastgele_taze": 0.7809701492537313,
+"kmeansrast": 0.7858208955223881,
+"tipik8": 0.708955223880597
+},
+"agnews": {
+"typiclust": 0.8503999999999999,
+"kcenter": 0.7481,
+"kmeans": 0.8614,
+"rastgele_taze": 0.8216999999999999,
+"kmeansrast": 0.8408,
+"tipik8": 0.8453999999999999
+}
+}

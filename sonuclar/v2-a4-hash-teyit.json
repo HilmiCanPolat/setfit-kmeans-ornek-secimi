@@ -1,0 +1,33 @@
+{
+  "zaman": "2026-10-17T10:26:02",
+  "kuru": false,
+  "gecti": true,
+  "satirlar": [
+    {
+      "asil": "icl_kmeans_emotion_s3",
+      "teyitasil": "20261017-070349_icl_kmeans_emotion_teyitasil_s3",
+      "teyit": "20261017-070827_icl_kmeans_emotion_teyit_s3",
+      "sha_teyitasil": "f6446c13fedf130b48e20788af17c399b5c1b2d5466919278333c183487f9ddb",
+      "sha_teyit": "53bf68608c844b59c00ea0347b2a1acaa2fc557838a53221dd4c77b12cbfa11a",
+      "test_hash_esit": false,
+      "val_durum": "GEÇTİ",
+      "val_tahmin_uyusma": 1.0,
+      "teyitk_durum": "GEÇTİ",
+      "durum": "FARKLI-hash (beyan; vLLM toplu-işlem belirsizliği)"
+    },
+    {
+      "asil": "icl_baseline_ttc4900_s7",
+      "teyitasil": "20261017-033851_icl_baseline_ttc4900_teyitasil_s7",
+      "teyit": "20261017-041155_icl_baseline_ttc4900_teyit_s7",
+      "sha_teyitasil": "a60401bd1e6e4e5c7c67b4341751b71d924ba35fb6549f3be90d8b34c411c056",
+      "sha_teyit": "f5bade84cdab491f7f2eb71c5ab82372a204908324c518618cc9896f0f87e182",
+      "test_hash_esit": false,
+      "val_durum": "GEÇTİ",
+      "val_tahmin_uyusma": 1.0,
+      "teyitk_durum": "GEÇTİ",
+      "durum": "FARKLI-hash (beyan; vLLM toplu-işlem belirsizliği)"
+    }
+  ],
+  "not_": "Test DEĞERİ hesaplanmadı; preds_test_kilitli.csv yalnız bayt SHA-256. Kart (0e): hash farkı beyan edilir, açılışı engellemez; 'gecti' = val tahmin uyuşması ≥ 0.995 ×2.",
+  "betik_sha256": "be36d634cb06fb92b0ea1aa20be73f635dda73f2e9463770e5fc32d829a6ff48"
+}

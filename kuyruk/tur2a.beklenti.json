@@ -1,0 +1,99 @@
+{
+  "_CR_VAL_TAVANI": {
+    "deger": 0.909,
+    "durum": "KULLANICI ONAYLADI 2026-10-04 (0.909)",
+    "kaynak": "tur2-plan.md 'Val-kalibre tavan' + H03b kartı: T_CR = R20_CR 0.8901 + (Tunstall 2022 Tablo 2 SetFit_MPNet CR N=64 90.4 − N=8 88.5 = +1.9) = 0.909; eski 0.904 = N=64 TEST ortalaması (+0.5 puan GEVŞETME). AG: 0.8290 + 5.1 = 0.880 (değişmedi).",
+    "nerede": "Bu değer YALNIZ aşama-3 'aralik' kurallarının 'ust' alanında, CR varyantlarında (kaynak metninde 'CR_VAL_TAVANI' geçen kurallar) kullanılır. Red hâlinde bu kurallarda ust 0.909 → 0.904 yapılır (koşumdan önce; kaynağa 'kullanıcı reddi' yazılır). Aşama 1/2'de kullanılmaz.",
+    "degistir_komutu": "python -c \"import json,sys;p=sys.argv[1];B=json.load(open(p,encoding='utf-8'));B['_CR_VAL_TAVANI']['deger']=0.904;B['_CR_VAL_TAVANI']['durum']='KULLANICI REDDİ → 0.904';[r.update(ust=0.904) for a in B['asama'].values() for r in a['kurallar'] if 'CR_VAL_TAVANI' in r.get('kaynak','')];json.dump(B,open(p,'w',encoding='utf-8'),ensure_ascii=False,indent=2)\" kuyruk/<ad>.beklenti.json"
+  },
+  "_tur1_dersleri": "(1) 'Görülmemiş kadar iyi' tavanları (CR 0.909/AG 0.880, Δ eşikleri) YALNIZ aşama 3'te ve n=10 ORTALAMAYA uygulanır (beklenti_kontrol 'aralik' = varyant ortalaması). Aşama 2'de (n=2) ortalama tavanı ve test-ortalaması tavanı (0.924/0.938) KONMADI — tur1'de K0 CR s10 tek koşum 0.929 > 0.924 yanlış alarmı; aşama 2 üst sınırı 'bilinen tek-koşum MAKS + kartın Δ eşiği' (sızıntı yakalayıcı) olarak kondu. (2) Kapı koşumları config.kuyruk == <ad> ve asama ile süzer: foreground duman koşumları (runs/*_duman_*; kuyruk=null) ve başka kuyrukların koşumları kapıya karışmaz. Kuyruk kesilip <ad>-v2 açılırsa birleşik kapı scripts/kapi_birlesik.py --yetim-disla ile koşulur: yeniden koşulmuş rc=96/98 yetimler düşülür, yeniden koşulmamış yetim İHLAL kalır. (3) Aşama 3 son aşama olduğundan kuyruk.py bu kapıyı OTOMATİK koşmaz; şef elle koşar ve aşama-3 İHLAL'i kartın İNCELE (öldürme kuralı (1)) tetiğidir, kuyruğu durdurmaz.",
+  "_kartta_olup_betikte_olmayan": "std oranı (<0.30 → İNCELE), Jaccard, eşli Δ/A/B/D/Q istatistikleri, ebeveyn (başka kuyruk) karşılaştırmaları beklenti_kontrol.py'de ifade edilemez → deney-tahlilci kart betiğiyle uygular. Seçim düzeyi denetimler (seed bağlılığı, 8/sınıf, seçilen∩val=∅, H04 küme ataması = kmeans, H05 n_degisen eşitliği, H06 skorlar = vekil8 ve argmin, ebeveynden farklı küme) koşumdan ÖNCE yapıldı ve geçti: varyantlar/_ortak/denetim/secim_denetimi_tur2.json.",
+  "metrik": "val_accuracy",
+  "yon": "max",
+  "_aciklama": "ÖN-KAYIT (K4b tur 2, kuyruk tur2a: H03b kmeans taze-seed s10–19 × 4 veri = 40). Kart mtime'ından SONRA, hiçbir tur2a koşumundan ÖNCE yazıldı (2026-10-04, deney-yürütücü); koşum sonrası değiştirilmez (yalnız _CR_VAL_TAVANI kullanıcı kararı, koşumdan önce). Kod değişmedi (varyantlar/kmeans/secim.py _kmeans_sec'e taşındı; s0–9 seçimleri tur 1 secim.json ile BİREBİR — secim_denetimi_tur2.json) → duman/ön-uçuş yok (H03b Bütçe satırı). Ebeveyn: rastgele_taze_<v> aynı seed (K0, tur1-v3). Varyant adı kmeans_<v> (tur 1 ile aynı); kapı yalnız kuyruk tur2a'yı okur → s0–9 karışmaz.",
+  "asama": {
+    "3": {
+      "aciklama": "TAM — kmeans_<v> s10–19 × 4 veri = 40. Mekanik + K0 min−5 alt sınırı + kartın görülmemiş eşikleri (n=10 ortalama).",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "farkli_seedler_farkli"
+        },
+        {
+          "tur": "kollar_farkli"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 40
+        },
+        {
+          "tur": "aralik",
+          "varyant": "kmeans_sst2",
+          "alt": 0.801,
+          "ust": 0.9258,
+          "kaynak": "alt: H03b Bütçe satırı (K0 s10–19 min − 5 puan); ust: R20 0.8858 + 4.0 puan (H03b: SST-2 Δ^R_v > +4.0, §5 k-means üst sınırı +2'nin 2 katı)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "kmeans_cr",
+          "alt": 0.817,
+          "ust": 0.909,
+          "kaynak": "CR val-kalibre tavanı = _CR_VAL_TAVANI.deger (0.909; KULLANICI ONAYI BEKLİYOR; red → 0.904); alt: H03b Bütçe satırı (K0 s10–19 min − 5 puan); ust: CR_VAL_TAVANI (H03b görülmemiş eşiği, n=10 ortalama)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "kmeans_trec",
+          "alt": 0.657,
+          "ust": 0.8238,
+          "kaynak": "alt: H03b Bütçe satırı (K0 s10–19 min − 5 puan); ust: R20 0.7838 + 4.0 puan (H03b: TREC Δ^R_v > +4.0)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "kmeans_agnews",
+          "alt": 0.705,
+          "ust": 0.88,
+          "kaynak": "alt: H03b Bütçe satırı (K0 s10–19 min − 5 puan); ust: AG ort ≥ 0.880 = R20 0.8290 + 5.1 (H03b; Tunstall 2022 T2 N64−N8)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "max_vram_mb",
+          "alt": 100,
+          "ust": 4096
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "grad_ckpt",
+          "alt": 1,
+          "ust": 1
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "hizli",
+          "alt": 0,
+          "ust": 0
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "n_egitim",
+          "alt": 16,
+          "ust": 48
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 1,
+          "ust": 385.6
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "secim_sure_sn",
+          "alt": 0,
+          "ust": 120
+        }
+      ],
+      "_ikincil_notlar": "egitim_sure_sn ust = 2 × tur 1 kmeans maks 192.8 s (AG; H03b Bütçe). Aşama-3 İHLAL = İNCELE tetiği (karar kartta)."
+    }
+  }
+}

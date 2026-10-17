@@ -1,0 +1,76 @@
+toplam koşum dizini: 550 · test_* anahtarlı metrics: 0
+tur3c dışı kmeanstemiz_* (duman/onucus hariç) koşum: []
+
+══ 0. Uygulama denetimi (koşum sonrası secim.json; kart (0c))
+  sst2: ebeveyn_cfg 10 · ebeveyn_idx 10 · kume_boylari 10 · fark_eq_degisen 10 · degisen_eq_isr_eksi_yedeksiz 10 · isr_kayit 10 · isr_yeniden 10 · isr_yeniden_n 10 · yeni_ayni_kume 10 · yeni_isaretsiz 10 · yeni_marj_yeniden 10 · onden_n_isr 10 · onden_n_deg 10 · etiket 10 · sinif8 10 · tekrarsiz 10 · merkez_cos_ayni 10 · tau_ok 10 · marj max fark 4.9e-07
+     değişen seed'ler [10, 15, 19] (ön-tanı [10, 15, 19]) · n_isaretli [1, 0, 0, 0, 0, 1, 0, 0, 0, 1] · n_degisen [1, 0, 0, 0, 0, 1, 0, 0, 0, 1] · işaret oranı ort 0.0187
+  cr: ebeveyn_cfg 10 · ebeveyn_idx 10 · kume_boylari 10 · fark_eq_degisen 10 · degisen_eq_isr_eksi_yedeksiz 10 · isr_kayit 10 · isr_yeniden 10 · isr_yeniden_n 10 · yeni_ayni_kume 10 · yeni_isaretsiz 10 · yeni_marj_yeniden 10 · onden_n_isr 10 · onden_n_deg 10 · etiket 10 · sinif8 10 · tekrarsiz 10 · merkez_cos_ayni 10 · tau_ok 10 · marj max fark 4.9e-07
+     değişen seed'ler [15] (ön-tanı [15]) · n_isaretli [0, 0, 0, 0, 0, 1, 0, 0, 0, 0] · n_degisen [0, 0, 0, 0, 0, 1, 0, 0, 0, 0] · işaret oranı ort 0.0063
+  trec: ebeveyn_cfg 10 · ebeveyn_idx 10 · kume_boylari 10 · fark_eq_degisen 10 · degisen_eq_isr_eksi_yedeksiz 10 · isr_kayit 10 · isr_yeniden 10 · isr_yeniden_n 10 · yeni_ayni_kume 10 · yeni_isaretsiz 10 · yeni_marj_yeniden 10 · onden_n_isr 10 · onden_n_deg 10 · etiket 10 · sinif8 10 · tekrarsiz 10 · merkez_cos_ayni 10 · tau_ok 10 · marj max fark 5.0e-07
+     değişen seed'ler [10, 11, 12, 13, 14, 15, 16, 17, 18, 19] (ön-tanı [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]) · n_isaretli [6, 6, 8, 4, 5, 6, 5, 5, 4, 4] · n_degisen [6, 5, 8, 3, 4, 4, 4, 5, 3, 4] · işaret oranı ort 0.1104
+     yedeksiz (7): [{'s': 11, 'kayit': 22, 'sinif': 2}, {'s': 13, 'kayit': 19, 'sinif': 2}, {'s': 14, 'kayit': 18, 'sinif': 2}, {'s': 15, 'kayit': 22, 'sinif': 2}, {'s': 15, 'kayit': 23, 'sinif': 2}, {'s': 16, 'kayit': 16, 'sinif': 2}, {'s': 18, 'kayit': 16, 'sinif': 2}]
+  agnews: ebeveyn_cfg 10 · ebeveyn_idx 10 · kume_boylari 10 · fark_eq_degisen 10 · degisen_eq_isr_eksi_yedeksiz 10 · isr_kayit 10 · isr_yeniden 10 · isr_yeniden_n 10 · yeni_ayni_kume 10 · yeni_isaretsiz 10 · yeni_marj_yeniden 10 · onden_n_isr 10 · onden_n_deg 10 · etiket 10 · sinif8 10 · tekrarsiz 10 · merkez_cos_ayni 10 · tau_ok 10 · marj max fark 5.0e-07
+     değişen seed'ler [11, 12, 13, 15] (ön-tanı [11, 12, 13, 15]) · n_isaretli [0, 1, 1, 1, 0, 2, 0, 0, 0, 0] · n_degisen [0, 1, 1, 1, 0, 2, 0, 0, 0, 0] · işaret oranı ort 0.0156
+  trec yedeksiz ayrıntı: s11 konum 22 ABBR küme 6 (boy 2); s13 konum 19 ABBR küme 3 (boy 2); s14 konum 18 ABBR küme 2 (boy 2); s15 konum 22 ABBR küme 6 (boy 2); s15 konum 23 ABBR küme 7 (boy 1); s16 konum 16 ABBR küme 0 (boy 1); s18 konum 16 ABBR küme 0 (boy 3)
+  sst2 değişim n=3: eski marj ort -0.017 → yeni +0.118 · merkez_cos 0.793 → 0.776 (Δ -0.017) · sınıflar {'neg': 2, 'pos': 1}
+  cr değişim n=1: eski marj ort -0.038 → yeni +0.076 · merkez_cos 0.874 → 0.814 (Δ -0.060) · sınıflar {'neg': 1}
+  trec değişim n=46: eski marj ort -0.103 → yeni +0.023 · merkez_cos 0.714 → 0.654 (Δ -0.060) · sınıflar {'NUM': 15, 'DESC': 10, 'HUM': 9, 'ABBR': 7, 'LOC': 3, 'ENTY': 2}
+  agnews değişim n=5: eski marj ort -0.143 → yeni +0.094 · merkez_cos 0.551 → 0.523 (Δ -0.029) · sınıflar {'World': 2, 'Business': 2, 'Sports': 1}
+
+══ (0b) Plasebo (değişmeyen) seed'ler ↔ kmeans s10–19
+  plasebo seed sayısı 22 (veri: {'cr': 9, 'sst2': 7, 'agnews': 6}) · idx aynı 22/22 · |Δval| max 0.00e+00 · |ΔF1| max 0.00e+00 · tahmin farkı toplam 0 · olasılık farkı max 0.00e+00
+  bit-bit aynı: True
+    değişen sst2 s10: n_degisen 1 · Δval +1.15 · tahmin farkı 16
+    değişen sst2 s15: n_degisen 1 · Δval +0.34 · tahmin farkı 15
+    değişen sst2 s19: n_degisen 1 · Δval -0.92 · tahmin farkı 38
+    değişen cr s15: n_degisen 1 · Δval +1.48 · tahmin farkı 9
+    değişen trec s10: n_degisen 6 · Δval -0.19 · tahmin farkı 31
+    değişen trec s11: n_degisen 5 · Δval +0.93 · tahmin farkı 34
+    değişen trec s12: n_degisen 8 · Δval -3.92 · tahmin farkı 38
+    değişen trec s13: n_degisen 3 · Δval +2.99 · tahmin farkı 45
+    değişen trec s14: n_degisen 4 · Δval -0.37 · tahmin farkı 23
+    değişen trec s15: n_degisen 4 · Δval -0.19 · tahmin farkı 39
+    değişen trec s16: n_degisen 4 · Δval -0.19 · tahmin farkı 18
+    değişen trec s17: n_degisen 5 · Δval +2.80 · tahmin farkı 40
+    değişen trec s18: n_degisen 3 · Δval -0.56 · tahmin farkı 40
+    değişen trec s19: n_degisen 4 · Δval -0.75 · tahmin farkı 24
+    değişen agnews s11: n_degisen 1 · Δval +2.00 · tahmin farkı 55
+    değişen agnews s12: n_degisen 1 · Δval +0.30 · tahmin farkı 42
+    değişen agnews s13: n_degisen 1 · Δval +0.70 · tahmin farkı 14
+    değişen agnews s15: n_degisen 2 · Δval +0.70 · tahmin farkı 50
+
+══ H08 kmeanstemiz s10–19 ↔ kmeans s10–19 (eşli)
+  sst2    kmt 0.8861±0.0120 min 0.8681 (s19) | kmeans 0.8856±0.0115 min 0.8704 (s11) | C_v +0.057 GA[-0.24,+0.38] t p=0.7248 (Holm4 1.0000) W p=0.7500 (Holm4 1.0000) K/E/K 2/7/1 | değişen n=3 C_deg +0.19 (t p=0.7805243593469331)
+           farklar (puan, s10..19): [1.15, 0.0, 0.0, 0.0, 0.0, 0.34, 0.0, 0.0, 0.0, -0.92]
+           vs K0 -0.30 (p=0.5503) · vs R20 +0.03 · 2×2: kmeans−K0 -0.36, temiz10−K0 +0.09, kmt−kmeans +0.06 → I_v -0.03 (p=0.920) · m_v -0.23 · std oranı 1.04 GA[0.75, 1.34] · std/R20 0.75
+  cr      kmt 0.8991±0.0172 min 0.8698 (s14) | kmeans 0.8976±0.0160 min 0.8698 (s14) | C_v +0.148 GA[+0.00,+0.44] t p=1.0000 (Holm4 1.0000) W p=1.0000 (Holm4 1.0000) K/E/K 1/9/0 | değişen n=1 C_deg +1.48 (t p=None)
+           farklar (puan, s10..19): [0.0, 0.0, 0.0, 0.0, 0.0, 1.48, 0.0, 0.0, 0.0, 0.0]
+           vs K0 +0.21 (p=0.7131) · vs R20 +0.90 · 2×2: kmeans−K0 +0.06, temiz10−K0 +0.03, kmt−kmeans +0.15 → I_v +0.12 (p=0.900) · m_v +0.00 · std oranı 1.07 GA[1.0, 1.29] · std/R20 0.55
+  trec    kmt 0.8134±0.0171 min 0.7873 (s14) | kmeans 0.8129±0.0177 min 0.7873 (s17) | C_v +0.056 GA[-1.12,+1.18] t p=0.9295 (Holm4 1.0000) W p=0.7676 (Holm4 1.0000) K/E/K 3/0/7 | değişen n=10 C_deg +0.06 (t p=0.9294842324139351)
+           farklar (puan, s10..19): [-0.19, 0.93, -3.92, 2.99, -0.37, -0.19, -0.19, 2.8, -0.56, -0.75]
+           vs K0 +3.25 (p=0.0263) · vs R20 +2.96 · 2×2: kmeans−K0 +3.19, temiz10−K0 -0.63, kmt−kmeans +0.06 → I_v +0.69 (p=0.503) · m_v +0.00 · std oranı 0.97 GA[0.37, 1.8] · std/R20 0.53
+  agnews  kmt 0.8651±0.0106 min 0.8430 (s16) | kmeans 0.8614±0.0112 min 0.8430 (s16) | C_v +0.370 GA[+0.07,+0.81] t p=0.1014 (Holm4 0.4055) W p=0.1250 (Holm4 0.5000) K/E/K 4/6/0 | değişen n=4 C_deg +0.93 (t p=0.08798311139547026)
+           farklar (puan, s10..19): [0.0, 2.0, 0.3, 0.7, 0.0, 0.7, 0.0, 0.0, 0.0, 0.0]
+           vs K0 +4.34 (p=0.0027) · vs R20 +3.61 · 2×2: kmeans−K0 +3.97, temiz10−K0 +1.91, kmt−kmeans +0.37 → I_v -1.54 (p=0.025) · m_v +0.00 · std oranı 0.94 GA[0.53, 1.18] · std/R20 0.43
+  C̄ +0.158 · toplu z-Wilcoxon (kmeans std; sıfırlar düşer, n_sıfırdışı=18) p=0.1838 · duyarlılık R20 std 0.1838, ölçeksiz 0.2308 · K/E/K 10/22/8 · Ī -0.19
+  değişen seed'lerin hepsi (n=18): ort +0.35 · kazanç 10 eşit 0 kayıp 8 · Wilcoxon p=0.2308
+  2×2 (s10–19 ort): sst2: K0 0.8891 | temiz10 0.8900 | kmeans 0.8856 | kmt 0.8861 ; cr: K0 0.8970 | temiz10 0.8973 | kmeans 0.8976 | kmt 0.8991 ; trec: K0 0.7810 | temiz10 0.7746 | kmeans 0.8129 | kmt 0.8134 ; agnews: K0 0.8217 | temiz10 0.8408 | kmeans 0.8614 | kmt 0.8651
+  Jaccard (ort/max): sst2 0.040/0.143, cr 0.074/0.143, trec 0.074/0.129, agnews 0.023/0.103
+  Sızıntı seçilen∩val (tekil, tam, alnum): sst2 (118, 0, 0); cr (97, 0, 0); trec (301, 0, 0); agnews (265, 0, 0)
+
+══ Ön-kayıtlı kural
+  (0) n=10×4 True · (0a) UYGULANAMAZ [] · (0b) plasebo bit-bit True · (0c) tek-değişken True · (1) tavan {'C3': np.False_, 'CR': np.False_, 'AG': np.False_, 'R4': False, 'std03': np.False_}
+  (2) TUT False [C̄≥0.5 False, ∀C_v>−1 True, z p<0.05 False] · (3) ÖLDÜR True · (4) ZAYIF False
+
+══ İkincil (vs kmeans, eşli)
+  sst2    neg 0.890 (+0.19, p=0.581) · pos 0.883 (-0.07, p=0.912) | mF1 0.8860 (+0.06, p=0.701) | ECE 0.0287 vs 0.0280 | eğitim 26s vs 26s | VRAM max 2106 | seçim max 0.55s
+  cr      neg 0.885 (+0.00, p=1.000) · pos 0.907 (+0.23, p=1.000) | mF1 0.8921 (+0.15, p=1.000) | ECE 0.0471 vs 0.0471 | eğitim 27s vs 27s | VRAM max 2125 | seçim max 0.40s
+  trec    DESC 0.689 (-0.70, p=0.661) · ENTY 0.767 (+1.29, p=0.396) · ABBR 0.938 (+0.00, p=1.000) · HUM 0.812 (-1.16, p=0.148) · NUM 0.962 (+1.16, p=0.023) · LOC 0.893 (-0.12, p=0.903) | mF1 0.7657 (+0.23, p=0.733) | ECE 0.0555 vs 0.0613 | eğitim 52s vs 52s | VRAM max 2105 | seçim max 0.49s
+  agnews  World 0.898 (-0.28, p=0.398) · Sports 0.957 (+1.12, p=0.369) · Business 0.815 (+0.28, p=0.502) · Sci/Tech 0.790 (+0.36, p=0.235) | mF1 0.8644 (+0.36, p=0.092) | ECE 0.0286 vs 0.0297 | eğitim 153s vs 150s | VRAM max 2146 | seçim max 0.80s
+
+══ Süre / bütçe
+  kuyruk tur3a: 40 koşum (rc=0 40, bitmemiş 0) · .done sure 1.102 sa
+  kuyruk tur3b: 52 koşum (rc=0 52, bitmemiş 0) · .done sure 1.311 sa
+  kuyruk tur3c: 52 koşum (rc=0 52, bitmemiş 0) · .done sure 1.393 sa
+  kuyruk tur3e: 1 koşum (rc=0 0, bitmemiş 1) · .done sure 0.000 sa
+  16:28 sonrası kuyruksuz/diğer koşum: 0 · 0.000 sa

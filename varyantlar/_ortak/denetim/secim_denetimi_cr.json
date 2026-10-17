@@ -1,0 +1,209 @@
+{
+ "veri": "cr",
+ "C": 2,
+ "rastgele": {
+  "ayni_seed_ayni_kume": true,
+  "farkli_seed_farkli_kume": true,
+  "sinif_basina_8": true,
+  "jaccard_ikili_ort": 0.002867383512544803,
+  "jaccard_ikili_maks": 0.03225806451612903,
+  "jaccard_s0_s1": 0.0,
+  "jaccard_vs_ebeveyn_ort": 1.0,
+  "secim_sure_sn_ort": 0.0,
+  "secim_sure_sn_maks": 0.01
+ },
+ "temiz10": {
+  "ayni_seed_ayni_kume": true,
+  "farkli_seed_farkli_kume": true,
+  "sinif_basina_8": true,
+  "jaccard_ikili_ort": 0.0035842293906810036,
+  "jaccard_ikili_maks": 0.03225806451612903,
+  "jaccard_s0_s1": 0.0,
+  "jaccard_vs_ebeveyn_ort": 0.8359821121431029,
+  "secim_sure_sn_ort": 0.03,
+  "secim_sure_sn_maks": 0.06,
+  "n_isaretli": [
+   2,
+   1,
+   0,
+   0,
+   1,
+   1,
+   3,
+   3,
+   3,
+   1
+  ],
+  "n_degisen": [
+   2,
+   1,
+   0,
+   0,
+   1,
+   1,
+   3,
+   3,
+   3,
+   1
+  ],
+  "n_degisen_ort": 1.5,
+  "hic_degismeyen_seed": [
+   2,
+   3
+  ],
+  "tau": {
+   "0": -0.009788,
+   "1": 0.008806
+  },
+  "anlik_gomulen": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "temizrast10": {
+  "ayni_seed_ayni_kume": true,
+  "farkli_seed_farkli_kume": true,
+  "sinif_basina_8": true,
+  "jaccard_ikili_ort": 0.0035842293906810036,
+  "jaccard_ikili_maks": 0.03225806451612903,
+  "jaccard_s0_s1": 0.0,
+  "jaccard_vs_ebeveyn_ort": 0.8359821121431029,
+  "secim_sure_sn_ort": 0.03,
+  "secim_sure_sn_maks": 0.03,
+  "n_isaretli": [
+   2,
+   1,
+   0,
+   0,
+   1,
+   1,
+   3,
+   3,
+   3,
+   1
+  ],
+  "n_degisen": [
+   2,
+   1,
+   0,
+   0,
+   1,
+   1,
+   3,
+   3,
+   3,
+   1
+  ],
+  "n_degisen_ort": 1.5,
+  "hic_degismeyen_seed": [
+   2,
+   3
+  ],
+  "tau": {
+   "0": -0.009788,
+   "1": 0.008806
+  },
+  "anlik_gomulen": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "vekil8": {
+  "ayni_seed_ayni_kume": true,
+  "farkli_seed_farkli_kume": true,
+  "sinif_basina_8": true,
+  "jaccard_ikili_ort": 0.0035842293906810036,
+  "jaccard_ikili_maks": 0.03225806451612903,
+  "jaccard_s0_s1": 0.0,
+  "jaccard_vs_ebeveyn_ort": 0.0032258064516129032,
+  "secim_sure_sn_ort": 0.12,
+  "secim_sure_sn_maks": 0.13,
+  "secilen_k": [
+   5,
+   0,
+   3,
+   1,
+   5,
+   0,
+   2,
+   3,
+   2,
+   6
+  ],
+  "aday_seedleri_s0": [
+   1000,
+   1001,
+   1002,
+   1003,
+   1004,
+   1005,
+   1006,
+   1007
+  ],
+  "ebeveyn_kesisim_toplam": 9,
+  "secilen_skor": [
+   0.8681,
+   0.8748,
+   0.8617,
+   0.8594,
+   0.8673,
+   0.8693,
+   0.8597,
+   0.8727,
+   0.8602,
+   0.8709
+  ],
+  "skor_ort": [
+   0.8352,
+   0.834,
+   0.8348,
+   0.8352,
+   0.8092,
+   0.8229,
+   0.836,
+   0.8475,
+   0.8201,
+   0.8381
+  ],
+  "aday_seed_cakisma_yok": true
+ },
+ "kmeans": {
+  "ayni_seed_ayni_kume": true,
+  "farkli_seed_farkli_kume": true,
+  "sinif_basina_8": true,
+  "jaccard_ikili_ort": 0.09538785488853468,
+  "jaccard_ikili_maks": 0.23076923076923078,
+  "jaccard_s0_s1": 0.10344827586206896,
+  "jaccard_vs_ebeveyn_ort": 0.0064516129032258064,
+  "secim_sure_sn_ort": 0.18,
+  "secim_sure_sn_maks": 0.22
+ },
+ "kollar_ayni_kume_s0": {
+  "rastgele~temiz10": false,
+  "rastgele~temizrast10": false,
+  "rastgele~vekil8": false,
+  "rastgele~kmeans": false,
+  "temiz10~temizrast10": false,
+  "temiz10~vekil8": false,
+  "temiz10~kmeans": false,
+  "temizrast10~vekil8": false,
+  "temizrast10~kmeans": false,
+  "vekil8~kmeans": false
+ }
+}

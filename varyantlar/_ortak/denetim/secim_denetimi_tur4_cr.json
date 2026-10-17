@@ -1,0 +1,195 @@
+{
+ "R_rastgele": {
+  "s0_9_vs_baseline": {
+   "birebir": true,
+   "karsilastirilan": 10,
+   "kosum_kaydi_eksik_seed": []
+  },
+  "s10_19_vs_K0": {
+   "birebir": true,
+   "karsilastirilan": 10,
+   "kosum_kaydi_eksik_seed": []
+  }
+ },
+ "R_kmeans_s0_19": {
+  "birebir": true,
+  "karsilastirilan": 20,
+  "kosum_kaydi_eksik_seed": []
+ },
+ "R_kmeansrast_s10_19": {
+  "birebir": true,
+  "karsilastirilan": 10,
+  "kosum_kaydi_eksik_seed": []
+ },
+ "R_tipik8_s10_19_kosum_varsa": {
+  "birebir": true,
+  "karsilastirilan": 0,
+  "kosum_kaydi_eksik_seed": [
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ]
+ },
+ "R_kmeanstemiz_s10_19_kosum_varsa": {
+  "birebir": true,
+  "karsilastirilan": 0,
+  "kosum_kaydi_eksik_seed": [
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ]
+ },
+ "R_vekil8_s0_9": {
+  "birebir": true,
+  "karsilastirilan": 10,
+  "kosum_kaydi_eksik_seed": []
+ },
+ "H12_kmeansvret_s0_19": {
+  "sinif_basina_n_tekrarsiz": true,
+  "secilen_kesisim_val_toplam": 0,
+  "secilen_kesisim_test_toplam": 0,
+  "R5_birebir_ayni_seed_cifti": [],
+  "jaccard_ikili_ort": 0.0862,
+  "secim_sure_sn_maks": 0.135,
+  "tau": 0.803275,
+  "tetiklenen_s10_19": [],
+  "tetiklenen_s0_9": [],
+  "k_v_s10_19": 0,
+  "degisen_s10_19": [],
+  "n_takas": {},
+  "skor_once": {
+   "0": 0.846579,
+   "1": 0.852971,
+   "2": 0.851256,
+   "3": 0.840281,
+   "4": 0.875252,
+   "5": 0.877889,
+   "6": 0.856064,
+   "7": 0.880905,
+   "8": 0.882797,
+   "9": 0.833417,
+   "10": 0.862312,
+   "11": 0.860594,
+   "12": 0.888274,
+   "13": 0.864185,
+   "14": 0.847006,
+   "15": 0.867839,
+   "16": 0.853842,
+   "17": 0.869521,
+   "18": 0.831071,
+   "19": 0.863887
+  },
+  "skor_sonra_tetiklenen": {},
+  "esik_alti_kalan_tetiklenen": [],
+  "kmeans_skor_rastgele_yuzdelik": {
+   "0": 65.0,
+   "1": 75.0,
+   "2": 73.75,
+   "3": 55.0,
+   "4": 100.0,
+   "5": 100.0,
+   "6": 77.5,
+   "7": 100.0,
+   "8": 100.0,
+   "9": 48.75,
+   "10": 88.75,
+   "11": 87.5,
+   "12": 100.0,
+   "13": 88.75,
+   "14": 66.25,
+   "15": 93.75,
+   "16": 77.5,
+   "17": 96.25,
+   "18": 42.5,
+   "19": 88.75
+  },
+  "kmeans_skor_yuzdelik_medyan": 88.125,
+  "kmeans_alt_1_8_orani_s0_19": 0.0,
+  "0c_tek_degisken": true,
+  "kume_boylari_ve_ebeveyn_kmeans_ile_ayni": true,
+  "tetiklenmeyen_seedler_kmeans_ile_birebir": true,
+  "skor_esdegerligi_vekil8": {
+   "n_aday": 80,
+   "maks_mutlak_fark": 4.924623115964977e-07
+  },
+  "takaslar": {}
+ },
+ "H11_kmeanstam_s10_19": {
+  "sinif_basina_n_tekrarsiz": true,
+  "secilen_kesisim_val_toplam": 0,
+  "secilen_kesisim_test_toplam": 0,
+  "R5_birebir_ayni_seed_cifti": [],
+  "jaccard_ikili_ort": 0.3025,
+  "secim_sure_sn_maks": 0.288,
+  "m_eq_P": true,
+  "k_eq_8": true,
+  "P": {
+   "0": 1106,
+   "1": 1945
+  },
+  "kmeans_ayni_seed_kesisim": [
+   3,
+   7,
+   4,
+   1,
+   2,
+   4,
+   4,
+   1,
+   5,
+   4
+  ]
+ },
+ "H14_rastgele_n4_s10_19": {
+  "sinif_basina_n_tekrarsiz": true,
+  "secilen_kesisim_val_toplam": 0,
+  "secilen_kesisim_test_toplam": 0,
+  "R5_birebir_ayni_seed_cifti": [],
+  "jaccard_ikili_ort": 0.0,
+  "secim_sure_sn_maks": 0,
+  "icicelik_vs_N8_K0": "10/10 (⊆)"
+ },
+ "H14_kmeans_n4_s10_19": {
+  "sinif_basina_n_tekrarsiz": true,
+  "secilen_kesisim_val_toplam": 0,
+  "secilen_kesisim_test_toplam": 0,
+  "R5_birebir_ayni_seed_cifti": [],
+  "jaccard_ikili_ort": 0.0687,
+  "secim_sure_sn_maks": 0.082,
+  "alt_orneklem_N8_kmeans_ile_ayni": true,
+  "tani_k_eq_N": true
+ },
+ "H14_rastgele_n16_s10_19": {
+  "sinif_basina_n_tekrarsiz": true,
+  "secilen_kesisim_val_toplam": 0,
+  "secilen_kesisim_test_toplam": 0,
+  "R5_birebir_ayni_seed_cifti": [],
+  "jaccard_ikili_ort": 0.0064,
+  "secim_sure_sn_maks": 0,
+  "icicelik_vs_N8_K0": "10/10 (⊇)"
+ },
+ "H14_kmeans_n16_s10_19": {
+  "sinif_basina_n_tekrarsiz": true,
+  "secilen_kesisim_val_toplam": 0,
+  "secilen_kesisim_test_toplam": 0,
+  "R5_birebir_ayni_seed_cifti": [],
+  "jaccard_ikili_ort": 0.0843,
+  "secim_sure_sn_maks": 0.224,
+  "alt_orneklem_N8_kmeans_ile_ayni": true,
+  "tani_k_eq_N": true
+ }
+}

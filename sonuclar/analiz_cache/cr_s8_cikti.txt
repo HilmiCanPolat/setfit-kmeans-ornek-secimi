@@ -1,0 +1,64 @@
+﻿== CR seed tablosu ==
+ seed  val_acc    auc  tani_oracle_esik_acc  pozitif_tahmin_orani  acc_s0_negative  acc_s1_positive  marj_ort  n_marj_negatif  n_knn_uyumsuz  merkez_hiza  merkez_ayrim  vekil_ncm_havuz  vekil_lr_havuz  tani_lr_val
+    8   0.7781 0.9103                0.8609                0.4852           0.9024           0.7070    0.0722               3              4       0.7874        0.3971           0.7276          0.7014       0.7071
+    9   0.8609 0.9457                0.8935                0.5917           0.8699           0.8558    0.1161               1              1       0.8152        0.5159           0.8284          0.8188       0.8195
+    2   0.8817 0.9499                0.9112                0.5769           0.9187           0.8605    0.1775               0              0       0.8734        0.5452           0.8734          0.8634       0.8669
+    6   0.8846 0.9303                0.9053                0.7041           0.7480           0.9628    0.1439               2              2       0.8448        0.5498           0.8484          0.8459       0.8373
+    4   0.8964 0.9564                0.9053                0.6391           0.8537           0.9209    0.1402               1              2       0.8486        0.5030           0.8725          0.8720       0.8373
+    1   0.8964 0.9582                0.9083                0.6509           0.8374           0.9302    0.1410               1              2       0.8548        0.5130           0.8772          0.8712       0.8994
+    3   0.9024 0.9566                0.9112                0.6331           0.8699           0.9209    0.1519               0              1       0.8798        0.5325           0.8683          0.8627       0.8491
+    7   0.9053 0.9445                0.9083                0.6479           0.8537           0.9349    0.1152               3              2       0.8289        0.4691           0.8142          0.8282       0.8402
+    0   0.9112 0.9536                0.9142                0.6716           0.8293           0.9581    0.0924               2              1       0.8217        0.3884           0.8134          0.8104       0.8402
+    5   0.9142 0.9510                0.9201                0.6746           0.8293           0.9628    0.1485               1              1       0.8156        0.5192           0.8432          0.8558       0.8550
+  s8 marj_ort: 0.0722 sira(kucukten)=1/10; digerleri ort=0.1363
+  s8 merkez_hiza: 0.7874 sira(kucukten)=1/10; digerleri ort=0.8425
+  s8 vekil_lr_havuz: 0.7014 sira(kucukten)=1/10; digerleri ort=0.8476
+  s8 vekil_ncm_havuz: 0.7276 sira(kucukten)=1/10; digerleri ort=0.8488
+  s8 auc: 0.9103 sira(kucukten)=1/10; digerleri ort=0.9496
+  s8 tani_oracle_esik_acc: 0.8609 sira(kucukten)=1/10; digerleri ort=0.9086
+  s8 val_acc kaybi (digerleri ort - s8) = 0.1167; oracle esikle geri kazanilan = 0.0828; oracle-esik s8 vs digerleri ort = 0.8609 vs 0.9086
+
+== CR: secilen sinif merkezi -> havuz merkezlerine kosinus (neg->negM, neg->posM, pos->posM, pos->negM) ==
+  s0: neg 0.836/0.608 (fark +0.228)  pos 0.807/0.707 (fark +0.099)
+  s1: neg 0.813/0.578 (fark +0.235)  pos 0.896/0.626 (fark +0.270)
+  s2: neg 0.842/0.567 (fark +0.275)  pos 0.905/0.577 (fark +0.327)
+  s3: neg 0.880/0.619 (fark +0.262)  pos 0.879/0.602 (fark +0.277)
+  s4: neg 0.853/0.605 (fark +0.248)  pos 0.844/0.609 (fark +0.235)
+  s5: neg 0.781/0.418 (fark +0.363)  pos 0.851/0.695 (fark +0.156)
+  s6: neg 0.818/0.484 (fark +0.335)  pos 0.871/0.686 (fark +0.185)
+  s7: neg 0.848/0.649 (fark +0.199)  pos 0.809/0.596 (fark +0.214)
+  s8: neg 0.765/0.676 (fark +0.089)  pos 0.810/0.657 (fark +0.153)
+  s9: neg 0.777/0.615 (fark +0.162)  pos 0.853/0.592 (fark +0.261)
+
+== vekil_lr_havuz: her veri setinde en dusuk vekil degerine sahip seed ve val siralamasi ==
+  sst2: en dusuk vekil s3 (0.7618) -> val_acc siralamasi 1/10 (1=en kotu); Pearson r=+0.56, Spearman=+0.47
+  cr: en dusuk vekil s8 (0.7014) -> val_acc siralamasi 1/10 (1=en kotu); Pearson r=+0.85, Spearman=+0.15
+     CR s8 haric: Spearman(vekil_lr_havuz,val)=-0.18, Spearman(tani_lr_val,val)=+0.30
+  trec: en dusuk vekil s0 (0.4985) -> val_acc siralamasi 3/10 (1=en kotu); Pearson r=+0.43, Spearman=+0.55
+  agnews: en dusuk vekil s6 (0.6850) -> val_acc siralamasi 6/10 (1=en kotu); Pearson r=-0.07, Spearman=-0.08
+
+== Egitim-oncesi (frozen LR) vs SetFit: ortalama kazanc ve seed std ==
+        setfit_ort  setfit_std  frozenLR_val_ort  frozenLR_val_std  vekil_havuz_std
+veri                                                                               
+agnews      0.8362      0.0157            0.7256            0.0279           0.0211
+cr          0.8831      0.0401            0.8352            0.0499           0.0511
+sst2        0.8824      0.0161            0.8053            0.0295           0.0223
+trec        0.7866      0.0189            0.5707            0.0234           0.0253
+
+== TREC val sinif sayilari ve binom SE (p=sinif ort acc) ==
+  DESC: n_val=115 ort=0.5939 seed_std=0.1167 binomSE=0.0458
+  ENTY: n_val=124 ort=0.7419 seed_std=0.0799 binomSE=0.0393
+  ABBR: n_val=8 ort=0.8750 seed_std=0.1179 binomSE=0.1169
+  HUM: n_val=121 ort=0.8339 seed_std=0.0591 binomSE=0.0338
+  NUM: n_val=86 ort=0.9244 seed_std=0.0432 binomSE=0.0285
+  LOC: n_val=82 ort=0.9012 seed_std=0.0598 binomSE=0.0329
+
+== TREC/AG News: secilen orneklerde sinif bazinda marj<0 orani (gomme uzayinda baska sinifa daha yakin) ==
+  trec: DESC secilen 0.37 / havuz 0.37; ENTY secilen 0.51 / havuz 0.49; ABBR secilen 0.04 / havuz 0.03; HUM secilen 0.19 / havuz 0.15; NUM secilen 0.14 / havuz 0.20; LOC secilen 0.24 / havuz 0.15
+  agnews: World secilen 0.12 / havuz 0.11; Sports secilen 0.03 / havuz 0.02; Business secilen 0.20 / havuz 0.18; Sci/Tech secilen 0.23 / havuz 0.20
+
+== Tahmin edilen sinif payi vs gercek pay (10 seed toplam) + sinif kesinligi ==
+  trec: DESC tahmin 0.168 / gercek 0.215 kesinlik 0.757; ENTY tahmin 0.249 / gercek 0.231 kesinlik 0.689; ABBR tahmin 0.057 / gercek 0.015 kesinlik 0.228; HUM tahmin 0.207 / gercek 0.226 kesinlik 0.909; NUM tahmin 0.159 / gercek 0.160 kesinlik 0.932; LOC tahmin 0.159 / gercek 0.153 kesinlik 0.867
+  cr: neg tahmin 0.372 / gercek 0.364 kesinlik 0.832; pos tahmin 0.628 / gercek 0.636 kesinlik 0.914
+  sst2: neg tahmin 0.486 / gercek 0.491 kesinlik 0.884; pos tahmin 0.514 / gercek 0.509 kesinlik 0.881
+  agnews: World tahmin 0.265 / gercek 0.250 kesinlik 0.836; Sports tahmin 0.261 / gercek 0.250 kesinlik 0.925; Business tahmin 0.260 / gercek 0.250 kesinlik 0.767; Sci/Tech tahmin 0.214 / gercek 0.250 kesinlik 0.811

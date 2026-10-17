@@ -1,0 +1,31 @@
+{
+  "zaman": "2026-10-13T18:48:04",
+  "kuru": false,
+  "gecti": true,
+  "beklenen": [
+    "mminilm_baseline_ttc4900-test_s5"
+  ],
+  "satirlar": [
+    {
+      "varyant": "mminilm_baseline_ttc4900-test",
+      "seed": 5,
+      "sha_teyit": "0b673db4bea52b9860dc00ade38a5bc62d080e49e8682561b860f2f13431c52e",
+      "sha_asil": "0b673db4bea52b9860dc00ade38a5bc62d080e49e8682561b860f2f13431c52e",
+      "teyit_run": "20261013-075317_mminilm_baseline_ttc4900-test_s5",
+      "asil_run": "20261013-045227_mminilm_baseline_ttc4900_s5",
+      "kontroller": {
+        "rc0": true,
+        "donanim_ayni": true,
+        "komut_ayni_out_haric": true,
+        "val_accuracy_bitbit": true,
+        "val_macro_f1_bitbit": true,
+        "preds_val_sha256": true,
+        "secim_havuz_idx": true,
+        "preds_test_sha256": true
+      },
+      "durum": "AYNI"
+    }
+  ],
+  "not_": "Test DEĞERİ hesaplanmadı; preds_test_kilitli.csv yalnız bayt SHA-256 ile karşılaştırıldı.",
+  "betik_sha256": "80f154aae8b893d7694b99b18fa1d8c70d394835637422921b844bc9544be58d"
+}

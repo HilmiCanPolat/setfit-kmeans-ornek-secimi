@@ -1,0 +1,187 @@
+{
+  "metrik": "val_accuracy",
+  "yon": "max",
+  "_aciklama": "ÖN-KAYIT (v2 Basamak 1, kuyruk v2-t1-kaggle: typiclust = H20; duman 1 + tam 40 = 41). Kartlar hipotezler/H19.md, H20.md ve v2-plan.md mtime'ından SONRA, hiçbir v2 typiclust koşumundan ve hiçbir v2 rakip sonucundan bakılmadan ÖNCE yazıldı (2026-10-07; v2-rakip-yerel koşarken). YALNIZ VAL; test dosyaları (test_kilitli.json, preds_test_kilitli.csv) yazılır ama açılış-1'e kadar okunmaz. Komut v2 rakip kuyruğuyla aynı (--n 8 --grad-ckpt), değişen yalnız --secim. Bütçe S1 (kullanıcı 2026-10-07).",
+  "_donanim": "Kaggle T4 (banking77, clinc150) — kaggle/README.md; aynı verinin bütün kolları aynı donanımda (şef kararı)",
+  "_dersler": "(1) Ortalama sınırları YALNIZ aşama 3 'aralik'; tek koşum ayrı kapıda: varyantlar/_ortak/denetim_tur4_kosum.py --kuyruk v2-t1-kaggle --asama <k> ('_tek_kosum' alt = v2-plan §3 tek koşum alt sınırı / kcenter çoğunluk − 0.05; üst = KIRMIZI sızıntı tavanı → DUR; ∩val = ∩test = ∅; seed bağlılığı havuz_idx ile; '_alan' alanları). (2) 'farkli_seedler_farkli' KONMADI (v1 tur2b yanlış alarmı). (3) Ebeveyn kol bu kuyrukta koşmaz → 'yon_vs'/'tavan' konmadı; Δ eşikleri (H19 Δ_v > +5, H20 Y_v > +3, K_v > +4) ve 'ebeveyn ort − 5/15 puan' alt sınırları tahlil betiğinde kartın kuralıyla. (4) Kapı yalnız config.kuyruk == v2-t1-kaggle koşumlarını okur; kesilirse v2-t1-kaggle-v2 + scripts/kapi_birlesik.py --yetim-disla. (5) Seçim gömmesi önbellekten (v2-g0); önbellek koşum ortasında değişirse seçim değişir → sha256 v2-g0 metrics.json'da, kuyruk boyunca önbellek YENİDEN KURULMAZ.",
+  "_ebeveyn_notu": "'ebeveyn' alanı sembolik '<varyant>/s<seed>' (ebeveyn koşumlar henüz koşmadı/koşuyor); run_id eşlemesi tahlilde (config.varyant + seed + kuyruk).",
+  "_tek_kosum": {
+    "duman_typiclust_banking77": {
+      "alt": 0.0,
+      "ust": 1.0
+    },
+    "typiclust_banking77": {
+      "alt": 0.623,
+      "ust": 0.9057
+    },
+    "typiclust_clinc150": {
+      "alt": 0.74,
+      "ust": 0.9613
+    }
+  },
+  "_alan": {
+    "duman_typiclust_banking77": {
+      "tani.strateji": "typiclust",
+      "hizli": 1,
+      "grad_ckpt": 1,
+      "n_egitim": 616,
+      "govde_adim": 154,
+      "max_seq_length": 256
+    },
+    "typiclust_banking77": {
+      "tani.strateji": "typiclust",
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 616,
+      "govde_adim": 1540,
+      "max_seq_length": 256,
+      "num_iterations": 20,
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "egitim_sure_sn": [
+        1,
+        2245.2
+      ]
+    },
+    "typiclust_clinc150": {
+      "tani.strateji": "typiclust",
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 1200,
+      "govde_adim": 3000,
+      "max_seq_length": 256,
+      "num_iterations": 20,
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "egitim_sure_sn": [
+        1,
+        2601.2
+      ]
+    }
+  },
+  "asama": {
+    "1": {
+      "aciklama": "DUMAN --hizli duman_typiclust_banking77 s0 (kod v1'de doğrulandı; v2 veri yolu + önbellek + şema)",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 1
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.0,
+          "ust": 1.0,
+          "kaynak": "metrik tanımı [0,1]"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "hizli",
+          "alt": 1,
+          "ust": 1
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "grad_ckpt",
+          "alt": 1,
+          "ust": 1
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "max_vram_mb",
+          "alt": 100,
+          "ust": 4096,
+          "kaynak": "v2-plan §3 genel"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "max_seq_length",
+          "alt": 256,
+          "ust": 256
+        }
+      ]
+    },
+    "3": {
+      "aciklama": "TAM typiclust_{banking77,clinc150} s0–19 = 40",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "kollar_farkli"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 40
+        },
+        {
+          "tur": "aralik",
+          "varyant": "typiclust_banking77",
+          "alt": 0.623,
+          "ust": 0.872,
+          "kaynak": "alt: v2-plan §3 tek koşum val alt sınırı (çıpa alt ucu − 15 puan ya da 3 × çoğunluk); kart alt sınırı 'kmeans ort − 5 puan' ebeveyn bu kuyrukta olmadığından tahlilde sınanır; üst: H19 (b) mutlak görülmemiş eşiği 0.872 = CPFT 10-shot (Zhang 2021 T2) (İNCELE; H20 aynı tavan). Test eşiği val ortalamasına uygulanır (gevşetilmedi)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "typiclust_clinc150",
+          "alt": 0.74,
+          "ust": 0.9418,
+          "kaynak": "alt: v2-plan §3 tek koşum val alt sınırı (çıpa alt ucu − 15 puan ya da 3 × çoğunluk); kart alt sınırı 'kmeans ort − 5 puan' ebeveyn bu kuyrukta olmadığından tahlilde sınanır; üst: H19 (b) mutlak görülmemiş eşiği 0.9418 = CPFT 10-shot (Zhang 2021 T2) (İNCELE; H20 aynı tavan). Test eşiği val ortalamasına uygulanır (gevşetilmedi)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "grad_ckpt",
+          "alt": 1,
+          "ust": 1
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "max_vram_mb",
+          "alt": 100,
+          "ust": 4096,
+          "kaynak": "v2-plan §3 genel"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "max_seq_length",
+          "alt": 256,
+          "ust": 256
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "hizli",
+          "alt": 0,
+          "ust": 0
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "n_shot",
+          "alt": 8,
+          "ust": 8
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "secim_sure_sn",
+          "alt": 0,
+          "ust": 120,
+          "kaynak": "v2-plan §3"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 1,
+          "ust": 2601.2,
+          "kaynak": "v2-plan §3: < 2 × duman projeksiyonu (×1.03); veri başına sınır '_alan'da"
+        }
+      ]
+    }
+  }
+}

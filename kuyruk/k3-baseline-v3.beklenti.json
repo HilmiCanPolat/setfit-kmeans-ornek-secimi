@@ -1,0 +1,153 @@
+{
+  "_aciklama": "ÖN-KAYIT (K3 baseline, SetFit rastgele N=8). Kuyruk k3-baseline başlatılmadan ÖNCE yazıldı (2026-10-03), koşum sonrası DEĞİŞTİRİLMEZ. Aralıklar yalnız literatürden (notlar/literatur-cipa.md) ve veri manifestosundan türetildi; duman sonuçları sınır belirlemede KULLANILMADI. Varyant adları: baseline_sst2, baseline_cr, baseline_trec, baseline_agnews.",
+  "_val_test_notu": "Literatür değerleri TEST accuracy'dir (CR test 376, AG News test 7600). Bu kapı VAL accuracy üzerinde koşar (val = train'den sınıf-katmanlı ayrılmış, seed 1234; CR 338, AG News 1000 örnek; SST-2 resmî dev 872). Val ve test aynı dağılımdan olsa da örneklem farkı vardır → çıpa §3 önerisiyle yarı-genişlik 1.5 katına çıkarıldı.",
+  "_aralik_kurali": "Aşama 2 (2 seed ortalaması): yarı genişlik h = 1.5 × 2·σ_lit/√2 (σ_lit = Tunstall 2022 Tablo 2 bildirilen std; 1.5 = val≠test payı). Alt = lit_alt − h; üst = min(lit_ust + h, aynı veri setinde SetFit N=64 rastgele değeri) — N=8'de N=64'ü aşmak sızıntı/protokol kırmızı bayrağıdır (literatur-cipa.md §5 tavan). CR: σ=1.9 → h=0.0403 → [0.845, 0.904]. AG News: σ=2.8 → h=0.0594 → [0.769, 0.880].",
+  "_sans_kurali": "SST-2 ve TREC-6'da çok-seed literatür değeri yok (kullanıcı kararı: kapısız, onaylı SARI). Yalnız alt sınır = val çoğunluk-sınıfı oranı + ε (ε=0.10, metodolojik öneri, kaynak yok). Val çoğunluk oranları data_manifest.md: SST-2 444/872=0.509, TREC 124/536=0.231, CR 215/338=0.636, AG News 250/1000=0.25.",
+  "metrik": "val_accuracy",
+  "yon": "max",
+  "asama": {
+    "1": {
+      "aciklama": "DUMAN — kod yolu (foreground, kuyruk dışı koşuldu: duman_sst2/duman_trec/duman_agnews s0). Kuyrukta aşama 1 satırı yok; kurallar belge amaçlı.",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.0,
+          "ust": 1.0,
+          "kaynak": "metrik tanımı gereği [0,1]"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 1
+        }
+      ]
+    },
+    "2": {
+      "aciklama": "ÖN-UÇUŞ — tam protokol (kısaltma YOK: num_iterations=20, 1 epoch, batch 16), 4 veri seti × seed {0,1} = 8 koşum. CR/AG News literatür aralığında mı, SST-2/TREC şans üstünde mi, seed bağlı mı.",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "farkli_seedler_farkli"
+        },
+        {
+          "tur": "kollar_farkli"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 8
+        },
+        {
+          "tur": "aralik",
+          "varyant": "onucus_cr",
+          "alt": 0.845,
+          "ust": 0.904,
+          "kaynak": "Tunstall ve ark. 2022 arXiv:2209.11055 Tablo 2 CR N=8 88.5±1.9 / Pauli ve ark. 2023 EMNLP Tablo 2 89.6±1.5; h=1.5×2×1.9/√2; üst = SetFit N=64 CR 90.4 (aynı tablo); test değeri, kapı val üzerinde"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "onucus_agnews",
+          "alt": 0.769,
+          "ust": 0.88,
+          "kaynak": "Tunstall ve ark. 2022 arXiv:2209.11055 Tablo 2 AG News N=8 82.9±2.8 / Pauli ve ark. 2023 EMNLP Tablo 2 82.8±2.4; h=1.5×2×2.8/√2; üst = SetFit N=64 AG News 88.0 (aynı tablo); test değeri, kapı val üzerinde"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "onucus_sst2",
+          "alt": 0.609,
+          "ust": 1.0,
+          "kaynak": "çok-seed literatür değeri yok (literatur-cipa.md §2); alt = val çoğunluk oranı 0.509 (data_manifest.md) + ε 0.10"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "onucus_trec",
+          "alt": 0.331,
+          "ust": 1.0,
+          "kaynak": "TREC-6 literatür değeri yok (literatur-cipa.md §2); alt = val çoğunluk oranı 0.231 (data_manifest.md) + ε 0.10"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 1,
+          "ust": 900
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "max_vram_mb",
+          "alt": 100,
+          "ust": 4096
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "hizli",
+          "alt": 0,
+          "ust": 0
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "grad_ckpt",
+          "alt": 1,
+          "ust": 1
+        }
+      ]
+    },
+    "3": {
+      "aciklama": "TAM — 4 veri seti × seed 0..9 (resmî SEEDS=[0..9]) = 40 koşum. Mekanik kurallar + şans alt sınırı. (kuyruk.py son aşamadan sonra kapı çağırmaz; elle: beklenti_kontrol.py --asama 3)",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "farkli_seedler_farkli"
+        },
+        {
+          "tur": "kollar_farkli"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 10
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_sst2",
+          "alt": 0.609,
+          "ust": 1.0,
+          "kaynak": "val çoğunluk oranı 0.509 + ε 0.10 (data_manifest.md)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_trec",
+          "alt": 0.331,
+          "ust": 1.0,
+          "kaynak": "val çoğunluk oranı 0.231 + ε 0.10 (data_manifest.md)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_cr",
+          "alt": 0.736,
+          "ust": 0.924,
+          "kaynak": "alt = val çoğunluk 0.636 + ε 0.10; üst = tam veri RoBERTa-large FT CR 92.4 (Tunstall 2022 Tablo 2) — aşılırsa neredeyse kesin sızıntı"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_agnews",
+          "alt": 0.35,
+          "ust": 0.938,
+          "kaynak": "alt = val çoğunluk 0.25 + ε 0.10; üst = tam veri RoBERTa-large FT AG News 93.8 (Tunstall 2022 Tablo 2)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "hizli",
+          "alt": 0,
+          "ust": 0
+        }
+      ]
+    }
+  },
+  "_v2_notu": "2026-10-03, şef: k3-baseline harness bellek baskısıyla kesildi; aynı 48 satır ve aynı eşiklerle k3-baseline-v2 olarak yeniden koşulur (kuyruk.py sürdürme desteklemiyor; aşama kapısı kuyruk adına bağlı). Eşik/kaynak değişmedi.",
+  "_ad_degisikligi": "2026-10-03, şef, HİÇBİR KOŞUMDAN ÖNCE: aşama 2 varyantları baseline_<veri> → onucus_<veri> (replikasyon_kapisi.py/leaderboard.py aşamaya bakmadan varyant adıyla topladığı için seed 0-1 çift sayılıyordu). Eşik/kaynak değişmedi.",
+  "_v3_notu": "2026-10-03, şef: k3-baseline-v2 aşama 2 kapısı İHLAL (onucus_agnews_s1 max_vram 4375 > 4096; uzun metin → WDDM taşması). Teşhis: gunluk arıza tablosu. Düzeltme: köprüye --grad-ckpt (MPNet katmanları elle torch.utils.checkpoint, use_reentrant=False, preserve_rng_state=True). Denklik testi: agnews s0/s1 val ve macro-F1 birebir aynı (0.847/0.850), eğitim VRAM 3311→2125 / 4375→2132 MB. Aynı 48 satır, AYNI eşikler (VRAM tavanı 4096 dahil — gevşetilmedi). Koşumlar HF_HUB_OFFLINE=1 ile (model önbellekte; ağ kopması rc=1 yaşandı)."
+}

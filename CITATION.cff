@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the article (preferred-citation) and this repository."
+title: "SetFit k-means example selection: code, pre-registration records and results"
+type: software
+authors:
+  - family-names: Polat
+    given-names: Hilmi Can
+    affiliation: "OSTİM Teknik Üniversitesi (Ostim Technical University)"
+repository-code: "https://github.com/HilmiCanPolat/setfit-kmeans-ornek-secimi"
+license: MIT
+version: "1.0.0"
+doi: "10.5281/zenodo.XXXXXXX"  # placeholder: replace after the Zenodo release
+keywords:
+  - few-shot text classification
+  - SetFit
+  - training example selection
+  - class-conditional k-means
+  - pre-registration
+preferred-citation:
+  type: article
+  title: "Text Classification with SetFit and Eight Examples per Class: Are Examples Chosen by Class-Conditional k-Means Better than Random Ones?"
+  authors:
+    - family-names: Polat
+      given-names: Hilmi Can
+      affiliation: "OSTİM Teknik Üniversitesi (Ostim Technical University)"
+    - family-names: Asil
+      given-names: Ufuk
+      affiliation: "OSTİM Teknik Üniversitesi (Ostim Technical University)"
+  year: 2026

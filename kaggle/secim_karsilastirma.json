@@ -1,0 +1,185 @@
+{
+  "sonuc": [
+    {
+      "kaggle": "duman_banking77_s0",
+      "secim": "rastgele",
+      "veri": "banking77",
+      "seed": 0,
+      "n": 616,
+      "birebir": true,
+      "kesisim": 616,
+      "yerel_kaynak": "20261007-211323_duman2_banking77_s0"
+    },
+    {
+      "kaggle": "duman_kmeans_banking77_s0",
+      "secim": "kmeans",
+      "veri": "banking77",
+      "seed": 0,
+      "n": 616,
+      "birebir": false,
+      "kesisim": 599,
+      "yerel_kaynak": "yerel CPU, aynı önbellek"
+    },
+    {
+      "kaggle": "secimk_kcenter_banking77_s0",
+      "secim": "kcenter",
+      "veri": "banking77",
+      "seed": 0,
+      "n": 616,
+      "birebir": true,
+      "kesisim": 616,
+      "yerel_kaynak": "yerel CPU, aynı önbellek"
+    },
+    {
+      "kaggle": "secimk_kcenter_banking77_s1",
+      "secim": "kcenter",
+      "veri": "banking77",
+      "seed": 1,
+      "n": 616,
+      "birebir": true,
+      "kesisim": 616,
+      "yerel_kaynak": "yerel CPU, aynı önbellek"
+    },
+    {
+      "kaggle": "secimk_kcenter_banking77_s2",
+      "secim": "kcenter",
+      "veri": "banking77",
+      "seed": 2,
+      "n": 616,
+      "birebir": true,
+      "kesisim": 616,
+      "yerel_kaynak": "yerel CPU, aynı önbellek"
+    },
+    {
+      "kaggle": "secimk_kcenter_clinc150_s0",
+      "secim": "kcenter",
+      "veri": "clinc150",
+      "seed": 0,
+      "n": 1200,
+      "birebir": true,
+      "kesisim": 1200,
+      "yerel_kaynak": "yerel CPU, aynı önbellek"
+    },
+    {
+      "kaggle": "secimk_kmeans_banking77_s0",
+      "secim": "kmeans",
+      "veri": "banking77",
+      "seed": 0,
+      "n": 616,
+      "birebir": false,
+      "kesisim": 599,
+      "yerel_kaynak": "yerel CPU, aynı önbellek"
+    },
+    {
+      "kaggle": "secimk_kmeans_banking77_s1",
+      "secim": "kmeans",
+      "veri": "banking77",
+      "seed": 1,
+      "n": 616,
+      "birebir": false,
+      "kesisim": 600,
+      "yerel_kaynak": "yerel CPU, aynı önbellek"
+    },
+    {
+      "kaggle": "secimk_kmeans_banking77_s2",
+      "secim": "kmeans",
+      "veri": "banking77",
+      "seed": 2,
+      "n": 616,
+      "birebir": false,
+      "kesisim": 593,
+      "yerel_kaynak": "yerel CPU, aynı önbellek"
+    },
+    {
+      "kaggle": "secimk_kmeans_clinc150_s0",
+      "secim": "kmeans",
+      "veri": "clinc150",
+      "seed": 0,
+      "n": 1200,
+      "birebir": false,
+      "kesisim": 1149,
+      "yerel_kaynak": "yerel CPU, aynı önbellek"
+    },
+    {
+      "kaggle": "secimk_rastgele_banking77_s0",
+      "secim": "rastgele",
+      "veri": "banking77",
+      "seed": 0,
+      "n": 616,
+      "birebir": true,
+      "kesisim": 616,
+      "yerel_kaynak": "20261007-211323_duman2_banking77_s0"
+    },
+    {
+      "kaggle": "secimk_rastgele_banking77_s1",
+      "secim": "rastgele",
+      "veri": "banking77",
+      "seed": 1,
+      "n": 616,
+      "birebir": true,
+      "kesisim": 616,
+      "yerel_kaynak": "create_samples (yerel)"
+    },
+    {
+      "kaggle": "secimk_rastgele_banking77_s2",
+      "secim": "rastgele",
+      "veri": "banking77",
+      "seed": 2,
+      "n": 616,
+      "birebir": true,
+      "kesisim": 616,
+      "yerel_kaynak": "create_samples (yerel)"
+    },
+    {
+      "kaggle": "secimk_rastgele_clinc150_s0",
+      "secim": "rastgele",
+      "veri": "clinc150",
+      "seed": 0,
+      "n": 1200,
+      "birebir": true,
+      "kesisim": 1200,
+      "yerel_kaynak": "20261007-211716_duman2_clinc150_s0"
+    },
+    {
+      "kaggle": "secimk_typiclust_banking77_s0",
+      "secim": "typiclust",
+      "veri": "banking77",
+      "seed": 0,
+      "n": 616,
+      "birebir": true,
+      "kesisim": 616,
+      "yerel_kaynak": "yerel CPU, aynı önbellek"
+    },
+    {
+      "kaggle": "secimk_typiclust_banking77_s1",
+      "secim": "typiclust",
+      "veri": "banking77",
+      "seed": 1,
+      "n": 616,
+      "birebir": true,
+      "kesisim": 616,
+      "yerel_kaynak": "yerel CPU, aynı önbellek"
+    },
+    {
+      "kaggle": "secimk_typiclust_banking77_s2",
+      "secim": "typiclust",
+      "veri": "banking77",
+      "seed": 2,
+      "n": 616,
+      "birebir": true,
+      "kesisim": 616,
+      "yerel_kaynak": "yerel CPU, aynı önbellek"
+    },
+    {
+      "kaggle": "secimk_typiclust_clinc150_s0",
+      "secim": "typiclust",
+      "veri": "clinc150",
+      "seed": 0,
+      "n": 1200,
+      "birebir": true,
+      "kesisim": 1200,
+      "yerel_kaynak": "yerel CPU, aynı önbellek"
+    }
+  ],
+  "farkli": 5
+}

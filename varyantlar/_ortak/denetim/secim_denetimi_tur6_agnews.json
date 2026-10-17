@@ -1,0 +1,106 @@
+{
+ "veri": "agnews",
+ "regresyon": {
+  "rastgele": {
+   "birebir": 10,
+   "kosum_yok": 0
+  },
+  "kmeans": {
+   "birebir": 10,
+   "kosum_yok": 0
+  },
+  "kmeansrast": {
+   "birebir": 10,
+   "kosum_yok": 0
+  },
+  "tipik8": {
+   "birebir": 10,
+   "kosum_yok": 0
+  },
+  "kmeanstam": {
+   "birebir": 10,
+   "kosum_yok": 0
+  }
+ },
+ "typiclust": {
+  "kmeans_ortak": {
+   "10": 9,
+   "11": 5,
+   "12": 8,
+   "13": 4,
+   "14": 8,
+   "15": 11,
+   "16": 5,
+   "17": 8,
+   "18": 8,
+   "19": 10
+  },
+  "kmeans_ile_birebir": 0,
+  "jaccard_ort": 0.0224,
+  "birebir_ayni_cift": 0
+ },
+ "kcenter": {
+  "kmeans_ortak": {
+   "10": 0,
+   "11": 0,
+   "12": 1,
+   "13": 0,
+   "14": 0,
+   "15": 1,
+   "16": 0,
+   "17": 1,
+   "18": 1,
+   "19": 1
+  },
+  "kmeans_ile_birebir": 0,
+  "jaccard_ort": 0.0217,
+  "birebir_ayni_cift": 0
+ },
+ "bulgular": [
+  [
+   "OK",
+   "R rastgele",
+   "10/10 birebir (koşum yok: 0)"
+  ],
+  [
+   "OK",
+   "R kmeans",
+   "10/10 birebir (koşum yok: 0)"
+  ],
+  [
+   "OK",
+   "R kmeansrast",
+   "10/10 birebir (koşum yok: 0)"
+  ],
+  [
+   "OK",
+   "R tipik8",
+   "10/10 birebir (koşum yok: 0)"
+  ],
+  [
+   "OK",
+   "R kmeanstam",
+   "10/10 birebir (koşum yok: 0)"
+  ],
+  [
+   "OK",
+   "typiclust seed",
+   "s10–19 ort. Jaccard 0.022; birebir aynı çift 0/45; s10≠s11: True"
+  ],
+  [
+   "OK",
+   "typiclust T/K",
+   "10 seed × 8/sınıf, ∩val, alt örneklem, yeniden hesap denetlendi"
+  ],
+  [
+   "OK",
+   "kcenter seed",
+   "s10–19 ort. Jaccard 0.022; birebir aynı çift 0/45; s10≠s11: True"
+  ],
+  [
+   "OK",
+   "kcenter T/K",
+   "10 seed × 8/sınıf, ∩val, alt örneklem, yeniden hesap denetlendi"
+  ]
+ ]
+}

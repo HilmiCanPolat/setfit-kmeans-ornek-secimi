@@ -1,0 +1,1731 @@
+{
+  "aciklama": "H24 demo kümeleri: SetFit koşumlarının secim.json dosyaları → varyantlar/h24/demolar/<kol>_<veri>_s<k>.json.",
+  "girdiler": {
+    "baseline_emotion_s0": {
+      "dosya": "baseline_emotion_s0.json",
+      "sha256": "b947e27c6b8d4e3ca179e78fd9ddaa5c3085f4d086449c25e796c17a743eb09a",
+      "havuz_idx_sha256": "6c3298ca2c67572fb973c19a6e446a633c3eb582baf75bd28c3d9c3bdea801ee",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261007-233158_baseline_emotion_s0",
+      "kaynak_sha256": "b947e27c6b8d4e3ca179e78fd9ddaa5c3085f4d086449c25e796c17a743eb09a",
+      "kopyalama": "2026-10-09T19:16:49"
+    },
+    "baseline_emotion_s1": {
+      "dosya": "baseline_emotion_s1.json",
+      "sha256": "481f640bde22483c3c1f868acf671972064d16e14ca207b01014a1a43ed56c10",
+      "havuz_idx_sha256": "e8d13c7de0cc7d6e4e9c0ed7b519a233756ebf63114a863fdae632e41b1de27c",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-003014_baseline_emotion_s1",
+      "kaynak_sha256": "481f640bde22483c3c1f868acf671972064d16e14ca207b01014a1a43ed56c10",
+      "kopyalama": "2026-10-09T19:16:49"
+    },
+    "baseline_emotion_s2": {
+      "dosya": "baseline_emotion_s2.json",
+      "sha256": "e57f2de9618d26154f2357aadb0251fdb25d30fd3b742102d403d4e99d5bfd7e",
+      "havuz_idx_sha256": "0dc61f0606e4f9ddc378f59e1afff6088684abe78c9a3c63c93832762908e5fc",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-012836_baseline_emotion_s2",
+      "kaynak_sha256": "e57f2de9618d26154f2357aadb0251fdb25d30fd3b742102d403d4e99d5bfd7e",
+      "kopyalama": "2026-10-09T19:16:49"
+    },
+    "baseline_emotion_s3": {
+      "dosya": "baseline_emotion_s3.json",
+      "sha256": "e90158cd54ff8643c92918a17bbb769334b2d2f2bff23069497f04a849d18372",
+      "havuz_idx_sha256": "d016d59d3c5399016f4cc461f136b5ca776dfc28c60d9b5750eb36c6ce027712",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-022716_baseline_emotion_s3",
+      "kaynak_sha256": "e90158cd54ff8643c92918a17bbb769334b2d2f2bff23069497f04a849d18372",
+      "kopyalama": "2026-10-09T19:16:49"
+    },
+    "baseline_emotion_s4": {
+      "dosya": "baseline_emotion_s4.json",
+      "sha256": "863e6a77d6f9d84ff7d3157fa7d2909456259560ed8c32a72d07cc36b50c50f6",
+      "havuz_idx_sha256": "266281a01b21247dd02625c77c92420b48d577c6202cc833d63afea1dd8d6384",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-032427_baseline_emotion_s4",
+      "kaynak_sha256": "863e6a77d6f9d84ff7d3157fa7d2909456259560ed8c32a72d07cc36b50c50f6",
+      "kopyalama": "2026-10-09T19:16:49"
+    },
+    "baseline_emotion_s5": {
+      "dosya": "baseline_emotion_s5.json",
+      "sha256": "3594aaa0a58ebf1e740a3c38bd7debe03179236f2a199e9d383ad3a5959c61b0",
+      "havuz_idx_sha256": "3fedf79bf6895be1a4e23a43adf5c25b2aaa97c5483a149e022f39c007fffb3e",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-042340_baseline_emotion_s5",
+      "kaynak_sha256": "3594aaa0a58ebf1e740a3c38bd7debe03179236f2a199e9d383ad3a5959c61b0",
+      "kopyalama": "2026-10-09T19:16:49"
+    },
+    "baseline_emotion_s6": {
+      "dosya": "baseline_emotion_s6.json",
+      "sha256": "2b98b1b62152a99eaed415231035f796e3c97292ea31698286d283941560b7a7",
+      "havuz_idx_sha256": "14e264ee99c5a7122fb24f10d9514fe53f9e0f352edeb224b5b1903d26629828",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-052129_baseline_emotion_s6",
+      "kaynak_sha256": "2b98b1b62152a99eaed415231035f796e3c97292ea31698286d283941560b7a7",
+      "kopyalama": "2026-10-09T19:16:49"
+    },
+    "baseline_emotion_s7": {
+      "dosya": "baseline_emotion_s7.json",
+      "sha256": "5766254b06e8055d4499cdc25bcd69cc3f5738ea6fd1402fb75d1a0b14388a1f",
+      "havuz_idx_sha256": "92ca0ead6562db0e29d4294114b94afad8776a9c4ceaacd97c7734cc63f60748",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-061915_baseline_emotion_s7",
+      "kaynak_sha256": "5766254b06e8055d4499cdc25bcd69cc3f5738ea6fd1402fb75d1a0b14388a1f",
+      "kopyalama": "2026-10-09T19:16:49"
+    },
+    "baseline_emotion_s8": {
+      "dosya": "baseline_emotion_s8.json",
+      "sha256": "12b1ffc454ed25b84317be75f752491112b6c612ddf9796141d38285335d9720",
+      "havuz_idx_sha256": "9ce238fb86fc0241385fabbc34e53fe128f469d8259166842188592df58ab608",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-071740_baseline_emotion_s8",
+      "kaynak_sha256": "12b1ffc454ed25b84317be75f752491112b6c612ddf9796141d38285335d9720",
+      "kopyalama": "2026-10-09T19:16:49"
+    },
+    "baseline_emotion_s9": {
+      "dosya": "baseline_emotion_s9.json",
+      "sha256": "5aeafbcb9fec8e73e368a3361ab7e83a8c8f6f2e4312f4bb93f8eae40361f90f",
+      "havuz_idx_sha256": "03b185bf5e87ed9f52d7b6155c41a5b6469e1dcf7c489c29198348b16b51615f",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-081610_baseline_emotion_s9",
+      "kaynak_sha256": "5aeafbcb9fec8e73e368a3361ab7e83a8c8f6f2e4312f4bb93f8eae40361f90f",
+      "kopyalama": "2026-10-09T19:16:49"
+    },
+    "kmeans_emotion_s0": {
+      "dosya": "kmeans_emotion_s0.json",
+      "sha256": "2fa2e3b153e9465584716e6f542dcf619e8b9c3dca1390830fe2a9b0d391157c",
+      "havuz_idx_sha256": "08da370e7a45c542a9a0bb9b527f839b6d00ab8411a07fa73f9bc9ff3f38f50d",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-191428_kmeans_emotion_s0",
+      "kaynak_sha256": "2fa2e3b153e9465584716e6f542dcf619e8b9c3dca1390830fe2a9b0d391157c",
+      "kopyalama": "2026-10-09T19:16:49"
+    },
+    "kmeans_emotion_s1": {
+      "dosya": "kmeans_emotion_s1.json",
+      "sha256": "ecfce71f869c56e0941a9e218cd90ab56b83eded6b9307aa11e06e3f56e039c2",
+      "havuz_idx_sha256": "ecf719ef59f668207967987c8b76d65619412fcae546a9e7c6c8760e3af32a29",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-191613_kmeans_emotion_s1",
+      "kaynak_sha256": "ecfce71f869c56e0941a9e218cd90ab56b83eded6b9307aa11e06e3f56e039c2",
+      "kopyalama": "2026-10-09T19:16:49"
+    },
+    "kmeans_emotion_s2": {
+      "dosya": "kmeans_emotion_s2.json",
+      "sha256": "72a4c1def759ed23b581a94cce343ee676975cc5d3c288302c3d1c46b7ca46cc",
+      "havuz_idx_sha256": "924aa0e767f03c5b73e2dfd82e479bca39cfc7c9dff5478928b217b9bb4447ad",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-191751_kmeans_emotion_s2",
+      "kaynak_sha256": "72a4c1def759ed23b581a94cce343ee676975cc5d3c288302c3d1c46b7ca46cc",
+      "kopyalama": "2026-10-09T19:16:49"
+    },
+    "kmeans_emotion_s3": {
+      "dosya": "kmeans_emotion_s3.json",
+      "sha256": "183e9f8596104a240b3bf974a4bee03afb73215a9151e8d68ab9bb44373da0a0",
+      "havuz_idx_sha256": "93d065d7a07142dbcc9d9efb7986ccdd1cd212fd65b99d9819f3055b2cadb519",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-191932_kmeans_emotion_s3",
+      "kaynak_sha256": "183e9f8596104a240b3bf974a4bee03afb73215a9151e8d68ab9bb44373da0a0",
+      "kopyalama": "2026-10-09T19:16:49"
+    },
+    "kmeans_emotion_s4": {
+      "dosya": "kmeans_emotion_s4.json",
+      "sha256": "e4c383daa514ac2d2bc1d0c7c0cd731a6e7a11bd67ce7d8c51cedbdb8b279c8e",
+      "havuz_idx_sha256": "8d9a868fd10d207948e8ddb2a098dd1b088f62dafbafb78e3a618dc71014dffa",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-192117_kmeans_emotion_s4",
+      "kaynak_sha256": "e4c383daa514ac2d2bc1d0c7c0cd731a6e7a11bd67ce7d8c51cedbdb8b279c8e",
+      "kopyalama": "2026-10-09T19:16:49"
+    },
+    "kmeans_emotion_s5": {
+      "dosya": "kmeans_emotion_s5.json",
+      "sha256": "9464c6f1b7c4742d9007a224a60774e4830ee6d42c097b393435ec44ab3af542",
+      "havuz_idx_sha256": "363a46da0bb5772aa11075b627adfa3885e2c039de3f9289b5f3f0f4f518668b",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-192239_kmeans_emotion_s5",
+      "kaynak_sha256": "9464c6f1b7c4742d9007a224a60774e4830ee6d42c097b393435ec44ab3af542",
+      "kopyalama": "2026-10-09T19:16:49"
+    },
+    "kmeans_emotion_s6": {
+      "dosya": "kmeans_emotion_s6.json",
+      "sha256": "31467fe0d10664b603ff4e34abc3a7c34bb3ea7f71bac871858f45e6776317af",
+      "havuz_idx_sha256": "583833594d6d6c1993908b50d3b1a0ff35633b4d937423a5b093707553eafff9",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-192414_kmeans_emotion_s6",
+      "kaynak_sha256": "31467fe0d10664b603ff4e34abc3a7c34bb3ea7f71bac871858f45e6776317af",
+      "kopyalama": "2026-10-09T19:16:49"
+    },
+    "kmeans_emotion_s7": {
+      "dosya": "kmeans_emotion_s7.json",
+      "sha256": "3eb0dda87ad54a7c3d6d63c405bed975994d541797f71fe391fddb669510967f",
+      "havuz_idx_sha256": "407abd3fb93ff4d1c9da7867288b89fa7c46a523128d04630c1e0986ffa77b9a",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-192550_kmeans_emotion_s7",
+      "kaynak_sha256": "3eb0dda87ad54a7c3d6d63c405bed975994d541797f71fe391fddb669510967f",
+      "kopyalama": "2026-10-09T19:16:49"
+    },
+    "kmeans_emotion_s8": {
+      "dosya": "kmeans_emotion_s8.json",
+      "sha256": "cda9e2905b247b5d6b021e1efdfc72c69a4ffeedae6c74bbb19fdb1bf062dfa0",
+      "havuz_idx_sha256": "f686e57ddd93f3041342a896b2d98d7893b32e64b3bdd35cbb43973717769020",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-192732_kmeans_emotion_s8",
+      "kaynak_sha256": "cda9e2905b247b5d6b021e1efdfc72c69a4ffeedae6c74bbb19fdb1bf062dfa0",
+      "kopyalama": "2026-10-09T19:16:49"
+    },
+    "kmeans_emotion_s9": {
+      "dosya": "kmeans_emotion_s9.json",
+      "sha256": "32f2133f6250a0b9e74a477f24b3dd957218234a41f30d748a99ee8b3de305de",
+      "havuz_idx_sha256": "75e3508b9823ddf9aa84a8643adc4cab24aa4d5658d9d4095e2be33250315169",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-192908_kmeans_emotion_s9",
+      "kaynak_sha256": "32f2133f6250a0b9e74a477f24b3dd957218234a41f30d748a99ee8b3de305de",
+      "kopyalama": "2026-10-09T19:16:49"
+    },
+    "typiclust_emotion_s0": {
+      "dosya": "typiclust_emotion_s0.json",
+      "sha256": "94a35009f8000802db9ad01986f4978163472d092b999025b6bc68878731e2a1",
+      "havuz_idx_sha256": "4b9371d1747ab6bbb3290dbca872df04196ed60c62d0832e7357e027b5fd5080",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261009-145400_typiclust_emotion_s0",
+      "kaynak_sha256": "94a35009f8000802db9ad01986f4978163472d092b999025b6bc68878731e2a1",
+      "kopyalama": "2026-10-09T19:16:49"
+    },
+    "typiclust_emotion_s1": {
+      "dosya": "typiclust_emotion_s1.json",
+      "sha256": "629e28d8841d8e5694658f9b9692087d80d09998b583aa8477a20bb380dfa4ca",
+      "havuz_idx_sha256": "8f57dbb068b9dff4c923fbb4afc85895271985103c065ff7bed317042a406bb7",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261009-145543_typiclust_emotion_s1",
+      "kaynak_sha256": "629e28d8841d8e5694658f9b9692087d80d09998b583aa8477a20bb380dfa4ca",
+      "kopyalama": "2026-10-09T19:16:50"
+    },
+    "typiclust_emotion_s2": {
+      "dosya": "typiclust_emotion_s2.json",
+      "sha256": "25bc0ca646005a96689e070d235f4b56fa10266458083d43818bcafd0ca7245e",
+      "havuz_idx_sha256": "d7d02d8c15dd010b1b971d43123b4ef58d813d74a14ae5889a70b9a2abc8b2f2",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261009-145723_typiclust_emotion_s2",
+      "kaynak_sha256": "25bc0ca646005a96689e070d235f4b56fa10266458083d43818bcafd0ca7245e",
+      "kopyalama": "2026-10-09T19:16:50"
+    },
+    "typiclust_emotion_s3": {
+      "dosya": "typiclust_emotion_s3.json",
+      "sha256": "84b455f71c0965d7611da6fb450f06c5e12759441b2111a5769c0be28838c11f",
+      "havuz_idx_sha256": "a420ad942476b7204097c18bc85e43c1c5703c8001a84332ade754da7709471a",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261009-145859_typiclust_emotion_s3",
+      "kaynak_sha256": "84b455f71c0965d7611da6fb450f06c5e12759441b2111a5769c0be28838c11f",
+      "kopyalama": "2026-10-09T19:16:50"
+    },
+    "typiclust_emotion_s4": {
+      "dosya": "typiclust_emotion_s4.json",
+      "sha256": "b6c80ee593c8dfa29bc05eccc65206f2cd1ee15ce446f4b9703f20e9752036f3",
+      "havuz_idx_sha256": "e869f47a69b9ed38a0c9f297cb8ab5d3f3857b7403a2db574ed0c366af5900aa",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261009-150034_typiclust_emotion_s4",
+      "kaynak_sha256": "b6c80ee593c8dfa29bc05eccc65206f2cd1ee15ce446f4b9703f20e9752036f3",
+      "kopyalama": "2026-10-09T19:16:50"
+    },
+    "typiclust_emotion_s5": {
+      "dosya": "typiclust_emotion_s5.json",
+      "sha256": "566bedc7dae0f26c5bef70cc8b4674405619a6d1b436b9ed8aede1c1111b4d97",
+      "havuz_idx_sha256": "8993ee6377951c84041cc30fa18ee6e6d5b239f4db93312550e64f43e0811438",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261009-150207_typiclust_emotion_s5",
+      "kaynak_sha256": "566bedc7dae0f26c5bef70cc8b4674405619a6d1b436b9ed8aede1c1111b4d97",
+      "kopyalama": "2026-10-09T19:16:50"
+    },
+    "typiclust_emotion_s6": {
+      "dosya": "typiclust_emotion_s6.json",
+      "sha256": "a2feeeb5f141601a900ab63b3ea85351d39c86d204b569a73b1e8e6930d2f167",
+      "havuz_idx_sha256": "d2cbaacedcff35fd544eedad9cd5d7625fde3f17ddc4d914487f42efd348c2f8",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261009-150335_typiclust_emotion_s6",
+      "kaynak_sha256": "a2feeeb5f141601a900ab63b3ea85351d39c86d204b569a73b1e8e6930d2f167",
+      "kopyalama": "2026-10-09T19:16:50"
+    },
+    "typiclust_emotion_s7": {
+      "dosya": "typiclust_emotion_s7.json",
+      "sha256": "d654c6bc5db84e97396c5b369c9985d1a6d9908c9e964a1604ffdcb48c40b7a0",
+      "havuz_idx_sha256": "7a610932e0205a182eae7a089eab6d3d8cbb42279ef3dd08e695d90dd2badab5",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261009-150518_typiclust_emotion_s7",
+      "kaynak_sha256": "d654c6bc5db84e97396c5b369c9985d1a6d9908c9e964a1604ffdcb48c40b7a0",
+      "kopyalama": "2026-10-09T19:16:50"
+    },
+    "typiclust_emotion_s8": {
+      "dosya": "typiclust_emotion_s8.json",
+      "sha256": "30a3a1dc3bcad183de36665b113184e652492e2cad71bf6931b235e89ec9ea84",
+      "havuz_idx_sha256": "63d0fa9641eff319d6291a670b159ac5e60e68fbba9ff4fb920674ac8c05f164",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261009-150654_typiclust_emotion_s8",
+      "kaynak_sha256": "30a3a1dc3bcad183de36665b113184e652492e2cad71bf6931b235e89ec9ea84",
+      "kopyalama": "2026-10-09T19:16:50"
+    },
+    "typiclust_emotion_s9": {
+      "dosya": "typiclust_emotion_s9.json",
+      "sha256": "51a3b0a618c382d5a9db5e7d8b5b0e2b91f0e516b570089202608a1d46fe4f91",
+      "havuz_idx_sha256": "e09295cdcb85653b75aa8741d1ae4d27ed0e801e152e0e05df8b61d065c66ac6",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261009-150828_typiclust_emotion_s9",
+      "kaynak_sha256": "51a3b0a618c382d5a9db5e7d8b5b0e2b91f0e516b570089202608a1d46fe4f91",
+      "kopyalama": "2026-10-09T19:16:50"
+    },
+    "baseline_ttc4900_s0": {
+      "dosya": "baseline_ttc4900_s0.json",
+      "sha256": "65319f894502c18d63844dec7b2aa1d97e4e84df881e3f120a00e739ec313573",
+      "havuz_idx_sha256": "b3e04490ac48f25ecc77e7e4f3871e8ffc12c18acb38338b1afe3b9e39b348aa",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-001810_baseline_ttc4900_s0",
+      "kaynak_sha256": "65319f894502c18d63844dec7b2aa1d97e4e84df881e3f120a00e739ec313573",
+      "kopyalama": "2026-10-09T19:16:50"
+    },
+    "baseline_ttc4900_s1": {
+      "dosya": "baseline_ttc4900_s1.json",
+      "sha256": "e76fd918124bdc7a1138de440e86081631ad74f75c7f282069f5f9b63da51c87",
+      "havuz_idx_sha256": "90a99f2e221b61ff59e3c2aaaecd8e2955d58cd6cd67e9054ec4af7c9e842852",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-011638_baseline_ttc4900_s1",
+      "kaynak_sha256": "e76fd918124bdc7a1138de440e86081631ad74f75c7f282069f5f9b63da51c87",
+      "kopyalama": "2026-10-09T19:16:50"
+    },
+    "baseline_ttc4900_s2": {
+      "dosya": "baseline_ttc4900_s2.json",
+      "sha256": "8c8e828b718085e18ca9ec8a5fe112d0a3fd4af1a5cbea5d85b74acedbb1584e",
+      "havuz_idx_sha256": "678ebb0ac4a1bb03657d2f667ac76e1e80e80bfa139b103a7e04de219b536b92",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-021511_baseline_ttc4900_s2",
+      "kaynak_sha256": "8c8e828b718085e18ca9ec8a5fe112d0a3fd4af1a5cbea5d85b74acedbb1584e",
+      "kopyalama": "2026-10-09T19:16:50"
+    },
+    "baseline_ttc4900_s3": {
+      "dosya": "baseline_ttc4900_s3.json",
+      "sha256": "85177e5f88dd80189dc5dfeb7a638f8ad8d1778029ad5fb249f2980f9de16b5e",
+      "havuz_idx_sha256": "8b1a361df407981376bbef2414539e932a1de104812a4d0071a394bd52435823",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-031221_baseline_ttc4900_s3",
+      "kaynak_sha256": "85177e5f88dd80189dc5dfeb7a638f8ad8d1778029ad5fb249f2980f9de16b5e",
+      "kopyalama": "2026-10-09T19:16:50"
+    },
+    "baseline_ttc4900_s4": {
+      "dosya": "baseline_ttc4900_s4.json",
+      "sha256": "0494daad2119a1c3fc0df3004c0a301578c0ce7a4f5586b360df681d47bef17d",
+      "havuz_idx_sha256": "cf48abd179889abd4924d3dbc0fbb8ee7c47a0838ecae50ea6dd1ac7a19079c7",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-041137_baseline_ttc4900_s4",
+      "kaynak_sha256": "0494daad2119a1c3fc0df3004c0a301578c0ce7a4f5586b360df681d47bef17d",
+      "kopyalama": "2026-10-09T19:16:50"
+    },
+    "baseline_ttc4900_s5": {
+      "dosya": "baseline_ttc4900_s5.json",
+      "sha256": "f65932823d7e57eba60073062eaec47812ae5c80efbfa957a5935461e0f4be87",
+      "havuz_idx_sha256": "5ef1fc3e24dcbc867e0d1a124cb169191528859ad03639b15d5e7976366a10d5",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-050928_baseline_ttc4900_s5",
+      "kaynak_sha256": "f65932823d7e57eba60073062eaec47812ae5c80efbfa957a5935461e0f4be87",
+      "kopyalama": "2026-10-09T19:16:50"
+    },
+    "baseline_ttc4900_s6": {
+      "dosya": "baseline_ttc4900_s6.json",
+      "sha256": "de8955dba18b0185346bb58d3c44339d773f13263f19cf5e4a39fc3ce658b255",
+      "havuz_idx_sha256": "134f5f9998c94c439301deb5e3e102e67f98add58b579d7f5a5aad3589f24090",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-060711_baseline_ttc4900_s6",
+      "kaynak_sha256": "de8955dba18b0185346bb58d3c44339d773f13263f19cf5e4a39fc3ce658b255",
+      "kopyalama": "2026-10-09T19:16:50"
+    },
+    "baseline_ttc4900_s7": {
+      "dosya": "baseline_ttc4900_s7.json",
+      "sha256": "5f98ad189d59176cb56b23cd04ce9390630d030cee3509d39dc5a08fdb3da76d",
+      "havuz_idx_sha256": "245d9c148a70cde1bd95f773d39b04a9bb0de7e3c178877289fd387b31ea1a65",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-070536_baseline_ttc4900_s7",
+      "kaynak_sha256": "5f98ad189d59176cb56b23cd04ce9390630d030cee3509d39dc5a08fdb3da76d",
+      "kopyalama": "2026-10-09T19:16:50"
+    },
+    "baseline_ttc4900_s8": {
+      "dosya": "baseline_ttc4900_s8.json",
+      "sha256": "68df2c607c628aebcc4ac63674579a8ae04cefbcc4151ebbb77410e7f6d5c2b3",
+      "havuz_idx_sha256": "66b326e383a80a6403045799dd1ef52d62a5157d69425fd821257f54ee7bfcb6",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-080341_baseline_ttc4900_s8",
+      "kaynak_sha256": "68df2c607c628aebcc4ac63674579a8ae04cefbcc4151ebbb77410e7f6d5c2b3",
+      "kopyalama": "2026-10-09T19:16:50"
+    },
+    "baseline_ttc4900_s9": {
+      "dosya": "baseline_ttc4900_s9.json",
+      "sha256": "7edbeaab346639febb305664dc9caf75aa55817c9f8a950d01bbf896fee66fcb",
+      "havuz_idx_sha256": "7252f308ae234c929bde7984ac23b3423a2db8ccbe441427d6dd209d2c450e69",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-090246_baseline_ttc4900_s9",
+      "kaynak_sha256": "7edbeaab346639febb305664dc9caf75aa55817c9f8a950d01bbf896fee66fcb",
+      "kopyalama": "2026-10-09T19:16:50"
+    },
+    "kmeans_ttc4900_s0": {
+      "dosya": "kmeans_ttc4900_s0.json",
+      "sha256": "a57ca1bb26dee38aa702417320f81f2035d0c7b23218272829a1e28b47dc7741",
+      "havuz_idx_sha256": "9583bd112e5addd7f9abd0f319e530b7718f53961bbf589582886e192165fe6a",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-232916_kmeans_ttc4900_s0",
+      "kaynak_sha256": "a57ca1bb26dee38aa702417320f81f2035d0c7b23218272829a1e28b47dc7741",
+      "kopyalama": "2026-10-09T19:16:50"
+    },
+    "kmeans_ttc4900_s1": {
+      "dosya": "kmeans_ttc4900_s1.json",
+      "sha256": "4da5aba669da746c3b0f4cecb566e52203a040880dc514208f86aa93464d68cf",
+      "havuz_idx_sha256": "0fd63200904ad67f36bb082912f045d3299b6280695ffcd95867fbd494f34b0f",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-234115_kmeans_ttc4900_s1",
+      "kaynak_sha256": "4da5aba669da746c3b0f4cecb566e52203a040880dc514208f86aa93464d68cf",
+      "kopyalama": "2026-10-09T19:16:50"
+    },
+    "kmeans_ttc4900_s2": {
+      "dosya": "kmeans_ttc4900_s2.json",
+      "sha256": "e95033ff2fef97e224ecd45ec5cb0ecfaf94c2498f2e43cd91398aa3f0eeeb2f",
+      "havuz_idx_sha256": "88dd5f28be9c3b200d2471ea9cc235d53eb929323d4e4646f144b2f79184d665",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-235319_kmeans_ttc4900_s2",
+      "kaynak_sha256": "e95033ff2fef97e224ecd45ec5cb0ecfaf94c2498f2e43cd91398aa3f0eeeb2f",
+      "kopyalama": "2026-10-09T19:16:50"
+    },
+    "kmeans_ttc4900_s3": {
+      "dosya": "kmeans_ttc4900_s3.json",
+      "sha256": "0e0c45fdcc28898a0498b3f17b223535610d6787f881cefbfafe2f58b5c1ff96",
+      "havuz_idx_sha256": "a75428083de78104e8f7ddb624817e14eceb651132b696bae3d18a1f65f9e5c4",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261009-000523_kmeans_ttc4900_s3",
+      "kaynak_sha256": "0e0c45fdcc28898a0498b3f17b223535610d6787f881cefbfafe2f58b5c1ff96",
+      "kopyalama": "2026-10-09T19:16:50"
+    },
+    "kmeans_ttc4900_s4": {
+      "dosya": "kmeans_ttc4900_s4.json",
+      "sha256": "51cf4d1156ce87339d94e96369ce7e9fa0e8491af6dec9e4bd2271f2fe65ac09",
+      "havuz_idx_sha256": "6ffde33ac2f86de3aadb9ea5e32809261a92373b8c4cca118fa4f3271f159e26",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261009-001731_kmeans_ttc4900_s4",
+      "kaynak_sha256": "51cf4d1156ce87339d94e96369ce7e9fa0e8491af6dec9e4bd2271f2fe65ac09",
+      "kopyalama": "2026-10-09T19:16:50"
+    },
+    "kmeans_ttc4900_s5": {
+      "dosya": "kmeans_ttc4900_s5.json",
+      "sha256": "d3e319a69eee16977f5d94e353ed4b88ff7aae4405a7a801f908bb21f8d7f1de",
+      "havuz_idx_sha256": "5344354afe8c03da7df85974257ef02ee5b8a2dd749217f5a6055051e9f6fe20",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261009-002953_kmeans_ttc4900_s5",
+      "kaynak_sha256": "d3e319a69eee16977f5d94e353ed4b88ff7aae4405a7a801f908bb21f8d7f1de",
+      "kopyalama": "2026-10-09T19:16:50"
+    },
+    "kmeans_ttc4900_s6": {
+      "dosya": "kmeans_ttc4900_s6.json",
+      "sha256": "75e4bef293510771eb6722b40d9400ca9b55adc841d6a13eb3548d8e12d479e8",
+      "havuz_idx_sha256": "b4504010e3f7df8d43b8fd1816f220589a9882d26e083a6fa24866d3439aa8e7",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261009-004210_kmeans_ttc4900_s6",
+      "kaynak_sha256": "75e4bef293510771eb6722b40d9400ca9b55adc841d6a13eb3548d8e12d479e8",
+      "kopyalama": "2026-10-09T19:16:50"
+    },
+    "kmeans_ttc4900_s7": {
+      "dosya": "kmeans_ttc4900_s7.json",
+      "sha256": "50211e6bde36e992d3da869c3d6f2efa06a0a0a833885931a25db7418379b526",
+      "havuz_idx_sha256": "2fe2ef43c570edf1d56fa0166a72d95ea4dc6f85681ce3e61f98440ba7f7f6f0",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261009-005417_kmeans_ttc4900_s7",
+      "kaynak_sha256": "50211e6bde36e992d3da869c3d6f2efa06a0a0a833885931a25db7418379b526",
+      "kopyalama": "2026-10-09T19:16:50"
+    },
+    "kmeans_ttc4900_s8": {
+      "dosya": "kmeans_ttc4900_s8.json",
+      "sha256": "e0c3c17c858f66ef1f5d45e82515043cd5000b230ada202db0e0fb418f691c00",
+      "havuz_idx_sha256": "afb8b3f43759ce60fbbeb3e4134202afcfb6b1fd5c2f17198eb9475ad4536f38",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261009-010625_kmeans_ttc4900_s8",
+      "kaynak_sha256": "e0c3c17c858f66ef1f5d45e82515043cd5000b230ada202db0e0fb418f691c00",
+      "kopyalama": "2026-10-09T19:16:50"
+    },
+    "kmeans_ttc4900_s9": {
+      "dosya": "kmeans_ttc4900_s9.json",
+      "sha256": "b521b37b1dcfc2796f97ea21f5912443c2ed457ee28f724a5131739bd2b0d6a3",
+      "havuz_idx_sha256": "7ee6e5737ca0229e0269a43a7c522effdc230b56c9f270ab948913c38b7d1edb",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261009-011829_kmeans_ttc4900_s9",
+      "kaynak_sha256": "b521b37b1dcfc2796f97ea21f5912443c2ed457ee28f724a5131739bd2b0d6a3",
+      "kopyalama": "2026-10-09T19:16:50"
+    },
+    "baseline_dbpedia14_s0": {
+      "dosya": "baseline_dbpedia14_s0.json",
+      "sha256": "7b2c2b1009ec6e5702b88df4adab63eebfe5fe729302da88fd21d2c07fceba29",
+      "havuz_idx_sha256": "818e7dc5f16edaec13e402035a70bce407f7da56695155d86b12d9f37b41db54",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261007-233359_baseline_dbpedia14_s0",
+      "kaynak_sha256": "7b2c2b1009ec6e5702b88df4adab63eebfe5fe729302da88fd21d2c07fceba29",
+      "kopyalama": "2026-10-09T19:16:50"
+    },
+    "baseline_dbpedia14_s1": {
+      "dosya": "baseline_dbpedia14_s1.json",
+      "sha256": "f8c6c99802d7d9032855c358882d08b9a01854e564770c86c2f823f2c7b5417e",
+      "havuz_idx_sha256": "7ba270a3e201ed6162bbf5eab18b2033f44de4a5c64d1315068cb6d5b0ceb195",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-003220_baseline_dbpedia14_s1",
+      "kaynak_sha256": "f8c6c99802d7d9032855c358882d08b9a01854e564770c86c2f823f2c7b5417e",
+      "kopyalama": "2026-10-09T19:16:50"
+    },
+    "baseline_dbpedia14_s2": {
+      "dosya": "baseline_dbpedia14_s2.json",
+      "sha256": "a44bb739bd5e6d180af518eb276a7470acc731f0d5c215b9d83b417ce6c72ec9",
+      "havuz_idx_sha256": "92ad094003eab26679d37ea651112fc5e52e98ec740ccdfe533cd448b489c90f",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-013040_baseline_dbpedia14_s2",
+      "kaynak_sha256": "a44bb739bd5e6d180af518eb276a7470acc731f0d5c215b9d83b417ce6c72ec9",
+      "kopyalama": "2026-10-09T19:16:50"
+    },
+    "baseline_dbpedia14_s3": {
+      "dosya": "baseline_dbpedia14_s3.json",
+      "sha256": "2cd6f31836458dbcf42671c1759c225c0f54ebabfea42dc8a03b4661fbaf8cd1",
+      "havuz_idx_sha256": "0218b104b9090e6c25a3614d26af2dfc787464d765b972edfe4284a094e48580",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-022914_baseline_dbpedia14_s3",
+      "kaynak_sha256": "2cd6f31836458dbcf42671c1759c225c0f54ebabfea42dc8a03b4661fbaf8cd1",
+      "kopyalama": "2026-10-09T19:16:50"
+    },
+    "baseline_dbpedia14_s4": {
+      "dosya": "baseline_dbpedia14_s4.json",
+      "sha256": "8f7e3e371ddc95ae942235df4aebd11be0f7c69f6e5ed504a02459bd334db5f3",
+      "havuz_idx_sha256": "e76c98532e0d84f90e0aaea53b5537e4c430a8caf941f3e67a1158d29a2032b6",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-032624_baseline_dbpedia14_s4",
+      "kaynak_sha256": "8f7e3e371ddc95ae942235df4aebd11be0f7c69f6e5ed504a02459bd334db5f3",
+      "kopyalama": "2026-10-09T19:16:50"
+    },
+    "baseline_dbpedia14_s5": {
+      "dosya": "baseline_dbpedia14_s5.json",
+      "sha256": "5d783a4e082f240103a8d9a11a8b08c28981cf580aff031e504d21f1559d8277",
+      "havuz_idx_sha256": "0500ded46ab095531fa75413f9d5862058e130e8cab189fc9bd17243477c4184",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-042542_baseline_dbpedia14_s5",
+      "kaynak_sha256": "5d783a4e082f240103a8d9a11a8b08c28981cf580aff031e504d21f1559d8277",
+      "kopyalama": "2026-10-09T19:16:50"
+    },
+    "baseline_dbpedia14_s6": {
+      "dosya": "baseline_dbpedia14_s6.json",
+      "sha256": "27cd026fcd9069cf75fb7cb5abb472787ed715a526588c623191b3f2b383d624",
+      "havuz_idx_sha256": "65c885a47c3f80f1a7d2a2319da64e71e4fecdf270b38322fddf894cc8663f87",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-052336_baseline_dbpedia14_s6",
+      "kaynak_sha256": "27cd026fcd9069cf75fb7cb5abb472787ed715a526588c623191b3f2b383d624",
+      "kopyalama": "2026-10-09T19:16:50"
+    },
+    "baseline_dbpedia14_s7": {
+      "dosya": "baseline_dbpedia14_s7.json",
+      "sha256": "b16f3137ff75d62ff06483e9ced9ba787c208915581d1077dc4feb819d4ee977",
+      "havuz_idx_sha256": "59786b68e3391a063a43c18a7a3b4cdcf6fecf58101ce9432376e5c144a54f43",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-062107_baseline_dbpedia14_s7",
+      "kaynak_sha256": "b16f3137ff75d62ff06483e9ced9ba787c208915581d1077dc4feb819d4ee977",
+      "kopyalama": "2026-10-09T19:16:50"
+    },
+    "baseline_dbpedia14_s8": {
+      "dosya": "baseline_dbpedia14_s8.json",
+      "sha256": "a3a1dc3484e723458326a92e87c9cba546980e1d391b59b1ef197f0f8e96256c",
+      "havuz_idx_sha256": "6e14935d961ccaa22ffc9962a93ae6cc1038e91f7b07e26c1e3677394a10144a",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-071949_baseline_dbpedia14_s8",
+      "kaynak_sha256": "a3a1dc3484e723458326a92e87c9cba546980e1d391b59b1ef197f0f8e96256c",
+      "kopyalama": "2026-10-09T19:16:50"
+    },
+    "baseline_dbpedia14_s9": {
+      "dosya": "baseline_dbpedia14_s9.json",
+      "sha256": "be4770e54b08e4562f955da929c65c765e54690f0ed810b8aaaab11ad1ef972f",
+      "havuz_idx_sha256": "4cdc11a3ecb8f6827971a64addd4626abd8a9b36f636889bdbf408e170246ef9",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-081812_baseline_dbpedia14_s9",
+      "kaynak_sha256": "be4770e54b08e4562f955da929c65c765e54690f0ed810b8aaaab11ad1ef972f",
+      "kopyalama": "2026-10-09T19:16:50"
+    },
+    "kmeans_dbpedia14_s0": {
+      "dosya": "kmeans_dbpedia14_s0.json",
+      "sha256": "69d172d16c44010c36c2c09eaf433dabad9e541f2e01cc0601ab498c467283c4",
+      "havuz_idx_sha256": "da84334d522e60c42a493cd5e1b53759792a28cf57b3032f3d77f20801566bf1",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-194700_kmeans_dbpedia14_s0",
+      "kaynak_sha256": "69d172d16c44010c36c2c09eaf433dabad9e541f2e01cc0601ab498c467283c4",
+      "kopyalama": "2026-10-09T19:16:50"
+    },
+    "kmeans_dbpedia14_s1": {
+      "dosya": "kmeans_dbpedia14_s1.json",
+      "sha256": "4b1373284e45b32d1cc0798e2b428ef7afc0e29d818a356f084d520982760056",
+      "havuz_idx_sha256": "ed9d8a4b2dbfd7b17e80919431f615e3c0662ae0b5ce922bd26bbe811f10faed",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-200006_kmeans_dbpedia14_s1",
+      "kaynak_sha256": "4b1373284e45b32d1cc0798e2b428ef7afc0e29d818a356f084d520982760056",
+      "kopyalama": "2026-10-09T19:16:50"
+    },
+    "kmeans_dbpedia14_s2": {
+      "dosya": "kmeans_dbpedia14_s2.json",
+      "sha256": "1286257125031aa1ef79ea8834529569a034e03b77c8111738ac4ae30ec63dab",
+      "havuz_idx_sha256": "aa1912f5506296a68e57a825a2fbd76ab2ee3be7605c37e7f40e799bcb35b4ce",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-201038_kmeans_dbpedia14_s2",
+      "kaynak_sha256": "1286257125031aa1ef79ea8834529569a034e03b77c8111738ac4ae30ec63dab",
+      "kopyalama": "2026-10-09T19:16:51"
+    },
+    "kmeans_dbpedia14_s3": {
+      "dosya": "kmeans_dbpedia14_s3.json",
+      "sha256": "99137519e259c4322f269054cb60d725bf1f1556acbb9338ad584ee1bd0cc51d",
+      "havuz_idx_sha256": "b01df2f4b43c26f38300a3499521dafe5d5bdc63f26f83110fc46564cd79498e",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-202131_kmeans_dbpedia14_s3",
+      "kaynak_sha256": "99137519e259c4322f269054cb60d725bf1f1556acbb9338ad584ee1bd0cc51d",
+      "kopyalama": "2026-10-09T19:16:51"
+    },
+    "kmeans_dbpedia14_s4": {
+      "dosya": "kmeans_dbpedia14_s4.json",
+      "sha256": "29d0a7f8618fec1da43639eafb3cea947b7e8df6bdc3d7a67e630391a58309bb",
+      "havuz_idx_sha256": "b5c5b7223c57751ffbf58ea419348429afce6baceee36c58b114fd5210f61190",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-203227_kmeans_dbpedia14_s4",
+      "kaynak_sha256": "29d0a7f8618fec1da43639eafb3cea947b7e8df6bdc3d7a67e630391a58309bb",
+      "kopyalama": "2026-10-09T19:16:51"
+    },
+    "kmeans_dbpedia14_s5": {
+      "dosya": "kmeans_dbpedia14_s5.json",
+      "sha256": "155e310868b17c40459890332f8dcb3dc34eedc75efa875e113553be09cebd77",
+      "havuz_idx_sha256": "b7fa872755b4be6cfc74bc2ab489e778373cf72a5b56d382cac01f0939d95d35",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-204334_kmeans_dbpedia14_s5",
+      "kaynak_sha256": "155e310868b17c40459890332f8dcb3dc34eedc75efa875e113553be09cebd77",
+      "kopyalama": "2026-10-09T19:16:51"
+    },
+    "kmeans_dbpedia14_s6": {
+      "dosya": "kmeans_dbpedia14_s6.json",
+      "sha256": "23640773d2da73b053af2cc4e814798e5f0ef94a0e01206bed6a954bab391155",
+      "havuz_idx_sha256": "d05261cc45b39da3c75341dcab5b42d4e662830efe58feb0578153aa78748e8f",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-205443_kmeans_dbpedia14_s6",
+      "kaynak_sha256": "23640773d2da73b053af2cc4e814798e5f0ef94a0e01206bed6a954bab391155",
+      "kopyalama": "2026-10-09T19:16:51"
+    },
+    "kmeans_dbpedia14_s7": {
+      "dosya": "kmeans_dbpedia14_s7.json",
+      "sha256": "f3920ae5255c469e3311d35224698e38868ac53f159cbbc1367d04642bc5a318",
+      "havuz_idx_sha256": "750fe2aecff1ec79bd0bbb19f18e6e91f27628eaa7f7aa643705f13ef84461c2",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-210559_kmeans_dbpedia14_s7",
+      "kaynak_sha256": "f3920ae5255c469e3311d35224698e38868ac53f159cbbc1367d04642bc5a318",
+      "kopyalama": "2026-10-09T19:16:51"
+    },
+    "kmeans_dbpedia14_s8": {
+      "dosya": "kmeans_dbpedia14_s8.json",
+      "sha256": "cffc176ebda2cfbe200cc4f36592260300f13d7d98332626f1f6ed2a3cd74382",
+      "havuz_idx_sha256": "d7aa927b194c7ca26c8a2e204e0c4eeac92351922a088f158552e887a1eb4251",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-211711_kmeans_dbpedia14_s8",
+      "kaynak_sha256": "cffc176ebda2cfbe200cc4f36592260300f13d7d98332626f1f6ed2a3cd74382",
+      "kopyalama": "2026-10-09T19:16:51"
+    },
+    "kmeans_dbpedia14_s9": {
+      "dosya": "kmeans_dbpedia14_s9.json",
+      "sha256": "87639f0766555d50e88907a2028d70d1425506db3fd2e2c113ea8a3db6687473",
+      "havuz_idx_sha256": "bbdfbe2649a8bbe78d7176af5fdc2748e15c29e456c20b6e553697c8667f10d6",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261008-212743_kmeans_dbpedia14_s9",
+      "kaynak_sha256": "87639f0766555d50e88907a2028d70d1425506db3fd2e2c113ea8a3db6687473",
+      "kopyalama": "2026-10-09T19:16:51"
+    },
+    "typiclust_dbpedia14_s0": {
+      "dosya": "typiclust_dbpedia14_s0.json",
+      "sha256": "4fea43c299bd4637f5cb7c373b3166979e013f0665f8606801ec9cc1237824bf",
+      "havuz_idx_sha256": "6b1988dba58eea30598ad2683957329928e974d677c329df701080054e57c02e",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261009-152526_typiclust_dbpedia14_s0",
+      "kaynak_sha256": "4fea43c299bd4637f5cb7c373b3166979e013f0665f8606801ec9cc1237824bf",
+      "kopyalama": "2026-10-09T19:16:51"
+    },
+    "typiclust_dbpedia14_s1": {
+      "dosya": "typiclust_dbpedia14_s1.json",
+      "sha256": "7784c817e31c92bffb8f2444efa2bdb000a959c9b38944fa1bd69bb3bb0a46b2",
+      "havuz_idx_sha256": "7571bbcd3b556fbc772fd8d023daacb9523d5dbb5b6836faa168bb924a51fc89",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261009-153646_typiclust_dbpedia14_s1",
+      "kaynak_sha256": "7784c817e31c92bffb8f2444efa2bdb000a959c9b38944fa1bd69bb3bb0a46b2",
+      "kopyalama": "2026-10-09T19:16:51"
+    },
+    "typiclust_dbpedia14_s2": {
+      "dosya": "typiclust_dbpedia14_s2.json",
+      "sha256": "32242f5359f1f18cbc372692a31d563e7a8c534c3a883896e3e0dc6241cc41ab",
+      "havuz_idx_sha256": "6b53facbd1f148a08b7394cdb7549d12adf65fb3de707f8a883c83a76cb3e8ac",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261009-154748_typiclust_dbpedia14_s2",
+      "kaynak_sha256": "32242f5359f1f18cbc372692a31d563e7a8c534c3a883896e3e0dc6241cc41ab",
+      "kopyalama": "2026-10-09T19:16:51"
+    },
+    "typiclust_dbpedia14_s3": {
+      "dosya": "typiclust_dbpedia14_s3.json",
+      "sha256": "36189cbd63eb7247c7d888c09f0a6a902ffbd46f8479e11f2d4f3f70650cf802",
+      "havuz_idx_sha256": "674d0f6ce8286c18148f3235a2f5e3a4725eebe886ed5067ec408319ec49ee2a",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261009-155901_typiclust_dbpedia14_s3",
+      "kaynak_sha256": "36189cbd63eb7247c7d888c09f0a6a902ffbd46f8479e11f2d4f3f70650cf802",
+      "kopyalama": "2026-10-09T19:16:51"
+    },
+    "typiclust_dbpedia14_s4": {
+      "dosya": "typiclust_dbpedia14_s4.json",
+      "sha256": "6132da2f99c9e28e9ac68a2e3de1bb66612628057677b17cc1960c557fb0b1fe",
+      "havuz_idx_sha256": "9e8f481be0dd8d555269b08ef69500dc34ed7a7256d1ed6e866db4baef665849",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261009-160956_typiclust_dbpedia14_s4",
+      "kaynak_sha256": "6132da2f99c9e28e9ac68a2e3de1bb66612628057677b17cc1960c557fb0b1fe",
+      "kopyalama": "2026-10-09T19:16:51"
+    },
+    "typiclust_dbpedia14_s5": {
+      "dosya": "typiclust_dbpedia14_s5.json",
+      "sha256": "7a687e79ba3f2b4fede2ef74917bf70e9f950f170c6f429c83cfc79a87d3f67a",
+      "havuz_idx_sha256": "4585d320a1d40e97440a905c1e78edf65c484c38b1834d6342a014879b17e03c",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261009-162051_typiclust_dbpedia14_s5",
+      "kaynak_sha256": "7a687e79ba3f2b4fede2ef74917bf70e9f950f170c6f429c83cfc79a87d3f67a",
+      "kopyalama": "2026-10-09T19:16:51"
+    },
+    "typiclust_dbpedia14_s6": {
+      "dosya": "typiclust_dbpedia14_s6.json",
+      "sha256": "9beb99754f594f7307b239fc27d1d28cd72fe353e1a0dd38142e7a80c21ffc55",
+      "havuz_idx_sha256": "030c7bb684deba5aa642773e55e390aeee83f4ec82ce2d00f591e0ddccc62edf",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261009-163207_typiclust_dbpedia14_s6",
+      "kaynak_sha256": "9beb99754f594f7307b239fc27d1d28cd72fe353e1a0dd38142e7a80c21ffc55",
+      "kopyalama": "2026-10-09T19:16:51"
+    },
+    "typiclust_dbpedia14_s7": {
+      "dosya": "typiclust_dbpedia14_s7.json",
+      "sha256": "565f07225650840559ad2499d2dfecbf25e8024656878a232eb1e288213aed50",
+      "havuz_idx_sha256": "0198ef1800f5391c7e00d8293556313bab8b1f5424a370cbdaac0ded2c1db96d",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261009-164315_typiclust_dbpedia14_s7",
+      "kaynak_sha256": "565f07225650840559ad2499d2dfecbf25e8024656878a232eb1e288213aed50",
+      "kopyalama": "2026-10-09T19:16:51"
+    },
+    "typiclust_dbpedia14_s8": {
+      "dosya": "typiclust_dbpedia14_s8.json",
+      "sha256": "bb410f6194b0ca5cc0fdeba0b31f5ad6df5b0fbeb8b3c3543141bd0a16889114",
+      "havuz_idx_sha256": "bd0536b6103cb759851522e1bee5e841a719ced0dd828f0b28c70067a6cc8196",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261009-165441_typiclust_dbpedia14_s8",
+      "kaynak_sha256": "bb410f6194b0ca5cc0fdeba0b31f5ad6df5b0fbeb8b3c3543141bd0a16889114",
+      "kopyalama": "2026-10-09T19:16:51"
+    },
+    "typiclust_dbpedia14_s9": {
+      "dosya": "typiclust_dbpedia14_s9.json",
+      "sha256": "e6520f5cda853974a9ccff3a52a70c9907226dd577c1b595ddc9d7df24f79bf6",
+      "havuz_idx_sha256": "c828e76cdec7fce4f812d478bfc4fd1c84f091e7fc7b2f7b34c00ae6ffc9c78d",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261009-170517_typiclust_dbpedia14_s9",
+      "kaynak_sha256": "e6520f5cda853974a9ccff3a52a70c9907226dd577c1b595ddc9d7df24f79bf6",
+      "kopyalama": "2026-10-09T19:16:51"
+    },
+    "kcenter_emotion_s0": {
+      "dosya": "kcenter_emotion_s0.json",
+      "sha256": "a549bd636871982ac7d30cb7bf55f554237c6ea5987d4903239c5504598680a0",
+      "havuz_idx_sha256": "79633f158aad1fb57f027b6de6479cd6577e0699b293eaac10815542a6998acd",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261010-103434_kcenter_emotion_s0",
+      "kaynak_sha256": "a549bd636871982ac7d30cb7bf55f554237c6ea5987d4903239c5504598680a0",
+      "kopyalama": "2026-10-12T23:01:22",
+      "onceki_yerel": {
+        "sha256": "d115c9b537eb06b6d0df7c50fb2040b8731f32e07ca924a2f322e1024046168d",
+        "havuz_idx_sha256": "79633f158aad1fb57f027b6de6479cd6577e0699b293eaac10815542a6998acd",
+        "uretim_zaman": "2026-10-09T19:17:18",
+        "capraz": {
+          "eslesme": true,
+          "farkli_alanlar": [],
+          "kesisim": 48,
+          "n": 48,
+          "yerel_havuz_idx_sha256": "79633f158aad1fb57f027b6de6479cd6577e0699b293eaac10815542a6998acd",
+          "setfit_havuz_idx_sha256": "79633f158aad1fb57f027b6de6479cd6577e0699b293eaac10815542a6998acd",
+          "dosya_sha_esit": false,
+          "setfit_run": "20261010-103434_kcenter_emotion_s0",
+          "zaman": "2026-10-12T23:01:22"
+        }
+      }
+    },
+    "kcenter_emotion_s1": {
+      "dosya": "kcenter_emotion_s1.json",
+      "sha256": "dfb90bf75bc2fa1eccb111834dc3219606bfaa1b82b1b27d96a3994ab0503ada",
+      "havuz_idx_sha256": "8d4e9deb3f94bc78e5176f4ba10d3a2692b5d42ab8641071725680591f6c7ac4",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261010-103643_kcenter_emotion_s1",
+      "kaynak_sha256": "dfb90bf75bc2fa1eccb111834dc3219606bfaa1b82b1b27d96a3994ab0503ada",
+      "kopyalama": "2026-10-12T23:01:22",
+      "onceki_yerel": {
+        "sha256": "f1d21b75f8b8e15bb951674330f5a497f58db8f81b838c49f2b3eeef13e91a4c",
+        "havuz_idx_sha256": "8d4e9deb3f94bc78e5176f4ba10d3a2692b5d42ab8641071725680591f6c7ac4",
+        "uretim_zaman": "2026-10-09T19:17:18",
+        "capraz": {
+          "eslesme": true,
+          "farkli_alanlar": [],
+          "kesisim": 48,
+          "n": 48,
+          "yerel_havuz_idx_sha256": "8d4e9deb3f94bc78e5176f4ba10d3a2692b5d42ab8641071725680591f6c7ac4",
+          "setfit_havuz_idx_sha256": "8d4e9deb3f94bc78e5176f4ba10d3a2692b5d42ab8641071725680591f6c7ac4",
+          "dosya_sha_esit": false,
+          "setfit_run": "20261010-103643_kcenter_emotion_s1",
+          "zaman": "2026-10-12T23:01:22"
+        }
+      }
+    },
+    "kcenter_emotion_s2": {
+      "dosya": "kcenter_emotion_s2.json",
+      "sha256": "a0d777001de6dc6b758434fac5c57d5993cd4f973f03712097d72a2b20c74ed2",
+      "havuz_idx_sha256": "e97bc48f0529bc81eed51df8435d406df3cbbb3b62c8891ce544f8105a7318f2",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261010-103852_kcenter_emotion_s2",
+      "kaynak_sha256": "a0d777001de6dc6b758434fac5c57d5993cd4f973f03712097d72a2b20c74ed2",
+      "kopyalama": "2026-10-12T23:01:22",
+      "onceki_yerel": {
+        "sha256": "37d02248636cfc802090e964256342691fae54727d18b06b2c2bef35adb9d8d3",
+        "havuz_idx_sha256": "e97bc48f0529bc81eed51df8435d406df3cbbb3b62c8891ce544f8105a7318f2",
+        "uretim_zaman": "2026-10-09T19:17:19",
+        "capraz": {
+          "eslesme": true,
+          "farkli_alanlar": [],
+          "kesisim": 48,
+          "n": 48,
+          "yerel_havuz_idx_sha256": "e97bc48f0529bc81eed51df8435d406df3cbbb3b62c8891ce544f8105a7318f2",
+          "setfit_havuz_idx_sha256": "e97bc48f0529bc81eed51df8435d406df3cbbb3b62c8891ce544f8105a7318f2",
+          "dosya_sha_esit": false,
+          "setfit_run": "20261010-103852_kcenter_emotion_s2",
+          "zaman": "2026-10-12T23:01:22"
+        }
+      }
+    },
+    "kcenter_emotion_s3": {
+      "dosya": "kcenter_emotion_s3.json",
+      "sha256": "b7c53185ff4647fa9059fd731ccf485efb028e301378fd4eedfdbfe0fc31a843",
+      "havuz_idx_sha256": "b51eed2caa9533bb9d0cdff30eb0ed5f62037f1088039c8547db3149f93f96d0",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261010-104059_kcenter_emotion_s3",
+      "kaynak_sha256": "b7c53185ff4647fa9059fd731ccf485efb028e301378fd4eedfdbfe0fc31a843",
+      "kopyalama": "2026-10-12T23:01:22",
+      "onceki_yerel": {
+        "sha256": "2b9af0fb54122aa5b271b1952812f0e488d488f5d034aad3b781ed5251e509d1",
+        "havuz_idx_sha256": "b51eed2caa9533bb9d0cdff30eb0ed5f62037f1088039c8547db3149f93f96d0",
+        "uretim_zaman": "2026-10-09T19:17:19",
+        "capraz": {
+          "eslesme": true,
+          "farkli_alanlar": [],
+          "kesisim": 48,
+          "n": 48,
+          "yerel_havuz_idx_sha256": "b51eed2caa9533bb9d0cdff30eb0ed5f62037f1088039c8547db3149f93f96d0",
+          "setfit_havuz_idx_sha256": "b51eed2caa9533bb9d0cdff30eb0ed5f62037f1088039c8547db3149f93f96d0",
+          "dosya_sha_esit": false,
+          "setfit_run": "20261010-104059_kcenter_emotion_s3",
+          "zaman": "2026-10-12T23:01:22"
+        }
+      }
+    },
+    "kcenter_emotion_s4": {
+      "dosya": "kcenter_emotion_s4.json",
+      "sha256": "f12da60e50cbcf846c668b80fce119a685730db40b485ee4712648f349a48f50",
+      "havuz_idx_sha256": "b05f07d4911c8ca9bdc26ca9cf598293e94b52f431da3a509f8c2e2f20ae1bf7",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261010-104310_kcenter_emotion_s4",
+      "kaynak_sha256": "f12da60e50cbcf846c668b80fce119a685730db40b485ee4712648f349a48f50",
+      "kopyalama": "2026-10-12T23:01:22",
+      "onceki_yerel": {
+        "sha256": "a0c6cb9c4b675f1014f3799725caebf48a61aa66ed23b64a56865af4a858d9db",
+        "havuz_idx_sha256": "b05f07d4911c8ca9bdc26ca9cf598293e94b52f431da3a509f8c2e2f20ae1bf7",
+        "uretim_zaman": "2026-10-09T19:17:19",
+        "capraz": {
+          "eslesme": true,
+          "farkli_alanlar": [],
+          "kesisim": 48,
+          "n": 48,
+          "yerel_havuz_idx_sha256": "b05f07d4911c8ca9bdc26ca9cf598293e94b52f431da3a509f8c2e2f20ae1bf7",
+          "setfit_havuz_idx_sha256": "b05f07d4911c8ca9bdc26ca9cf598293e94b52f431da3a509f8c2e2f20ae1bf7",
+          "dosya_sha_esit": false,
+          "setfit_run": "20261010-104310_kcenter_emotion_s4",
+          "zaman": "2026-10-12T23:01:22"
+        }
+      }
+    },
+    "kcenter_emotion_s5": {
+      "dosya": "kcenter_emotion_s5.json",
+      "sha256": "a2ee078179af366a21095dcf01aff3162029278b88841946e6597940e6104bff",
+      "havuz_idx_sha256": "fddd3c41aaf080a8029d5c41ebac34c6b99c36f0e192631fa230d33c5026be50",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261010-104523_kcenter_emotion_s5",
+      "kaynak_sha256": "a2ee078179af366a21095dcf01aff3162029278b88841946e6597940e6104bff",
+      "kopyalama": "2026-10-12T23:01:22",
+      "onceki_yerel": {
+        "sha256": "2c06326db91759af10dda5f184678fc194de11b2f19872797bd2ef2fe2041685",
+        "havuz_idx_sha256": "fddd3c41aaf080a8029d5c41ebac34c6b99c36f0e192631fa230d33c5026be50",
+        "uretim_zaman": "2026-10-09T19:17:20",
+        "capraz": {
+          "eslesme": true,
+          "farkli_alanlar": [],
+          "kesisim": 48,
+          "n": 48,
+          "yerel_havuz_idx_sha256": "fddd3c41aaf080a8029d5c41ebac34c6b99c36f0e192631fa230d33c5026be50",
+          "setfit_havuz_idx_sha256": "fddd3c41aaf080a8029d5c41ebac34c6b99c36f0e192631fa230d33c5026be50",
+          "dosya_sha_esit": false,
+          "setfit_run": "20261010-104523_kcenter_emotion_s5",
+          "zaman": "2026-10-12T23:01:22"
+        }
+      }
+    },
+    "kcenter_emotion_s6": {
+      "dosya": "kcenter_emotion_s6.json",
+      "sha256": "a9a9ed700a20e1b2368fc5464c7cd2379c87321f74b52476476ae9add368fdbe",
+      "havuz_idx_sha256": "905ff904fdb8d61f5a2c7d22155cc608757422e8e8d215f1d3c10d02efc66bd7",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261010-104745_kcenter_emotion_s6",
+      "kaynak_sha256": "a9a9ed700a20e1b2368fc5464c7cd2379c87321f74b52476476ae9add368fdbe",
+      "kopyalama": "2026-10-12T23:01:22",
+      "onceki_yerel": {
+        "sha256": "8b9f614f2245fbe727d2198c6d6ea077d4f772de86ab760ce485f7ca65fb6022",
+        "havuz_idx_sha256": "905ff904fdb8d61f5a2c7d22155cc608757422e8e8d215f1d3c10d02efc66bd7",
+        "uretim_zaman": "2026-10-09T19:17:20",
+        "capraz": {
+          "eslesme": true,
+          "farkli_alanlar": [],
+          "kesisim": 48,
+          "n": 48,
+          "yerel_havuz_idx_sha256": "905ff904fdb8d61f5a2c7d22155cc608757422e8e8d215f1d3c10d02efc66bd7",
+          "setfit_havuz_idx_sha256": "905ff904fdb8d61f5a2c7d22155cc608757422e8e8d215f1d3c10d02efc66bd7",
+          "dosya_sha_esit": false,
+          "setfit_run": "20261010-104745_kcenter_emotion_s6",
+          "zaman": "2026-10-12T23:01:22"
+        }
+      }
+    },
+    "kcenter_emotion_s7": {
+      "dosya": "kcenter_emotion_s7.json",
+      "sha256": "492b57898a7cce84718f481aa075969339488278354a3bfc2bbd11568ab7ab2c",
+      "havuz_idx_sha256": "fa9a67310683ee00ed796a9e34c7e484874e6a44b21925be24f7fbb7e4b735a8",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261010-104953_kcenter_emotion_s7",
+      "kaynak_sha256": "492b57898a7cce84718f481aa075969339488278354a3bfc2bbd11568ab7ab2c",
+      "kopyalama": "2026-10-12T23:01:22",
+      "onceki_yerel": {
+        "sha256": "dc836b77db39e7a7716e38a082446c3a7b41ca63934aec53e93e47466ea5c72c",
+        "havuz_idx_sha256": "fa9a67310683ee00ed796a9e34c7e484874e6a44b21925be24f7fbb7e4b735a8",
+        "uretim_zaman": "2026-10-09T19:17:21",
+        "capraz": {
+          "eslesme": true,
+          "farkli_alanlar": [],
+          "kesisim": 48,
+          "n": 48,
+          "yerel_havuz_idx_sha256": "fa9a67310683ee00ed796a9e34c7e484874e6a44b21925be24f7fbb7e4b735a8",
+          "setfit_havuz_idx_sha256": "fa9a67310683ee00ed796a9e34c7e484874e6a44b21925be24f7fbb7e4b735a8",
+          "dosya_sha_esit": false,
+          "setfit_run": "20261010-104953_kcenter_emotion_s7",
+          "zaman": "2026-10-12T23:01:22"
+        }
+      }
+    },
+    "kcenter_emotion_s8": {
+      "dosya": "kcenter_emotion_s8.json",
+      "sha256": "082ac11cdedf374ad872924a7029c9c3fc8685787ecb32c216a0f007b419995f",
+      "havuz_idx_sha256": "a1dba29f0a59abcfd5af277a58690575691e44c08715c80200dbbac25ef78989",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261010-105209_kcenter_emotion_s8",
+      "kaynak_sha256": "082ac11cdedf374ad872924a7029c9c3fc8685787ecb32c216a0f007b419995f",
+      "kopyalama": "2026-10-12T23:01:22",
+      "onceki_yerel": {
+        "sha256": "a14e159d11e7a51c61ef89bbb0d2b53e40dbde27256f95607ce1a81b22a4f466",
+        "havuz_idx_sha256": "a1dba29f0a59abcfd5af277a58690575691e44c08715c80200dbbac25ef78989",
+        "uretim_zaman": "2026-10-09T19:17:21",
+        "capraz": {
+          "eslesme": true,
+          "farkli_alanlar": [],
+          "kesisim": 48,
+          "n": 48,
+          "yerel_havuz_idx_sha256": "a1dba29f0a59abcfd5af277a58690575691e44c08715c80200dbbac25ef78989",
+          "setfit_havuz_idx_sha256": "a1dba29f0a59abcfd5af277a58690575691e44c08715c80200dbbac25ef78989",
+          "dosya_sha_esit": false,
+          "setfit_run": "20261010-105209_kcenter_emotion_s8",
+          "zaman": "2026-10-12T23:01:22"
+        }
+      }
+    },
+    "kcenter_emotion_s9": {
+      "dosya": "kcenter_emotion_s9.json",
+      "sha256": "28dadaf76516ee3f07519d3004f5853fe1ad1c8d1b4e207a922855a931ebfacf",
+      "havuz_idx_sha256": "2efaf8bac9e23eadba7ba3072a406ab370ff83bf1a0649f93e622f75dfc4865b",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261010-105411_kcenter_emotion_s9",
+      "kaynak_sha256": "28dadaf76516ee3f07519d3004f5853fe1ad1c8d1b4e207a922855a931ebfacf",
+      "kopyalama": "2026-10-12T23:01:22",
+      "onceki_yerel": {
+        "sha256": "3a241ac414b053543a532e671db76648cbf8b1c38534232c66c95591ef2c7769",
+        "havuz_idx_sha256": "2efaf8bac9e23eadba7ba3072a406ab370ff83bf1a0649f93e622f75dfc4865b",
+        "uretim_zaman": "2026-10-09T19:17:21",
+        "capraz": {
+          "eslesme": true,
+          "farkli_alanlar": [],
+          "kesisim": 48,
+          "n": 48,
+          "yerel_havuz_idx_sha256": "2efaf8bac9e23eadba7ba3072a406ab370ff83bf1a0649f93e622f75dfc4865b",
+          "setfit_havuz_idx_sha256": "2efaf8bac9e23eadba7ba3072a406ab370ff83bf1a0649f93e622f75dfc4865b",
+          "dosya_sha_esit": false,
+          "setfit_run": "20261010-105411_kcenter_emotion_s9",
+          "zaman": "2026-10-12T23:01:22"
+        }
+      }
+    },
+    "typiclust_ttc4900_s0": {
+      "dosya": "typiclust_ttc4900_s0.json",
+      "sha256": "4c47653e271ab73c4c0900f4209860e0e92cd5fa61a7681565407978f97d9b4a",
+      "havuz_idx_sha256": "38e78b6041b459add04141c220fa453795eb0f2a5cb9487787398f6245c6a6c8",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261009-191031_typiclust_ttc4900_s0",
+      "kaynak_sha256": "4c47653e271ab73c4c0900f4209860e0e92cd5fa61a7681565407978f97d9b4a",
+      "kopyalama": "2026-10-12T23:01:22",
+      "onceki_yerel": {
+        "sha256": "eb507d62d717e96d77b6404fd5f15408956dec31dc2d716da7bf10b138b0920b",
+        "havuz_idx_sha256": "38e78b6041b459add04141c220fa453795eb0f2a5cb9487787398f6245c6a6c8",
+        "uretim_zaman": "2026-10-09T19:17:22",
+        "capraz": {
+          "eslesme": true,
+          "farkli_alanlar": [],
+          "kesisim": 56,
+          "n": 56,
+          "yerel_havuz_idx_sha256": "38e78b6041b459add04141c220fa453795eb0f2a5cb9487787398f6245c6a6c8",
+          "setfit_havuz_idx_sha256": "38e78b6041b459add04141c220fa453795eb0f2a5cb9487787398f6245c6a6c8",
+          "dosya_sha_esit": false,
+          "setfit_run": "20261009-191031_typiclust_ttc4900_s0",
+          "zaman": "2026-10-12T23:01:22"
+        }
+      }
+    },
+    "typiclust_ttc4900_s1": {
+      "dosya": "typiclust_ttc4900_s1.json",
+      "sha256": "9e9c78a1504b8fa8c4e0a8f10042d1f48134d0a66c8e0647ed5e29af53c36e46",
+      "havuz_idx_sha256": "8bceee591e643770c32c7228cbec20a8ea296b97376b9dd6497bf824cdd49f16",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261009-192236_typiclust_ttc4900_s1",
+      "kaynak_sha256": "9e9c78a1504b8fa8c4e0a8f10042d1f48134d0a66c8e0647ed5e29af53c36e46",
+      "kopyalama": "2026-10-12T23:01:23",
+      "onceki_yerel": {
+        "sha256": "b474d4ed98753bf608024bdb72106ff70718dfbdd30d5a5e8509701bfd365144",
+        "havuz_idx_sha256": "8bceee591e643770c32c7228cbec20a8ea296b97376b9dd6497bf824cdd49f16",
+        "uretim_zaman": "2026-10-09T19:17:22",
+        "capraz": {
+          "eslesme": true,
+          "farkli_alanlar": [],
+          "kesisim": 56,
+          "n": 56,
+          "yerel_havuz_idx_sha256": "8bceee591e643770c32c7228cbec20a8ea296b97376b9dd6497bf824cdd49f16",
+          "setfit_havuz_idx_sha256": "8bceee591e643770c32c7228cbec20a8ea296b97376b9dd6497bf824cdd49f16",
+          "dosya_sha_esit": false,
+          "setfit_run": "20261009-192236_typiclust_ttc4900_s1",
+          "zaman": "2026-10-12T23:01:23"
+        }
+      }
+    },
+    "typiclust_ttc4900_s2": {
+      "dosya": "typiclust_ttc4900_s2.json",
+      "sha256": "f3574420613d7a2d641298f3464665ccd86ab47144593b5e6b2f91937cd1e519",
+      "havuz_idx_sha256": "63154e181d5e95e8ab86f667b2b2c279b86e363a7dc5d3406a577875f2cc29be",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261009-193440_typiclust_ttc4900_s2",
+      "kaynak_sha256": "f3574420613d7a2d641298f3464665ccd86ab47144593b5e6b2f91937cd1e519",
+      "kopyalama": "2026-10-12T23:01:23",
+      "onceki_yerel": {
+        "sha256": "da429ec37c7be17e27a64e57482393a367e38e69f408cfd216612376a2dd56c0",
+        "havuz_idx_sha256": "63154e181d5e95e8ab86f667b2b2c279b86e363a7dc5d3406a577875f2cc29be",
+        "uretim_zaman": "2026-10-09T19:17:22",
+        "capraz": {
+          "eslesme": true,
+          "farkli_alanlar": [],
+          "kesisim": 56,
+          "n": 56,
+          "yerel_havuz_idx_sha256": "63154e181d5e95e8ab86f667b2b2c279b86e363a7dc5d3406a577875f2cc29be",
+          "setfit_havuz_idx_sha256": "63154e181d5e95e8ab86f667b2b2c279b86e363a7dc5d3406a577875f2cc29be",
+          "dosya_sha_esit": false,
+          "setfit_run": "20261009-193440_typiclust_ttc4900_s2",
+          "zaman": "2026-10-12T23:01:23"
+        }
+      }
+    },
+    "typiclust_ttc4900_s3": {
+      "dosya": "typiclust_ttc4900_s3.json",
+      "sha256": "fccf36fddbb914a302ec7f009391bdd5c566cedb58d81b46f368b5788a760292",
+      "havuz_idx_sha256": "20b81c036859e82c7b9c62aa1e3b0974215fcc06e3c38ff590f1707b9853d7bb",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261009-194650_typiclust_ttc4900_s3",
+      "kaynak_sha256": "fccf36fddbb914a302ec7f009391bdd5c566cedb58d81b46f368b5788a760292",
+      "kopyalama": "2026-10-12T23:01:23",
+      "onceki_yerel": {
+        "sha256": "e4265a5783801719e16547402e9588d7e2b21842a10d62238efdce127bad476a",
+        "havuz_idx_sha256": "20b81c036859e82c7b9c62aa1e3b0974215fcc06e3c38ff590f1707b9853d7bb",
+        "uretim_zaman": "2026-10-09T19:17:22",
+        "capraz": {
+          "eslesme": true,
+          "farkli_alanlar": [],
+          "kesisim": 56,
+          "n": 56,
+          "yerel_havuz_idx_sha256": "20b81c036859e82c7b9c62aa1e3b0974215fcc06e3c38ff590f1707b9853d7bb",
+          "setfit_havuz_idx_sha256": "20b81c036859e82c7b9c62aa1e3b0974215fcc06e3c38ff590f1707b9853d7bb",
+          "dosya_sha_esit": false,
+          "setfit_run": "20261009-194650_typiclust_ttc4900_s3",
+          "zaman": "2026-10-12T23:01:23"
+        }
+      }
+    },
+    "typiclust_ttc4900_s4": {
+      "dosya": "typiclust_ttc4900_s4.json",
+      "sha256": "107c94cd09a558a2b61e82bd88de640bd6b73181f26d896fca4e0f221fbf8ee1",
+      "havuz_idx_sha256": "8c09f70d262baa7bcab9a07a15dffbbb461cb95bf26557748781d793c6f245ed",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261009-195855_typiclust_ttc4900_s4",
+      "kaynak_sha256": "107c94cd09a558a2b61e82bd88de640bd6b73181f26d896fca4e0f221fbf8ee1",
+      "kopyalama": "2026-10-12T23:01:23",
+      "onceki_yerel": {
+        "sha256": "7c5bb4e0196ba76e8d113d69ec76bff0d13822aee72dca7e3984f42d4caba70a",
+        "havuz_idx_sha256": "8c09f70d262baa7bcab9a07a15dffbbb461cb95bf26557748781d793c6f245ed",
+        "uretim_zaman": "2026-10-09T19:17:22",
+        "capraz": {
+          "eslesme": true,
+          "farkli_alanlar": [],
+          "kesisim": 56,
+          "n": 56,
+          "yerel_havuz_idx_sha256": "8c09f70d262baa7bcab9a07a15dffbbb461cb95bf26557748781d793c6f245ed",
+          "setfit_havuz_idx_sha256": "8c09f70d262baa7bcab9a07a15dffbbb461cb95bf26557748781d793c6f245ed",
+          "dosya_sha_esit": false,
+          "setfit_run": "20261009-195855_typiclust_ttc4900_s4",
+          "zaman": "2026-10-12T23:01:23"
+        }
+      }
+    },
+    "typiclust_ttc4900_s5": {
+      "dosya": "typiclust_ttc4900_s5.json",
+      "sha256": "ae76ac7f3fc22f0731ab0c1e1fe4f4a00c5c59914af902eea9fd311d72a3d413",
+      "havuz_idx_sha256": "896bce991f07d9a71a8536c9d831f2e7727231d5e4934bfe1477b3e785e145a0",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261009-201054_typiclust_ttc4900_s5",
+      "kaynak_sha256": "ae76ac7f3fc22f0731ab0c1e1fe4f4a00c5c59914af902eea9fd311d72a3d413",
+      "kopyalama": "2026-10-12T23:01:23",
+      "onceki_yerel": {
+        "sha256": "59c3cf840fadafb2508a56b6fee96c3da3684d7ea3ab77e41ad1b7ed3a8d0361",
+        "havuz_idx_sha256": "896bce991f07d9a71a8536c9d831f2e7727231d5e4934bfe1477b3e785e145a0",
+        "uretim_zaman": "2026-10-09T19:17:22",
+        "capraz": {
+          "eslesme": true,
+          "farkli_alanlar": [],
+          "kesisim": 56,
+          "n": 56,
+          "yerel_havuz_idx_sha256": "896bce991f07d9a71a8536c9d831f2e7727231d5e4934bfe1477b3e785e145a0",
+          "setfit_havuz_idx_sha256": "896bce991f07d9a71a8536c9d831f2e7727231d5e4934bfe1477b3e785e145a0",
+          "dosya_sha_esit": false,
+          "setfit_run": "20261009-201054_typiclust_ttc4900_s5",
+          "zaman": "2026-10-12T23:01:23"
+        }
+      }
+    },
+    "typiclust_ttc4900_s6": {
+      "dosya": "typiclust_ttc4900_s6.json",
+      "sha256": "20428558da5af1ecffd3ca0edb3d56e5d26f86b4bd8067fceeeaf10d47467b10",
+      "havuz_idx_sha256": "8c7b65a37fdbefd6415d6887bcb35644ac7446365f490be9a9ee55124a587c21",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261009-202258_typiclust_ttc4900_s6",
+      "kaynak_sha256": "20428558da5af1ecffd3ca0edb3d56e5d26f86b4bd8067fceeeaf10d47467b10",
+      "kopyalama": "2026-10-12T23:01:23",
+      "onceki_yerel": {
+        "sha256": "1d350d38d5fad425d16f50dfbde48ce0dcab93b2967cd4105d582139f753d201",
+        "havuz_idx_sha256": "8c7b65a37fdbefd6415d6887bcb35644ac7446365f490be9a9ee55124a587c21",
+        "uretim_zaman": "2026-10-09T19:17:23",
+        "capraz": {
+          "eslesme": true,
+          "farkli_alanlar": [],
+          "kesisim": 56,
+          "n": 56,
+          "yerel_havuz_idx_sha256": "8c7b65a37fdbefd6415d6887bcb35644ac7446365f490be9a9ee55124a587c21",
+          "setfit_havuz_idx_sha256": "8c7b65a37fdbefd6415d6887bcb35644ac7446365f490be9a9ee55124a587c21",
+          "dosya_sha_esit": false,
+          "setfit_run": "20261009-202258_typiclust_ttc4900_s6",
+          "zaman": "2026-10-12T23:01:23"
+        }
+      }
+    },
+    "typiclust_ttc4900_s7": {
+      "dosya": "typiclust_ttc4900_s7.json",
+      "sha256": "d4016ab2b6ad33f464aead44c7c79ff417296ebfaa9f0752a9d7e316e50f4c12",
+      "havuz_idx_sha256": "e7b8fbc78837c9f0b3846f8752a622f1e89e8bb0012375539918fedd1f3b2493",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261009-203504_typiclust_ttc4900_s7",
+      "kaynak_sha256": "d4016ab2b6ad33f464aead44c7c79ff417296ebfaa9f0752a9d7e316e50f4c12",
+      "kopyalama": "2026-10-12T23:01:23",
+      "onceki_yerel": {
+        "sha256": "02550cc9dd879e55eb3b21b3210653300ebe35851e9a3dd0e3f629c75da33803",
+        "havuz_idx_sha256": "e7b8fbc78837c9f0b3846f8752a622f1e89e8bb0012375539918fedd1f3b2493",
+        "uretim_zaman": "2026-10-09T19:17:23",
+        "capraz": {
+          "eslesme": true,
+          "farkli_alanlar": [],
+          "kesisim": 56,
+          "n": 56,
+          "yerel_havuz_idx_sha256": "e7b8fbc78837c9f0b3846f8752a622f1e89e8bb0012375539918fedd1f3b2493",
+          "setfit_havuz_idx_sha256": "e7b8fbc78837c9f0b3846f8752a622f1e89e8bb0012375539918fedd1f3b2493",
+          "dosya_sha_esit": false,
+          "setfit_run": "20261009-203504_typiclust_ttc4900_s7",
+          "zaman": "2026-10-12T23:01:23"
+        }
+      }
+    },
+    "typiclust_ttc4900_s8": {
+      "dosya": "typiclust_ttc4900_s8.json",
+      "sha256": "323f0d934f45aff283e80eea44870c2d71606df21f07658565753f78270bdc70",
+      "havuz_idx_sha256": "760facdd9b4f92aa6cc2def6294a0986ab3120182a6c1dd219b347a34e2efe49",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261009-204706_typiclust_ttc4900_s8",
+      "kaynak_sha256": "323f0d934f45aff283e80eea44870c2d71606df21f07658565753f78270bdc70",
+      "kopyalama": "2026-10-12T23:01:23",
+      "onceki_yerel": {
+        "sha256": "49c7980d823dd7f496f0d60dff9bf8b118d23dfaff85f1e677de0bb5ade108d6",
+        "havuz_idx_sha256": "760facdd9b4f92aa6cc2def6294a0986ab3120182a6c1dd219b347a34e2efe49",
+        "uretim_zaman": "2026-10-09T19:17:23",
+        "capraz": {
+          "eslesme": true,
+          "farkli_alanlar": [],
+          "kesisim": 56,
+          "n": 56,
+          "yerel_havuz_idx_sha256": "760facdd9b4f92aa6cc2def6294a0986ab3120182a6c1dd219b347a34e2efe49",
+          "setfit_havuz_idx_sha256": "760facdd9b4f92aa6cc2def6294a0986ab3120182a6c1dd219b347a34e2efe49",
+          "dosya_sha_esit": false,
+          "setfit_run": "20261009-204706_typiclust_ttc4900_s8",
+          "zaman": "2026-10-12T23:01:23"
+        }
+      }
+    },
+    "typiclust_ttc4900_s9": {
+      "dosya": "typiclust_ttc4900_s9.json",
+      "sha256": "e318c8499fdbc5a7359e966ffb45fa19a108a34ccb4de3e3569c4687c090e278",
+      "havuz_idx_sha256": "a7955b8330841e97b987bbfe468022275fa2b61137df7a49a5471cebbff07130",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261009-205910_typiclust_ttc4900_s9",
+      "kaynak_sha256": "e318c8499fdbc5a7359e966ffb45fa19a108a34ccb4de3e3569c4687c090e278",
+      "kopyalama": "2026-10-12T23:01:23",
+      "onceki_yerel": {
+        "sha256": "6f211d7d8644b0513412d57ffcb312fe86d95f01c19cfdd90353310427a9909b",
+        "havuz_idx_sha256": "a7955b8330841e97b987bbfe468022275fa2b61137df7a49a5471cebbff07130",
+        "uretim_zaman": "2026-10-09T19:17:23",
+        "capraz": {
+          "eslesme": true,
+          "farkli_alanlar": [],
+          "kesisim": 56,
+          "n": 56,
+          "yerel_havuz_idx_sha256": "a7955b8330841e97b987bbfe468022275fa2b61137df7a49a5471cebbff07130",
+          "setfit_havuz_idx_sha256": "a7955b8330841e97b987bbfe468022275fa2b61137df7a49a5471cebbff07130",
+          "dosya_sha_esit": false,
+          "setfit_run": "20261009-205910_typiclust_ttc4900_s9",
+          "zaman": "2026-10-12T23:01:23"
+        }
+      }
+    },
+    "kcenter_ttc4900_s0": {
+      "dosya": "kcenter_ttc4900_s0.json",
+      "sha256": "7a4c221bb94bd350562bae70b64c43cc52d99318c3e0ee49e86e2773686ce03e",
+      "havuz_idx_sha256": "e28621240f6fcdd40cca9a95461298522e5b948409f5bf379ba17cbfddcb6495",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261010-144709_kcenter_ttc4900_s0",
+      "kaynak_sha256": "7a4c221bb94bd350562bae70b64c43cc52d99318c3e0ee49e86e2773686ce03e",
+      "kopyalama": "2026-10-12T23:01:23",
+      "onceki_yerel": {
+        "sha256": "d153bfcbcbabedf6a2381096845d443f575fe95ca44b62468897f2173a4871b5",
+        "havuz_idx_sha256": "e28621240f6fcdd40cca9a95461298522e5b948409f5bf379ba17cbfddcb6495",
+        "uretim_zaman": "2026-10-09T19:17:23",
+        "capraz": {
+          "eslesme": true,
+          "farkli_alanlar": [],
+          "kesisim": 56,
+          "n": 56,
+          "yerel_havuz_idx_sha256": "e28621240f6fcdd40cca9a95461298522e5b948409f5bf379ba17cbfddcb6495",
+          "setfit_havuz_idx_sha256": "e28621240f6fcdd40cca9a95461298522e5b948409f5bf379ba17cbfddcb6495",
+          "dosya_sha_esit": false,
+          "setfit_run": "20261010-144709_kcenter_ttc4900_s0",
+          "zaman": "2026-10-12T23:01:23"
+        }
+      }
+    },
+    "kcenter_ttc4900_s1": {
+      "dosya": "kcenter_ttc4900_s1.json",
+      "sha256": "e67c6d0d4f6aa2a98cb2568267451b9e69f90de82edd36babbaa91a2aa8e1b76",
+      "havuz_idx_sha256": "71cf6effa6ea377a209f186063fd0aa9e5f4d98f780548e8c6a606b219fd94b4",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261010-145913_kcenter_ttc4900_s1",
+      "kaynak_sha256": "e67c6d0d4f6aa2a98cb2568267451b9e69f90de82edd36babbaa91a2aa8e1b76",
+      "kopyalama": "2026-10-12T23:01:23",
+      "onceki_yerel": {
+        "sha256": "0c1744972e662839b1eb64153f7e69f6ada5b686171c10c9418c758b9febe4af",
+        "havuz_idx_sha256": "71cf6effa6ea377a209f186063fd0aa9e5f4d98f780548e8c6a606b219fd94b4",
+        "uretim_zaman": "2026-10-09T19:17:23",
+        "capraz": {
+          "eslesme": true,
+          "farkli_alanlar": [],
+          "kesisim": 56,
+          "n": 56,
+          "yerel_havuz_idx_sha256": "71cf6effa6ea377a209f186063fd0aa9e5f4d98f780548e8c6a606b219fd94b4",
+          "setfit_havuz_idx_sha256": "71cf6effa6ea377a209f186063fd0aa9e5f4d98f780548e8c6a606b219fd94b4",
+          "dosya_sha_esit": false,
+          "setfit_run": "20261010-145913_kcenter_ttc4900_s1",
+          "zaman": "2026-10-12T23:01:23"
+        }
+      }
+    },
+    "kcenter_ttc4900_s2": {
+      "dosya": "kcenter_ttc4900_s2.json",
+      "sha256": "3746a6b004351095e69ec2842c2e5f8cfdf187e25fa73771f60d1f10c0110f8b",
+      "havuz_idx_sha256": "c0983c4cab7ec8c4da590e81dd05ef3d70569e39ddcb28791bbbd9df8764ad9c",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261010-151117_kcenter_ttc4900_s2",
+      "kaynak_sha256": "3746a6b004351095e69ec2842c2e5f8cfdf187e25fa73771f60d1f10c0110f8b",
+      "kopyalama": "2026-10-12T23:01:23",
+      "onceki_yerel": {
+        "sha256": "6893704a294e4d7304620bff0c338b80830b3cdb3712c8793d1fd45248b7dcd7",
+        "havuz_idx_sha256": "c0983c4cab7ec8c4da590e81dd05ef3d70569e39ddcb28791bbbd9df8764ad9c",
+        "uretim_zaman": "2026-10-09T19:17:23",
+        "capraz": {
+          "eslesme": true,
+          "farkli_alanlar": [],
+          "kesisim": 56,
+          "n": 56,
+          "yerel_havuz_idx_sha256": "c0983c4cab7ec8c4da590e81dd05ef3d70569e39ddcb28791bbbd9df8764ad9c",
+          "setfit_havuz_idx_sha256": "c0983c4cab7ec8c4da590e81dd05ef3d70569e39ddcb28791bbbd9df8764ad9c",
+          "dosya_sha_esit": false,
+          "setfit_run": "20261010-151117_kcenter_ttc4900_s2",
+          "zaman": "2026-10-12T23:01:23"
+        }
+      }
+    },
+    "kcenter_ttc4900_s3": {
+      "dosya": "kcenter_ttc4900_s3.json",
+      "sha256": "a57d58af597444000fe01e62895662c0cb94b13b278814dfbf07ea1732c853aa",
+      "havuz_idx_sha256": "bb27a9372bedd63e0cd26654a1a496b0a9f458c00338e475227188770b7b203f",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261010-152325_kcenter_ttc4900_s3",
+      "kaynak_sha256": "a57d58af597444000fe01e62895662c0cb94b13b278814dfbf07ea1732c853aa",
+      "kopyalama": "2026-10-12T23:01:23",
+      "onceki_yerel": {
+        "sha256": "d824448714a3a4495ead34c79f7cbcd77638d7c6f88f206f882f133e3929cd84",
+        "havuz_idx_sha256": "bb27a9372bedd63e0cd26654a1a496b0a9f458c00338e475227188770b7b203f",
+        "uretim_zaman": "2026-10-09T19:17:24",
+        "capraz": {
+          "eslesme": true,
+          "farkli_alanlar": [],
+          "kesisim": 56,
+          "n": 56,
+          "yerel_havuz_idx_sha256": "bb27a9372bedd63e0cd26654a1a496b0a9f458c00338e475227188770b7b203f",
+          "setfit_havuz_idx_sha256": "bb27a9372bedd63e0cd26654a1a496b0a9f458c00338e475227188770b7b203f",
+          "dosya_sha_esit": false,
+          "setfit_run": "20261010-152325_kcenter_ttc4900_s3",
+          "zaman": "2026-10-12T23:01:23"
+        }
+      }
+    },
+    "kcenter_ttc4900_s4": {
+      "dosya": "kcenter_ttc4900_s4.json",
+      "sha256": "e7952aefdc79213c2bfff4dfc933991bc7553089a99ae0047ad7cbd4d6e4a81c",
+      "havuz_idx_sha256": "84208b04c04a836a911c869175f50a053dc51efc5077e8abbbe177a468792faa",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261010-153530_kcenter_ttc4900_s4",
+      "kaynak_sha256": "e7952aefdc79213c2bfff4dfc933991bc7553089a99ae0047ad7cbd4d6e4a81c",
+      "kopyalama": "2026-10-12T23:01:23",
+      "onceki_yerel": {
+        "sha256": "12017ac1bd85e3c3df971f2915c40a1f64ada4ab977e569057450358dfe2071e",
+        "havuz_idx_sha256": "84208b04c04a836a911c869175f50a053dc51efc5077e8abbbe177a468792faa",
+        "uretim_zaman": "2026-10-09T19:17:24",
+        "capraz": {
+          "eslesme": true,
+          "farkli_alanlar": [],
+          "kesisim": 56,
+          "n": 56,
+          "yerel_havuz_idx_sha256": "84208b04c04a836a911c869175f50a053dc51efc5077e8abbbe177a468792faa",
+          "setfit_havuz_idx_sha256": "84208b04c04a836a911c869175f50a053dc51efc5077e8abbbe177a468792faa",
+          "dosya_sha_esit": false,
+          "setfit_run": "20261010-153530_kcenter_ttc4900_s4",
+          "zaman": "2026-10-12T23:01:23"
+        }
+      }
+    },
+    "kcenter_ttc4900_s5": {
+      "dosya": "kcenter_ttc4900_s5.json",
+      "sha256": "125e3469438c3eef2eb42258ae62a01854a2460f3a0f01165706ea4beb7cc4d4",
+      "havuz_idx_sha256": "1c03569533ab4489430997d8ec8ca6c5e5978b96edc40ea8529b6514d6e15aec",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261010-154734_kcenter_ttc4900_s5",
+      "kaynak_sha256": "125e3469438c3eef2eb42258ae62a01854a2460f3a0f01165706ea4beb7cc4d4",
+      "kopyalama": "2026-10-12T23:01:23",
+      "onceki_yerel": {
+        "sha256": "55043f7824ea7a214311e3f8439ef4a4f24dba79604c0d509ccee2ae60f06aab",
+        "havuz_idx_sha256": "1c03569533ab4489430997d8ec8ca6c5e5978b96edc40ea8529b6514d6e15aec",
+        "uretim_zaman": "2026-10-09T19:17:24",
+        "capraz": {
+          "eslesme": true,
+          "farkli_alanlar": [],
+          "kesisim": 56,
+          "n": 56,
+          "yerel_havuz_idx_sha256": "1c03569533ab4489430997d8ec8ca6c5e5978b96edc40ea8529b6514d6e15aec",
+          "setfit_havuz_idx_sha256": "1c03569533ab4489430997d8ec8ca6c5e5978b96edc40ea8529b6514d6e15aec",
+          "dosya_sha_esit": false,
+          "setfit_run": "20261010-154734_kcenter_ttc4900_s5",
+          "zaman": "2026-10-12T23:01:23"
+        }
+      }
+    },
+    "kcenter_ttc4900_s6": {
+      "dosya": "kcenter_ttc4900_s6.json",
+      "sha256": "3fd349e4cf102bc3bb2c1bb9a658b2b0c6269a105cbf5ab7fe87b9c75d24d861",
+      "havuz_idx_sha256": "ba4680cba8f506d348d5cd43c17046f23cc5128f5d7d32a4861565a56b96e6fb",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261010-155940_kcenter_ttc4900_s6",
+      "kaynak_sha256": "3fd349e4cf102bc3bb2c1bb9a658b2b0c6269a105cbf5ab7fe87b9c75d24d861",
+      "kopyalama": "2026-10-12T23:01:23",
+      "onceki_yerel": {
+        "sha256": "404634e4383f21af63e9e9c38e52b60adfaa8126514aae8cff9304050aa078cb",
+        "havuz_idx_sha256": "ba4680cba8f506d348d5cd43c17046f23cc5128f5d7d32a4861565a56b96e6fb",
+        "uretim_zaman": "2026-10-09T19:17:24",
+        "capraz": {
+          "eslesme": true,
+          "farkli_alanlar": [],
+          "kesisim": 56,
+          "n": 56,
+          "yerel_havuz_idx_sha256": "ba4680cba8f506d348d5cd43c17046f23cc5128f5d7d32a4861565a56b96e6fb",
+          "setfit_havuz_idx_sha256": "ba4680cba8f506d348d5cd43c17046f23cc5128f5d7d32a4861565a56b96e6fb",
+          "dosya_sha_esit": false,
+          "setfit_run": "20261010-155940_kcenter_ttc4900_s6",
+          "zaman": "2026-10-12T23:01:23"
+        }
+      }
+    },
+    "kcenter_ttc4900_s7": {
+      "dosya": "kcenter_ttc4900_s7.json",
+      "sha256": "052cb65cea255f8727e14f7f4975db3541b0569a2782bdac20e7881394af8cc8",
+      "havuz_idx_sha256": "3c2e3178b5f7fa59a3c61722d5f0de272749cc7f511752480e9244f5a5d23ead",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261010-161145_kcenter_ttc4900_s7",
+      "kaynak_sha256": "052cb65cea255f8727e14f7f4975db3541b0569a2782bdac20e7881394af8cc8",
+      "kopyalama": "2026-10-12T23:01:23",
+      "onceki_yerel": {
+        "sha256": "44dc692667eb947da31de58270dd767ee24b3b14d78e028360b19b7115d5b259",
+        "havuz_idx_sha256": "3c2e3178b5f7fa59a3c61722d5f0de272749cc7f511752480e9244f5a5d23ead",
+        "uretim_zaman": "2026-10-09T19:17:24",
+        "capraz": {
+          "eslesme": true,
+          "farkli_alanlar": [],
+          "kesisim": 56,
+          "n": 56,
+          "yerel_havuz_idx_sha256": "3c2e3178b5f7fa59a3c61722d5f0de272749cc7f511752480e9244f5a5d23ead",
+          "setfit_havuz_idx_sha256": "3c2e3178b5f7fa59a3c61722d5f0de272749cc7f511752480e9244f5a5d23ead",
+          "dosya_sha_esit": false,
+          "setfit_run": "20261010-161145_kcenter_ttc4900_s7",
+          "zaman": "2026-10-12T23:01:23"
+        }
+      }
+    },
+    "kcenter_ttc4900_s8": {
+      "dosya": "kcenter_ttc4900_s8.json",
+      "sha256": "df64b89625b7b2507ac83a1288159351506670eabb180acce562ccfd11d63a03",
+      "havuz_idx_sha256": "f885c2fbf11434405080a915387b3d6f63bd332f8031880907a0e565d09b7ed9",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261010-162351_kcenter_ttc4900_s8",
+      "kaynak_sha256": "df64b89625b7b2507ac83a1288159351506670eabb180acce562ccfd11d63a03",
+      "kopyalama": "2026-10-12T23:01:23",
+      "onceki_yerel": {
+        "sha256": "bf7f3435f794640a9fdca53544f6b6f757911329df4791c1d330951fcfe4864d",
+        "havuz_idx_sha256": "f885c2fbf11434405080a915387b3d6f63bd332f8031880907a0e565d09b7ed9",
+        "uretim_zaman": "2026-10-09T19:17:24",
+        "capraz": {
+          "eslesme": true,
+          "farkli_alanlar": [],
+          "kesisim": 56,
+          "n": 56,
+          "yerel_havuz_idx_sha256": "f885c2fbf11434405080a915387b3d6f63bd332f8031880907a0e565d09b7ed9",
+          "setfit_havuz_idx_sha256": "f885c2fbf11434405080a915387b3d6f63bd332f8031880907a0e565d09b7ed9",
+          "dosya_sha_esit": false,
+          "setfit_run": "20261010-162351_kcenter_ttc4900_s8",
+          "zaman": "2026-10-12T23:01:23"
+        }
+      }
+    },
+    "kcenter_ttc4900_s9": {
+      "dosya": "kcenter_ttc4900_s9.json",
+      "sha256": "c3427f90ec75c76886714c5f3c7c015c905757688b5d376a5e2700327f45288f",
+      "havuz_idx_sha256": "d4a2edd2a08985f1362ba5a2bc9b427abd5c55ff9e046a8a889c00d0bd3ad6cd",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261010-163557_kcenter_ttc4900_s9",
+      "kaynak_sha256": "c3427f90ec75c76886714c5f3c7c015c905757688b5d376a5e2700327f45288f",
+      "kopyalama": "2026-10-12T23:01:23",
+      "onceki_yerel": {
+        "sha256": "d743fd1b6294a53c65018e13e426b5dd0c49ce7b570cb099f4807e230adc2895",
+        "havuz_idx_sha256": "d4a2edd2a08985f1362ba5a2bc9b427abd5c55ff9e046a8a889c00d0bd3ad6cd",
+        "uretim_zaman": "2026-10-09T19:17:24",
+        "capraz": {
+          "eslesme": true,
+          "farkli_alanlar": [],
+          "kesisim": 56,
+          "n": 56,
+          "yerel_havuz_idx_sha256": "d4a2edd2a08985f1362ba5a2bc9b427abd5c55ff9e046a8a889c00d0bd3ad6cd",
+          "setfit_havuz_idx_sha256": "d4a2edd2a08985f1362ba5a2bc9b427abd5c55ff9e046a8a889c00d0bd3ad6cd",
+          "dosya_sha_esit": false,
+          "setfit_run": "20261010-163557_kcenter_ttc4900_s9",
+          "zaman": "2026-10-12T23:01:23"
+        }
+      }
+    },
+    "kcenter_dbpedia14_s0": {
+      "dosya": "kcenter_dbpedia14_s0.json",
+      "sha256": "cc04a9036ba09a240a580f001b679e5d0583e51a569c897f86f65fcfc87660d4",
+      "havuz_idx_sha256": "97e419f53c009a2ca49d7b9bf7ecc7789de350da945b4d61dea528ea4835dfec",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261010-111818_kcenter_dbpedia14_s0",
+      "kaynak_sha256": "cc04a9036ba09a240a580f001b679e5d0583e51a569c897f86f65fcfc87660d4",
+      "kopyalama": "2026-10-12T23:01:23",
+      "onceki_yerel": {
+        "sha256": "937c0d8d23b36a4dd9d48283acdd8b1537a52f63b7d2d7507dc79cf439c1382f",
+        "havuz_idx_sha256": "97e419f53c009a2ca49d7b9bf7ecc7789de350da945b4d61dea528ea4835dfec",
+        "uretim_zaman": "2026-10-09T19:17:26",
+        "capraz": {
+          "eslesme": true,
+          "farkli_alanlar": [],
+          "kesisim": 112,
+          "n": 112,
+          "yerel_havuz_idx_sha256": "97e419f53c009a2ca49d7b9bf7ecc7789de350da945b4d61dea528ea4835dfec",
+          "setfit_havuz_idx_sha256": "97e419f53c009a2ca49d7b9bf7ecc7789de350da945b4d61dea528ea4835dfec",
+          "dosya_sha_esit": false,
+          "setfit_run": "20261010-111818_kcenter_dbpedia14_s0",
+          "zaman": "2026-10-12T23:01:23"
+        }
+      }
+    },
+    "kcenter_dbpedia14_s1": {
+      "dosya": "kcenter_dbpedia14_s1.json",
+      "sha256": "98b775d0d99ef9f6b8340af573659e1ed87cfbbfb276eeedb6f384220fa09bb9",
+      "havuz_idx_sha256": "85e6062e26b2265000d794d7c27da7574c9b0d1529645b817d3cc7efa7e69afc",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261010-112821_kcenter_dbpedia14_s1",
+      "kaynak_sha256": "98b775d0d99ef9f6b8340af573659e1ed87cfbbfb276eeedb6f384220fa09bb9",
+      "kopyalama": "2026-10-12T23:01:23",
+      "onceki_yerel": {
+        "sha256": "3858f144514bcdc065bb12b308d981f9ffe06993853e789c7e61940ac623a5ea",
+        "havuz_idx_sha256": "85e6062e26b2265000d794d7c27da7574c9b0d1529645b817d3cc7efa7e69afc",
+        "uretim_zaman": "2026-10-09T19:17:27",
+        "capraz": {
+          "eslesme": true,
+          "farkli_alanlar": [],
+          "kesisim": 112,
+          "n": 112,
+          "yerel_havuz_idx_sha256": "85e6062e26b2265000d794d7c27da7574c9b0d1529645b817d3cc7efa7e69afc",
+          "setfit_havuz_idx_sha256": "85e6062e26b2265000d794d7c27da7574c9b0d1529645b817d3cc7efa7e69afc",
+          "dosya_sha_esit": false,
+          "setfit_run": "20261010-112821_kcenter_dbpedia14_s1",
+          "zaman": "2026-10-12T23:01:23"
+        }
+      }
+    },
+    "kcenter_dbpedia14_s2": {
+      "dosya": "kcenter_dbpedia14_s2.json",
+      "sha256": "66a89fd05a05837f10b9d0c5bf918916c3b2c0c4ea7e38fe9cfd665740dd5db1",
+      "havuz_idx_sha256": "369eb810a55728091816beadf195dc59e4f71c1a10d7d62b0c94bd2ed4550c78",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261010-114006_kcenter_dbpedia14_s2",
+      "kaynak_sha256": "66a89fd05a05837f10b9d0c5bf918916c3b2c0c4ea7e38fe9cfd665740dd5db1",
+      "kopyalama": "2026-10-12T23:01:23",
+      "onceki_yerel": {
+        "sha256": "9806f1bbf01356f96240df49b737a26f3f86b24a257da27208687d994789c205",
+        "havuz_idx_sha256": "369eb810a55728091816beadf195dc59e4f71c1a10d7d62b0c94bd2ed4550c78",
+        "uretim_zaman": "2026-10-09T19:17:28",
+        "capraz": {
+          "eslesme": true,
+          "farkli_alanlar": [],
+          "kesisim": 112,
+          "n": 112,
+          "yerel_havuz_idx_sha256": "369eb810a55728091816beadf195dc59e4f71c1a10d7d62b0c94bd2ed4550c78",
+          "setfit_havuz_idx_sha256": "369eb810a55728091816beadf195dc59e4f71c1a10d7d62b0c94bd2ed4550c78",
+          "dosya_sha_esit": false,
+          "setfit_run": "20261010-114006_kcenter_dbpedia14_s2",
+          "zaman": "2026-10-12T23:01:23"
+        }
+      }
+    },
+    "kcenter_dbpedia14_s3": {
+      "dosya": "kcenter_dbpedia14_s3.json",
+      "sha256": "7b809b50b8a23fe9f0498a3fab610ce05aa220320152798e1a803ca465c53702",
+      "havuz_idx_sha256": "082ce1c9fa339084b7779a8bbaccc8a5d598d1f53020fd00b30a9b6e42b2c8c7",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261010-115146_kcenter_dbpedia14_s3",
+      "kaynak_sha256": "7b809b50b8a23fe9f0498a3fab610ce05aa220320152798e1a803ca465c53702",
+      "kopyalama": "2026-10-12T23:01:23",
+      "onceki_yerel": {
+        "sha256": "14cbf778cc68ea26c895eecdf82f3bca5fa0577bf187fe6314974bc2a72b6d16",
+        "havuz_idx_sha256": "082ce1c9fa339084b7779a8bbaccc8a5d598d1f53020fd00b30a9b6e42b2c8c7",
+        "uretim_zaman": "2026-10-09T19:17:28",
+        "capraz": {
+          "eslesme": true,
+          "farkli_alanlar": [],
+          "kesisim": 112,
+          "n": 112,
+          "yerel_havuz_idx_sha256": "082ce1c9fa339084b7779a8bbaccc8a5d598d1f53020fd00b30a9b6e42b2c8c7",
+          "setfit_havuz_idx_sha256": "082ce1c9fa339084b7779a8bbaccc8a5d598d1f53020fd00b30a9b6e42b2c8c7",
+          "dosya_sha_esit": false,
+          "setfit_run": "20261010-115146_kcenter_dbpedia14_s3",
+          "zaman": "2026-10-12T23:01:23"
+        }
+      }
+    },
+    "kcenter_dbpedia14_s4": {
+      "dosya": "kcenter_dbpedia14_s4.json",
+      "sha256": "47fdf916dab5df83826f80d256fde0f2e7f6f6c191a3a04ce7c331df6589a76c",
+      "havuz_idx_sha256": "c9772884b60629b74f3de5196a401a07491488b82fac47484c84993627c38383",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261010-120336_kcenter_dbpedia14_s4",
+      "kaynak_sha256": "47fdf916dab5df83826f80d256fde0f2e7f6f6c191a3a04ce7c331df6589a76c",
+      "kopyalama": "2026-10-12T23:01:23",
+      "onceki_yerel": {
+        "sha256": "da1d988fb5d19433b991759707c862f536ef3dbeb6189a87e2ba6832965dc488",
+        "havuz_idx_sha256": "c9772884b60629b74f3de5196a401a07491488b82fac47484c84993627c38383",
+        "uretim_zaman": "2026-10-09T19:17:29",
+        "capraz": {
+          "eslesme": true,
+          "farkli_alanlar": [],
+          "kesisim": 112,
+          "n": 112,
+          "yerel_havuz_idx_sha256": "c9772884b60629b74f3de5196a401a07491488b82fac47484c84993627c38383",
+          "setfit_havuz_idx_sha256": "c9772884b60629b74f3de5196a401a07491488b82fac47484c84993627c38383",
+          "dosya_sha_esit": false,
+          "setfit_run": "20261010-120336_kcenter_dbpedia14_s4",
+          "zaman": "2026-10-12T23:01:23"
+        }
+      }
+    },
+    "kcenter_dbpedia14_s5": {
+      "dosya": "kcenter_dbpedia14_s5.json",
+      "sha256": "636efa1dcc40fa41e22f129520e12bc7cd996f00d14088335b7d317ea4923248",
+      "havuz_idx_sha256": "54beac959e52866cc907e12f0ed0fbc698ae7f21a40fb322ff9475037619a854",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261010-121332_kcenter_dbpedia14_s5",
+      "kaynak_sha256": "636efa1dcc40fa41e22f129520e12bc7cd996f00d14088335b7d317ea4923248",
+      "kopyalama": "2026-10-12T23:01:23",
+      "onceki_yerel": {
+        "sha256": "205b2e32d7c108ad573dfcae6a941ef0016c76ec1bfd44bb9406e3ed2342bd17",
+        "havuz_idx_sha256": "54beac959e52866cc907e12f0ed0fbc698ae7f21a40fb322ff9475037619a854",
+        "uretim_zaman": "2026-10-09T19:17:30",
+        "capraz": {
+          "eslesme": true,
+          "farkli_alanlar": [],
+          "kesisim": 112,
+          "n": 112,
+          "yerel_havuz_idx_sha256": "54beac959e52866cc907e12f0ed0fbc698ae7f21a40fb322ff9475037619a854",
+          "setfit_havuz_idx_sha256": "54beac959e52866cc907e12f0ed0fbc698ae7f21a40fb322ff9475037619a854",
+          "dosya_sha_esit": false,
+          "setfit_run": "20261010-121332_kcenter_dbpedia14_s5",
+          "zaman": "2026-10-12T23:01:23"
+        }
+      }
+    },
+    "kcenter_dbpedia14_s6": {
+      "dosya": "kcenter_dbpedia14_s6.json",
+      "sha256": "78da1122509ac1e39c367a7185f971f653de8d13b4301e1721104f7ba410b098",
+      "havuz_idx_sha256": "62139fb876c96fc6c9eef5c38c7c4ca54e7f6ac9a1553297d6481053782f2cb4",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261010-122331_kcenter_dbpedia14_s6",
+      "kaynak_sha256": "78da1122509ac1e39c367a7185f971f653de8d13b4301e1721104f7ba410b098",
+      "kopyalama": "2026-10-12T23:01:23",
+      "onceki_yerel": {
+        "sha256": "f06df4888adb28e9cf1a0a58ebb55f116b2ae3abb58571197d46e825593aa36f",
+        "havuz_idx_sha256": "62139fb876c96fc6c9eef5c38c7c4ca54e7f6ac9a1553297d6481053782f2cb4",
+        "uretim_zaman": "2026-10-09T19:17:31",
+        "capraz": {
+          "eslesme": true,
+          "farkli_alanlar": [],
+          "kesisim": 112,
+          "n": 112,
+          "yerel_havuz_idx_sha256": "62139fb876c96fc6c9eef5c38c7c4ca54e7f6ac9a1553297d6481053782f2cb4",
+          "setfit_havuz_idx_sha256": "62139fb876c96fc6c9eef5c38c7c4ca54e7f6ac9a1553297d6481053782f2cb4",
+          "dosya_sha_esit": false,
+          "setfit_run": "20261010-122331_kcenter_dbpedia14_s6",
+          "zaman": "2026-10-12T23:01:23"
+        }
+      }
+    },
+    "kcenter_dbpedia14_s7": {
+      "dosya": "kcenter_dbpedia14_s7.json",
+      "sha256": "827f98eb7e4aac79752ac28d1813c0524b4a135a38734513c68d289fca69c62c",
+      "havuz_idx_sha256": "7957387976f3f7108a3f46faa830802bef19dc9334f1d64f8c28e44cfb54e65d",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261010-123305_kcenter_dbpedia14_s7",
+      "kaynak_sha256": "827f98eb7e4aac79752ac28d1813c0524b4a135a38734513c68d289fca69c62c",
+      "kopyalama": "2026-10-12T23:01:23",
+      "onceki_yerel": {
+        "sha256": "2092c73e13050576acffe485ea84fe8ecb7a61f20e336c70c04433955d3270df",
+        "havuz_idx_sha256": "7957387976f3f7108a3f46faa830802bef19dc9334f1d64f8c28e44cfb54e65d",
+        "uretim_zaman": "2026-10-09T19:17:32",
+        "capraz": {
+          "eslesme": true,
+          "farkli_alanlar": [],
+          "kesisim": 112,
+          "n": 112,
+          "yerel_havuz_idx_sha256": "7957387976f3f7108a3f46faa830802bef19dc9334f1d64f8c28e44cfb54e65d",
+          "setfit_havuz_idx_sha256": "7957387976f3f7108a3f46faa830802bef19dc9334f1d64f8c28e44cfb54e65d",
+          "dosya_sha_esit": false,
+          "setfit_run": "20261010-123305_kcenter_dbpedia14_s7",
+          "zaman": "2026-10-12T23:01:23"
+        }
+      }
+    },
+    "kcenter_dbpedia14_s8": {
+      "dosya": "kcenter_dbpedia14_s8.json",
+      "sha256": "abf08e267acafb8fda04930d24f43baef771cd38923c097d4a90696d3fe41b0c",
+      "havuz_idx_sha256": "28bd95bef63353e5d1704658b807c4774b4c71618bba7078b6e7acca7ceedd07",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261010-124234_kcenter_dbpedia14_s8",
+      "kaynak_sha256": "abf08e267acafb8fda04930d24f43baef771cd38923c097d4a90696d3fe41b0c",
+      "kopyalama": "2026-10-12T23:01:23",
+      "onceki_yerel": {
+        "sha256": "c125478e413cec6ae6f0764e00a3b94f7e6a02374b03032fbee74c86bb798587",
+        "havuz_idx_sha256": "28bd95bef63353e5d1704658b807c4774b4c71618bba7078b6e7acca7ceedd07",
+        "uretim_zaman": "2026-10-09T19:17:32",
+        "capraz": {
+          "eslesme": true,
+          "farkli_alanlar": [],
+          "kesisim": 112,
+          "n": 112,
+          "yerel_havuz_idx_sha256": "28bd95bef63353e5d1704658b807c4774b4c71618bba7078b6e7acca7ceedd07",
+          "setfit_havuz_idx_sha256": "28bd95bef63353e5d1704658b807c4774b4c71618bba7078b6e7acca7ceedd07",
+          "dosya_sha_esit": false,
+          "setfit_run": "20261010-124234_kcenter_dbpedia14_s8",
+          "zaman": "2026-10-12T23:01:23"
+        }
+      }
+    },
+    "kcenter_dbpedia14_s9": {
+      "dosya": "kcenter_dbpedia14_s9.json",
+      "sha256": "5ec02f0abd1a8015efe2cb0ff25b1e69c068588202b8b32a88e98440ffbdf75e",
+      "havuz_idx_sha256": "7a8f4fbc30d2589a5f55f551a305aae47e459081a04c1529adfd68e49e888f4e",
+      "kaynak": "setfit",
+      "kaynak_run_id": "20261010-125430_kcenter_dbpedia14_s9",
+      "kaynak_sha256": "5ec02f0abd1a8015efe2cb0ff25b1e69c068588202b8b32a88e98440ffbdf75e",
+      "kopyalama": "2026-10-12T23:01:23",
+      "onceki_yerel": {
+        "sha256": "2ddd6cfd5b1662fca286962542d7065e9b939777f86b5a5bcaf15f391b2ae5b9",
+        "havuz_idx_sha256": "7a8f4fbc30d2589a5f55f551a305aae47e459081a04c1529adfd68e49e888f4e",
+        "uretim_zaman": "2026-10-09T19:17:33",
+        "capraz": {
+          "eslesme": true,
+          "farkli_alanlar": [],
+          "kesisim": 112,
+          "n": 112,
+          "yerel_havuz_idx_sha256": "7a8f4fbc30d2589a5f55f551a305aae47e459081a04c1529adfd68e49e888f4e",
+          "setfit_havuz_idx_sha256": "7a8f4fbc30d2589a5f55f551a305aae47e459081a04c1529adfd68e49e888f4e",
+          "dosya_sha_esit": false,
+          "setfit_run": "20261010-125430_kcenter_dbpedia14_s9",
+          "zaman": "2026-10-12T23:01:23"
+        }
+      }
+    }
+  },
+  "guncelleme": "2026-10-12T23:01:23",
+  "ozet": {
+    "setfit": 120,
+    "yerel-cpu": 0,
+    "eksik": 0
+  }
+}

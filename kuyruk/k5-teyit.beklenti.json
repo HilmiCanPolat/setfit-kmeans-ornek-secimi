@@ -1,0 +1,154 @@
+{
+  "metrik": "val_accuracy",
+  "yon": "max",
+  "_aciklama": "ÖN-KAYIT (K5 A+ determinizm teyidi, kuyruk k5-teyit: s10 × {kmeans, rastgele_taze} × 4 veri = 8). Koşumdan ÖNCE yazıldı (2026-10-05, deney-yürütücü). Komutlar asıl koşumların config.komut'u ile birebir (yalnız --out = {RUN_DIR}/metrics.json); varyant adı '<asıl>-test' (sözleşme). Kural: yeniden koşumun val_accuracy değeri asıl koşumla BİT-BİT AYNI olmalı ('aralik' alt=ust=asıl değer; tek seed olduğundan ortalama = değerin kendisi; JSON float repr round-trip kayıpsız). Bit-bit eşitlik tutmazsa İHLAL → test açılmaz, şef determinizm teşhisi ister (yalnız sonlu/aralık yedeği KULLANILMAZ: kmeans s10 regresyonu tur4e'de bugünkü kodla 3/3 bit-bit aynı çıktı, k5-hazirlik §3).",
+  "_ek_denetim": "beklenti_kontrol.py yalnız val_accuracy'yi sınar. preds_val.csv SHA-256, val_macro_f1 bit-bit, secim.json havuz_idx ve preds_test_kilitli.csv SHA-256 (test DEĞERİ görülmeden) eşitliği: python scripts/k5_test_ac.py hash-teyit --teyit-kosumlari <8 dizin> — 'ac'tan ÖNCE.",
+  "_asil": {
+    "kmeans_sst2": {
+      "run_id": "20261004-125007_kmeans_sst2_s10",
+      "val": 0.875,
+      "f1": 0.8747230470948447,
+      "kuyruk": "tur2a"
+    },
+    "rastgele_taze_sst2": {
+      "run_id": "20261004-103537_rastgele_taze_sst2_s10",
+      "val": 0.9002293577981652,
+      "f1": 0.9001914234404911,
+      "kuyruk": "tur1-v3"
+    },
+    "kmeans_cr": {
+      "run_id": "20261004-125105_kmeans_cr_s10",
+      "val": 0.9171597633136095,
+      "f1": 0.9108381067229424,
+      "kuyruk": "tur2a"
+    },
+    "rastgele_taze_cr": {
+      "run_id": "20261004-103635_rastgele_taze_cr_s10",
+      "val": 0.9289940828402367,
+      "f1": 0.923312535450936,
+      "kuyruk": "tur1-v3"
+    },
+    "kmeans_trec": {
+      "run_id": "20261004-125155_kmeans_trec_s10",
+      "val": 0.8115671641791045,
+      "f1": 0.7590310763115693,
+      "kuyruk": "tur2a"
+    },
+    "rastgele_taze_trec": {
+      "run_id": "20261004-103724_rastgele_taze_trec_s10",
+      "val": 0.8059701492537313,
+      "f1": 0.7673320649889814,
+      "kuyruk": "tur1-v3"
+    },
+    "kmeans_agnews": {
+      "run_id": "20261004-125308_kmeans_agnews_s10",
+      "val": 0.856,
+      "f1": 0.8550683742828011,
+      "kuyruk": "tur2a"
+    },
+    "rastgele_taze_agnews": {
+      "run_id": "20261004-103848_rastgele_taze_agnews_s10",
+      "val": 0.848,
+      "f1": 0.8478236438677922,
+      "kuyruk": "tur1-v3"
+    }
+  },
+  "_metrics_test_anahtari_notu": "rakip_kos.py test metriğini metrics.json'a YAZMAZ (test_kilitli.json + preds_test_kilitli.csv ayrı); teyit koşumlarında test_ anahtarı beklenmez; test değeri yalnız 'ac' adımında hesaplanır.",
+  "asama": {
+    "3": {
+      "aciklama": "A+ teyit — 8 koşum, val bit-bit eşitliği",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 8
+        },
+        {
+          "tur": "kollar_farkli"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "kmeans_sst2-test",
+          "alt": 0.875,
+          "ust": 0.875,
+          "kaynak": "BİT-BİT EŞİTLİK: asıl koşum 20261004-125007_kmeans_sst2_s10 (kuyruk tur2a) val_accuracy=0.875; alt=ust → n=1 ortalaması asıl değere birebir eşit olmalı (determinizm)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "rastgele_taze_sst2-test",
+          "alt": 0.9002293577981652,
+          "ust": 0.9002293577981652,
+          "kaynak": "BİT-BİT EŞİTLİK: asıl koşum 20261004-103537_rastgele_taze_sst2_s10 (kuyruk tur1-v3) val_accuracy=0.9002293577981652; alt=ust → n=1 ortalaması asıl değere birebir eşit olmalı (determinizm)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "kmeans_cr-test",
+          "alt": 0.9171597633136095,
+          "ust": 0.9171597633136095,
+          "kaynak": "BİT-BİT EŞİTLİK: asıl koşum 20261004-125105_kmeans_cr_s10 (kuyruk tur2a) val_accuracy=0.9171597633136095; alt=ust → n=1 ortalaması asıl değere birebir eşit olmalı (determinizm)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "rastgele_taze_cr-test",
+          "alt": 0.9289940828402367,
+          "ust": 0.9289940828402367,
+          "kaynak": "BİT-BİT EŞİTLİK: asıl koşum 20261004-103635_rastgele_taze_cr_s10 (kuyruk tur1-v3) val_accuracy=0.9289940828402367; alt=ust → n=1 ortalaması asıl değere birebir eşit olmalı (determinizm)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "kmeans_trec-test",
+          "alt": 0.8115671641791045,
+          "ust": 0.8115671641791045,
+          "kaynak": "BİT-BİT EŞİTLİK: asıl koşum 20261004-125155_kmeans_trec_s10 (kuyruk tur2a) val_accuracy=0.8115671641791045; alt=ust → n=1 ortalaması asıl değere birebir eşit olmalı (determinizm)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "rastgele_taze_trec-test",
+          "alt": 0.8059701492537313,
+          "ust": 0.8059701492537313,
+          "kaynak": "BİT-BİT EŞİTLİK: asıl koşum 20261004-103724_rastgele_taze_trec_s10 (kuyruk tur1-v3) val_accuracy=0.8059701492537313; alt=ust → n=1 ortalaması asıl değere birebir eşit olmalı (determinizm)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "kmeans_agnews-test",
+          "alt": 0.856,
+          "ust": 0.856,
+          "kaynak": "BİT-BİT EŞİTLİK: asıl koşum 20261004-125308_kmeans_agnews_s10 (kuyruk tur2a) val_accuracy=0.856; alt=ust → n=1 ortalaması asıl değere birebir eşit olmalı (determinizm)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "rastgele_taze_agnews-test",
+          "alt": 0.848,
+          "ust": 0.848,
+          "kaynak": "BİT-BİT EŞİTLİK: asıl koşum 20261004-103848_rastgele_taze_agnews_s10 (kuyruk tur1-v3) val_accuracy=0.848; alt=ust → n=1 ortalaması asıl değere birebir eşit olmalı (determinizm)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "grad_ckpt",
+          "alt": 1,
+          "ust": 1
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "hizli",
+          "alt": 0,
+          "ust": 0
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "n_egitim",
+          "alt": 16,
+          "ust": 48
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "max_vram_mb",
+          "alt": 100,
+          "ust": 4096
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "metrik": "n_onbellek",
+  "yon": "max",
+  "_aciklama": "ÖN-KAYIT v2-g0-yerel (v2-plan §2 sıra 0): 4 yerel veri gömme önbelleği; kol kuyruklarından ÖNCE koşar. Kademeli değil (tek aşama). Önbellek varsa yeniden kurulmaz; npz sha256 metrics.json'a yazılır ve kol kuyrukları boyunca sabit kalır. DBpedia: ana_idx 20k (RandomState 1234) ∪ ref 2000 (birleşim ≤ 22000).",
+  "asama": {
+    "3": {
+      "aciklama": "4 önbellek",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 4
+        },
+        {
+          "tur": "aralik",
+          "varyant": "gomme_emotion",
+          "alt": 15956,
+          "ust": 15956,
+          "kaynak": "data_manifest_v2.md havuz boyu (DBpedia: 20k ana ∪ 2k ref)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "gomme_dbpedia14",
+          "alt": 20000,
+          "ust": 22000,
+          "kaynak": "data_manifest_v2.md havuz boyu (DBpedia: 20k ana ∪ 2k ref)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "gomme_ttc4900",
+          "alt": 3268,
+          "ust": 3268,
+          "kaynak": "data_manifest_v2.md havuz boyu (DBpedia: 20k ana ∪ 2k ref)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "gomme_ng20",
+          "alt": 9957,
+          "ust": 9957,
+          "kaynak": "data_manifest_v2.md havuz boyu (DBpedia: 20k ana ∪ 2k ref)"
+        }
+      ]
+    }
+  }
+}

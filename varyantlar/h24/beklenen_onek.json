@@ -1,0 +1,1106 @@
+{
+  "olusturma": "2026-10-12T23:08:01",
+  "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+  "model": "Qwen/Qwen2.5-7B-Instruct-AWQ",
+  "model_rev": "b25037543e9394b818fdfca67ab2a00ecc7dd641",
+  "tokenizers": "0.23.2",
+  "transformers": "5.18.0",
+  "veri": {
+    "emotion": {
+      "C": 6,
+      "etiketler": [
+        "sadness",
+        "joy",
+        "love",
+        "anger",
+        "fear",
+        "surprise"
+      ],
+      "n_val": 1000,
+      "n_test_tam": 2000,
+      "n_test": 2000,
+      "val_idx_sha256": "b1c32e2197c96b83093960b247b9a8eac730c9527f14fa7691c116b77d679a63",
+      "test_idx_sha256": "494b15107deb77d9741606b7bddfecb8b350a486bb5a751655b294d4ebc6f1a4",
+      "val_idx_kucuk_sha256": null,
+      "test_idx_kucuk_sha256": null,
+      "ilk_token_ayrik": true,
+      "etiket_ilk_token": [
+        "sad",
+        "joy",
+        "love",
+        "anger",
+        "f",
+        "sur"
+      ],
+      "val_kesilen": 0,
+      "sorgu_token_max": 74,
+      "demo_kesilen_toplam": 0
+    },
+    "ttc4900": {
+      "C": 7,
+      "etiketler": [
+        "siyaset",
+        "dunya",
+        "ekonomi",
+        "kultur",
+        "saglik",
+        "spor",
+        "teknoloji"
+      ],
+      "n_val": 363,
+      "n_test_tam": 908,
+      "n_test": 908,
+      "val_idx_sha256": "a32d1b315f141c57320c8281105f54424b7e74c1a8aa45be6c34c3b4017f9e2e",
+      "test_idx_sha256": "76f438cbfe4bd150a2b95d989b2bec4407d82882a5fbe8a0546f36a8e70d987f",
+      "val_idx_kucuk_sha256": null,
+      "test_idx_kucuk_sha256": null,
+      "ilk_token_ayrik": true,
+      "etiket_ilk_token": [
+        "si",
+        "d",
+        "ek",
+        "k",
+        "s",
+        "sp",
+        "te"
+      ],
+      "val_kesilen": 355,
+      "sorgu_token_max": 136,
+      "demo_kesilen_toplam": 1005
+    },
+    "dbpedia14": {
+      "C": 14,
+      "etiketler": [
+        "Company",
+        "EducationalInstitution",
+        "Artist",
+        "Athlete",
+        "OfficeHolder",
+        "MeanOfTransportation",
+        "Building",
+        "NaturalPlace",
+        "Village",
+        "Animal",
+        "Plant",
+        "Album",
+        "Film",
+        "WrittenWork"
+      ],
+      "n_val": 1000,
+      "n_test_tam": 5000,
+      "n_test": 2000,
+      "val_idx_sha256": "b1c32e2197c96b83093960b247b9a8eac730c9527f14fa7691c116b77d679a63",
+      "test_idx_sha256": "a83a4b5eea783a281d827b80e9a4b70e8385112514c9039c0ca0fa18d705d467",
+      "val_idx_kucuk_sha256": "0a336b5187e6b52c1db6e9bf547d88f2607068acb8439179ff988509e0525527",
+      "test_idx_kucuk_sha256": "578bdce844cff550266ff631b3757a12ce740dbf2c716772c80d1ee7f512d937",
+      "ilk_token_ayrik": true,
+      "etiket_ilk_token": [
+        "Company",
+        "Educ",
+        "Artist",
+        "Ath",
+        "Office",
+        "Mean",
+        "Building",
+        "Natural",
+        "V",
+        "Animal",
+        "Plant",
+        "Album",
+        "Film",
+        "Written"
+      ],
+      "val_kesilen": 42,
+      "test_alt_orneklem": "np.sort(np.random.default_rng(2410).choice(5000, 2000, replace=False))",
+      "sorgu_token_max": 136,
+      "demo_kesilen_toplam": 151
+    }
+  },
+  "girdiler": {
+    "sifir_emotion": {
+      "onek_sha256": "1cdaa3d56ea8b78c6380fdcaf3b46d0cc5c504adb8d1564a378e6b4ba896dc27",
+      "onek_token": 71,
+      "etiket_dizisi_sha256": null,
+      "havuz_idx_sha256": null,
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": null
+    },
+    "baseline_emotion_s0": {
+      "onek_sha256": "f725dfc7f25776dcde4164ce5d893ecb8bef29745836a501aa0920607ac20291",
+      "onek_token": 1381,
+      "etiket_dizisi_sha256": "12ca36be2ade6c1763e44352a57feb13726db58974bde2c833f3c583fca0991e",
+      "havuz_idx_sha256": "6c3298ca2c67572fb973c19a6e446a633c3eb582baf75bd28c3d9c3bdea801ee",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 19.6
+    },
+    "baseline_emotion_s1": {
+      "onek_sha256": "4c60639e5bb752d8631cf2ef5b7989c077a8295784c286284b6e9e8545842049",
+      "onek_token": 1416,
+      "etiket_dizisi_sha256": "84eec306143a168691232dbe1f92b024ca72dd979aa62d0ff1f1949b714cbe63",
+      "havuz_idx_sha256": "e8d13c7de0cc7d6e4e9c0ed7b519a233756ebf63114a863fdae632e41b1de27c",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 20.15
+    },
+    "baseline_emotion_s2": {
+      "onek_sha256": "6f5b011bc4c4917e1603f95d64691410528d1f4d5bff4e74e66cf592ec201b22",
+      "onek_token": 1341,
+      "etiket_dizisi_sha256": "6347b0c2643eaba4642d41302604a12de352d3468a08b32bcf9f2accb2e4f9c7",
+      "havuz_idx_sha256": "0dc61f0606e4f9ddc378f59e1afff6088684abe78c9a3c63c93832762908e5fc",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 18.67
+    },
+    "baseline_emotion_s3": {
+      "onek_sha256": "65d1c0d54731b6fa5f27c520362a896dfbd5abaac9e9983b2fe9071e11e371f9",
+      "onek_token": 1306,
+      "etiket_dizisi_sha256": "573ce44c4ab1717e3bebfcde4ef900fba12ed9cf11809dbfdfa427c539ed2155",
+      "havuz_idx_sha256": "d016d59d3c5399016f4cc461f136b5ca776dfc28c60d9b5750eb36c6ce027712",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 18.04
+    },
+    "baseline_emotion_s4": {
+      "onek_sha256": "b5ab6b77fa4df48b09d241596d24117558a85d610c099b05b0de666c83593372",
+      "onek_token": 1350,
+      "etiket_dizisi_sha256": "5cf4f5a137bdd68029f9109ca01ff3e790b7b30dd5cfd1625062f6dfbc23dae9",
+      "havuz_idx_sha256": "266281a01b21247dd02625c77c92420b48d577c6202cc833d63afea1dd8d6384",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 18.98
+    },
+    "baseline_emotion_s5": {
+      "onek_sha256": "4ea231003bd7f1f6331652a6127100107f6aca1e5a3dfbb26ddbe3b0e8828067",
+      "onek_token": 1389,
+      "etiket_dizisi_sha256": "8d38e005c12350628daeffed7e61753ab3474a7fbd9b441ef6a4205f2e75a554",
+      "havuz_idx_sha256": "3fedf79bf6895be1a4e23a43adf5c25b2aaa97c5483a149e022f39c007fffb3e",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 19.65
+    },
+    "baseline_emotion_s6": {
+      "onek_sha256": "849f3efab6a98cc12dd4095d59c9f83f8086d7f4358cb1ccec7924054dd92102",
+      "onek_token": 1424,
+      "etiket_dizisi_sha256": "e6f7b258ef28e5fe21ac008b7d5345cd06a41adde63cb607b033098e1b65f63d",
+      "havuz_idx_sha256": "14e264ee99c5a7122fb24f10d9514fe53f9e0f352edeb224b5b1903d26629828",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 20.46
+    },
+    "baseline_emotion_s7": {
+      "onek_sha256": "d95d792f2c4d35fb8ae1fa3249cf8d2757168e1e6a3fa48b7db8d9c687822711",
+      "onek_token": 1219,
+      "etiket_dizisi_sha256": "aa0d23d3a7ee76762bc0bc61f04d387f16be78b7e26c58555c3a9f9429b17247",
+      "havuz_idx_sha256": "92ca0ead6562db0e29d4294114b94afad8776a9c4ceaacd97c7734cc63f60748",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 16.23
+    },
+    "baseline_emotion_s8": {
+      "onek_sha256": "bd134058363526d391c5b6bdc0ab538c51fcb2e6a5adc2d0160e7841c0c8974c",
+      "onek_token": 1465,
+      "etiket_dizisi_sha256": "af0bac63bd0b80a53f872727404f6838439a0e07f4379322bfadf9650d9b3453",
+      "havuz_idx_sha256": "9ce238fb86fc0241385fabbc34e53fe128f469d8259166842188592df58ab608",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 21.31
+    },
+    "baseline_emotion_s9": {
+      "onek_sha256": "1dab526b76b618ef53e1102e879e56dcdbebc9611caf74c10b328d5cd3d24af9",
+      "onek_token": 1257,
+      "etiket_dizisi_sha256": "925e4c0dab6fb8c646cbb970cc6a33c867fa5a58a88fbed4854287219593b20b",
+      "havuz_idx_sha256": "03b185bf5e87ed9f52d7b6155c41a5b6469e1dcf7c489c29198348b16b51615f",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 17.19
+    },
+    "kmeans_emotion_s0": {
+      "onek_sha256": "ce320d40a2dc8c130f3228069e0f6cb59efad4c74d3d68920f6ffebe3e1746ad",
+      "onek_token": 998,
+      "etiket_dizisi_sha256": "12ca36be2ade6c1763e44352a57feb13726db58974bde2c833f3c583fca0991e",
+      "havuz_idx_sha256": "08da370e7a45c542a9a0bb9b527f839b6d00ab8411a07fa73f9bc9ff3f38f50d",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 11.79
+    },
+    "kmeans_emotion_s1": {
+      "onek_sha256": "cb5745b81b0f125e5dfde69ae007fcb2cd4d4e3279b37ede610185927dc76f28",
+      "onek_token": 969,
+      "etiket_dizisi_sha256": "84eec306143a168691232dbe1f92b024ca72dd979aa62d0ff1f1949b714cbe63",
+      "havuz_idx_sha256": "ecf719ef59f668207967987c8b76d65619412fcae546a9e7c6c8760e3af32a29",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 11.12
+    },
+    "kmeans_emotion_s2": {
+      "onek_sha256": "b332239c268f6eca9eb769be4d3f57506d2d91735683bf8ab6bc05942fd07dce",
+      "onek_token": 905,
+      "etiket_dizisi_sha256": "6347b0c2643eaba4642d41302604a12de352d3468a08b32bcf9f2accb2e4f9c7",
+      "havuz_idx_sha256": "924aa0e767f03c5b73e2dfd82e479bca39cfc7c9dff5478928b217b9bb4447ad",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 9.98
+    },
+    "kmeans_emotion_s3": {
+      "onek_sha256": "fb72004e8a080ab2c6a6259bffd8702caeffd7f518f775d61e0457d270a6f3df",
+      "onek_token": 958,
+      "etiket_dizisi_sha256": "573ce44c4ab1717e3bebfcde4ef900fba12ed9cf11809dbfdfa427c539ed2155",
+      "havuz_idx_sha256": "93d065d7a07142dbcc9d9efb7986ccdd1cd212fd65b99d9819f3055b2cadb519",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 11.1
+    },
+    "kmeans_emotion_s4": {
+      "onek_sha256": "aec7b21b0ca28cb9ecaecf36aa04caed1de42ae1cbade54eb663c084ef3c0d8c",
+      "onek_token": 862,
+      "etiket_dizisi_sha256": "5cf4f5a137bdd68029f9109ca01ff3e790b7b30dd5cfd1625062f6dfbc23dae9",
+      "havuz_idx_sha256": "8d9a868fd10d207948e8ddb2a098dd1b088f62dafbafb78e3a618dc71014dffa",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 9.02
+    },
+    "kmeans_emotion_s5": {
+      "onek_sha256": "1ccc93d0091ceb264a5f0e3ebd60af490bf21cc1d83232dcf9e334252b666c5a",
+      "onek_token": 917,
+      "etiket_dizisi_sha256": "8d38e005c12350628daeffed7e61753ab3474a7fbd9b441ef6a4205f2e75a554",
+      "havuz_idx_sha256": "363a46da0bb5772aa11075b627adfa3885e2c039de3f9289b5f3f0f4f518668b",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 10.31
+    },
+    "kmeans_emotion_s6": {
+      "onek_sha256": "1f6acef64a8a20fa74f2817dab0bda0ee5eda016ed178e3d9d9a6de7ccdc35fb",
+      "onek_token": 910,
+      "etiket_dizisi_sha256": "e6f7b258ef28e5fe21ac008b7d5345cd06a41adde63cb607b033098e1b65f63d",
+      "havuz_idx_sha256": "583833594d6d6c1993908b50d3b1a0ff35633b4d937423a5b093707553eafff9",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 10.02
+    },
+    "kmeans_emotion_s7": {
+      "onek_sha256": "8ed3a222f2316645c575c5a27305d97a3fe888395f09ea213b19a8d279e4136d",
+      "onek_token": 931,
+      "etiket_dizisi_sha256": "aa0d23d3a7ee76762bc0bc61f04d387f16be78b7e26c58555c3a9f9429b17247",
+      "havuz_idx_sha256": "407abd3fb93ff4d1c9da7867288b89fa7c46a523128d04630c1e0986ffa77b9a",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 10.44
+    },
+    "kmeans_emotion_s8": {
+      "onek_sha256": "985c6dc2a92c8b9493c038fa8ec02f26ba516fa6253631c6815b35a171cfc178",
+      "onek_token": 989,
+      "etiket_dizisi_sha256": "af0bac63bd0b80a53f872727404f6838439a0e07f4379322bfadf9650d9b3453",
+      "havuz_idx_sha256": "f686e57ddd93f3041342a896b2d98d7893b32e64b3bdd35cbb43973717769020",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 11.73
+    },
+    "kmeans_emotion_s9": {
+      "onek_sha256": "f0d201682f4c91cd1eb992d450bfb1d2ff0adf86e9f5d8069dc0f86dfca494be",
+      "onek_token": 949,
+      "etiket_dizisi_sha256": "925e4c0dab6fb8c646cbb970cc6a33c867fa5a58a88fbed4854287219593b20b",
+      "havuz_idx_sha256": "75e3508b9823ddf9aa84a8643adc4cab24aa4d5658d9d4095e2be33250315169",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 11.02
+    },
+    "typiclust_emotion_s0": {
+      "onek_sha256": "280ed9ce4587cdb8b9087965ad057ca52145273a21f6733186949624e6785f20",
+      "onek_token": 919,
+      "etiket_dizisi_sha256": "12ca36be2ade6c1763e44352a57feb13726db58974bde2c833f3c583fca0991e",
+      "havuz_idx_sha256": "4b9371d1747ab6bbb3290dbca872df04196ed60c62d0832e7357e027b5fd5080",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 10.33
+    },
+    "typiclust_emotion_s1": {
+      "onek_sha256": "1d3aa11f6802ac61665c1826ed19cd1b8bdac380a6e40c137694747514ceab2a",
+      "onek_token": 916,
+      "etiket_dizisi_sha256": "84eec306143a168691232dbe1f92b024ca72dd979aa62d0ff1f1949b714cbe63",
+      "havuz_idx_sha256": "8f57dbb068b9dff4c923fbb4afc85895271985103c065ff7bed317042a406bb7",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 10.08
+    },
+    "typiclust_emotion_s2": {
+      "onek_sha256": "bf92c4736e3e563be0aae25dff769fbabf8f9b011ac91441182c8d4a404c3443",
+      "onek_token": 866,
+      "etiket_dizisi_sha256": "6347b0c2643eaba4642d41302604a12de352d3468a08b32bcf9f2accb2e4f9c7",
+      "havuz_idx_sha256": "d7d02d8c15dd010b1b971d43123b4ef58d813d74a14ae5889a70b9a2abc8b2f2",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 9.23
+    },
+    "typiclust_emotion_s3": {
+      "onek_sha256": "8c10d05bc8f2b4c90b78e86edff8ebd7262179e0eb60b613c9b7d9282e5d0735",
+      "onek_token": 870,
+      "etiket_dizisi_sha256": "573ce44c4ab1717e3bebfcde4ef900fba12ed9cf11809dbfdfa427c539ed2155",
+      "havuz_idx_sha256": "a420ad942476b7204097c18bc85e43c1c5703c8001a84332ade754da7709471a",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 9.33
+    },
+    "typiclust_emotion_s4": {
+      "onek_sha256": "192c4af2d10498f58292734fe0e8539d43e389b805a3756be64efa7a9cce82f2",
+      "onek_token": 863,
+      "etiket_dizisi_sha256": "5cf4f5a137bdd68029f9109ca01ff3e790b7b30dd5cfd1625062f6dfbc23dae9",
+      "havuz_idx_sha256": "e869f47a69b9ed38a0c9f297cb8ab5d3f3857b7403a2db574ed0c366af5900aa",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 9.12
+    },
+    "typiclust_emotion_s5": {
+      "onek_sha256": "8f440f9ba8340290abeb4b6e83511fbab78466bff91d9ea577b888f12526e658",
+      "onek_token": 846,
+      "etiket_dizisi_sha256": "8d38e005c12350628daeffed7e61753ab3474a7fbd9b441ef6a4205f2e75a554",
+      "havuz_idx_sha256": "8993ee6377951c84041cc30fa18ee6e6d5b239f4db93312550e64f43e0811438",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 8.77
+    },
+    "typiclust_emotion_s6": {
+      "onek_sha256": "8f3e263b065f11e5a8813ca689fde34d3c020604823c82eef594313cca156696",
+      "onek_token": 940,
+      "etiket_dizisi_sha256": "e6f7b258ef28e5fe21ac008b7d5345cd06a41adde63cb607b033098e1b65f63d",
+      "havuz_idx_sha256": "d2cbaacedcff35fd544eedad9cd5d7625fde3f17ddc4d914487f42efd348c2f8",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 10.62
+    },
+    "typiclust_emotion_s7": {
+      "onek_sha256": "d9e230b97f0161cbb2c4ade9695404fb7e1a377ce1aad4c377f6a3dcde8ff9c7",
+      "onek_token": 923,
+      "etiket_dizisi_sha256": "aa0d23d3a7ee76762bc0bc61f04d387f16be78b7e26c58555c3a9f9429b17247",
+      "havuz_idx_sha256": "7a610932e0205a182eae7a089eab6d3d8cbb42279ef3dd08e695d90dd2badab5",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 10.29
+    },
+    "typiclust_emotion_s8": {
+      "onek_sha256": "e52478fa64feecf6f34a840de8db60def24e8949bcf487c7f92850ecdc43f1a6",
+      "onek_token": 875,
+      "etiket_dizisi_sha256": "af0bac63bd0b80a53f872727404f6838439a0e07f4379322bfadf9650d9b3453",
+      "havuz_idx_sha256": "63d0fa9641eff319d6291a670b159ac5e60e68fbba9ff4fb920674ac8c05f164",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 9.33
+    },
+    "typiclust_emotion_s9": {
+      "onek_sha256": "6c41da262e367e65ac2e8fdac1551ea545d7217751d0d2a8c1db3df4fc5af8a7",
+      "onek_token": 940,
+      "etiket_dizisi_sha256": "925e4c0dab6fb8c646cbb970cc6a33c867fa5a58a88fbed4854287219593b20b",
+      "havuz_idx_sha256": "e09295cdcb85653b75aa8741d1ae4d27ed0e801e152e0e05df8b61d065c66ac6",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 10.73
+    },
+    "kcenter_emotion_s0": {
+      "onek_sha256": "ffc514b60bfc6da21ab2e73989c725100f4c037eb90c8bef7f035bf78bfbe3f7",
+      "onek_token": 1595,
+      "etiket_dizisi_sha256": "12ca36be2ade6c1763e44352a57feb13726db58974bde2c833f3c583fca0991e",
+      "havuz_idx_sha256": "79633f158aad1fb57f027b6de6479cd6577e0699b293eaac10815542a6998acd",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 23.54
+    },
+    "kcenter_emotion_s1": {
+      "onek_sha256": "8e87f646023498f7dfb7765e0bf5ef45471c4ce4e3cba79fdde875e31c400e3b",
+      "onek_token": 1510,
+      "etiket_dizisi_sha256": "84eec306143a168691232dbe1f92b024ca72dd979aa62d0ff1f1949b714cbe63",
+      "havuz_idx_sha256": "8d4e9deb3f94bc78e5176f4ba10d3a2692b5d42ab8641071725680591f6c7ac4",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 21.69
+    },
+    "kcenter_emotion_s2": {
+      "onek_sha256": "b9e59f10662bc755570a0cbcb54195ec91b406da2bd77ffa3b38ec4e75436716",
+      "onek_token": 1504,
+      "etiket_dizisi_sha256": "6347b0c2643eaba4642d41302604a12de352d3468a08b32bcf9f2accb2e4f9c7",
+      "havuz_idx_sha256": "e97bc48f0529bc81eed51df8435d406df3cbbb3b62c8891ce544f8105a7318f2",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 21.75
+    },
+    "kcenter_emotion_s3": {
+      "onek_sha256": "70ccb5fb85b81c5deb02bbb09789b735efaf993b1b495698f70412929b42555f",
+      "onek_token": 1558,
+      "etiket_dizisi_sha256": "573ce44c4ab1717e3bebfcde4ef900fba12ed9cf11809dbfdfa427c539ed2155",
+      "havuz_idx_sha256": "b51eed2caa9533bb9d0cdff30eb0ed5f62037f1088039c8547db3149f93f96d0",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 23.08
+    },
+    "kcenter_emotion_s4": {
+      "onek_sha256": "05aca90a4bb12f6633f2284b2bfb73c92dad9bd4cd9dc739b77bed4a74aead45",
+      "onek_token": 1532,
+      "etiket_dizisi_sha256": "5cf4f5a137bdd68029f9109ca01ff3e790b7b30dd5cfd1625062f6dfbc23dae9",
+      "havuz_idx_sha256": "b05f07d4911c8ca9bdc26ca9cf598293e94b52f431da3a509f8c2e2f20ae1bf7",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 22.06
+    },
+    "kcenter_emotion_s5": {
+      "onek_sha256": "5ee6d4a16364da1c8d3cdf96822a80221822f58814d456228f00c0b6ad6d5e0d",
+      "onek_token": 1671,
+      "etiket_dizisi_sha256": "8d38e005c12350628daeffed7e61753ab3474a7fbd9b441ef6a4205f2e75a554",
+      "havuz_idx_sha256": "fddd3c41aaf080a8029d5c41ebac34c6b99c36f0e192631fa230d33c5026be50",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 25.06
+    },
+    "kcenter_emotion_s6": {
+      "onek_sha256": "534a06032460b2cd5e5717932bb605c3aecfff17370681e5caeb1d42134c1924",
+      "onek_token": 1568,
+      "etiket_dizisi_sha256": "e6f7b258ef28e5fe21ac008b7d5345cd06a41adde63cb607b033098e1b65f63d",
+      "havuz_idx_sha256": "905ff904fdb8d61f5a2c7d22155cc608757422e8e8d215f1d3c10d02efc66bd7",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 22.96
+    },
+    "kcenter_emotion_s7": {
+      "onek_sha256": "3f0a0978f9837c8f2d4646d7dacb917448a7501ba0d7f0dfee3cd92fa3a201d4",
+      "onek_token": 1574,
+      "etiket_dizisi_sha256": "aa0d23d3a7ee76762bc0bc61f04d387f16be78b7e26c58555c3a9f9429b17247",
+      "havuz_idx_sha256": "fa9a67310683ee00ed796a9e34c7e484874e6a44b21925be24f7fbb7e4b735a8",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 23.15
+    },
+    "kcenter_emotion_s8": {
+      "onek_sha256": "232d116e091e1fa4f839a15bfc7cdcf92c851de1ca73a27008d77de0e504d767",
+      "onek_token": 1591,
+      "etiket_dizisi_sha256": "af0bac63bd0b80a53f872727404f6838439a0e07f4379322bfadf9650d9b3453",
+      "havuz_idx_sha256": "a1dba29f0a59abcfd5af277a58690575691e44c08715c80200dbbac25ef78989",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 23.23
+    },
+    "kcenter_emotion_s9": {
+      "onek_sha256": "a617ed59fe7c69db1e2e068123bc48e8a5588efe32a878ba48c89e97da4ec942",
+      "onek_token": 1576,
+      "etiket_dizisi_sha256": "925e4c0dab6fb8c646cbb970cc6a33c867fa5a58a88fbed4854287219593b20b",
+      "havuz_idx_sha256": "2efaf8bac9e23eadba7ba3072a406ab370ff83bf1a0649f93e622f75dfc4865b",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 23.31
+    },
+    "sifir_ttc4900": {
+      "onek_sha256": "249a83a1743744ae7e0a7bfdc5c6a838012e29e4263def249562bec922bbc360",
+      "onek_token": 86,
+      "etiket_dizisi_sha256": null,
+      "havuz_idx_sha256": null,
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": null
+    },
+    "baseline_ttc4900_s0": {
+      "onek_sha256": "38198d5074e4bf1fa2b04d5d313801d0f9c18d37ce4107bed2605ca5765f7eaf",
+      "onek_token": 7776,
+      "etiket_dizisi_sha256": "6929640af6ab5231bb882cb79a1f80e0ce2a44a2fed8a145e84aa4b997beef93",
+      "havuz_idx_sha256": "b3e04490ac48f25ecc77e7e4f3871e8ffc12c18acb38338b1afe3b9e39b348aa",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 52.27
+    },
+    "baseline_ttc4900_s1": {
+      "onek_sha256": "c7d17edd0a4206e952b31d17627c125334c72d4ee6054429b9784f9860d9fb52",
+      "onek_token": 7749,
+      "etiket_dizisi_sha256": "7814a3ee050c7bc22494ed41db370c2d212f031ffac77080a5b8efa681b08313",
+      "havuz_idx_sha256": "90a99f2e221b61ff59e3c2aaaecd8e2955d58cd6cd67e9054ec4af7c9e842852",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 53.57
+    },
+    "baseline_ttc4900_s2": {
+      "onek_sha256": "21b8b5cd3c203e8a20a3ae7db3f6a27e76c3653c91f5c7b5828d521cbbfd45eb",
+      "onek_token": 7734,
+      "etiket_dizisi_sha256": "9ef3925064b9881f583e4724573f33eea33a8a590c5225f66b2f1e9cb1425e4e",
+      "havuz_idx_sha256": "678ebb0ac4a1bb03657d2f667ac76e1e80e80bfa139b103a7e04de219b536b92",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 52.84
+    },
+    "baseline_ttc4900_s3": {
+      "onek_sha256": "4c69e62e815a9b4127166d7081164f9ced9a19ea368efe7b92cde41f4020cfb7",
+      "onek_token": 7670,
+      "etiket_dizisi_sha256": "06037347cb7d049286858735bc740c40790d8ba9d926b5838fd9fdab0e14ed81",
+      "havuz_idx_sha256": "8b1a361df407981376bbef2414539e932a1de104812a4d0071a394bd52435823",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 52.59
+    },
+    "baseline_ttc4900_s4": {
+      "onek_sha256": "287e4c418163880ff8fbe06f00fd5ec8d7f31a0dbd6e6065a4e39ca0d9a066b7",
+      "onek_token": 7670,
+      "etiket_dizisi_sha256": "b0a344d9417cbe35dc8327f00de02b5213849a6b88fab0f2a424bc9081e1a7c3",
+      "havuz_idx_sha256": "cf48abd179889abd4924d3dbc0fbb8ee7c47a0838ecae50ea6dd1ac7a19079c7",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 53.43
+    },
+    "baseline_ttc4900_s5": {
+      "onek_sha256": "318f623872808f8d44de963b0a464098250160d70c3eea4a4e9ee4c86b86c5ea",
+      "onek_token": 7774,
+      "etiket_dizisi_sha256": "78a658201e15aad23482463fb6ba7e04e99f4c82d5410037a66c82b5e2fa7dc0",
+      "havuz_idx_sha256": "5ef1fc3e24dcbc867e0d1a124cb169191528859ad03639b15d5e7976366a10d5",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 54.23
+    },
+    "baseline_ttc4900_s6": {
+      "onek_sha256": "78b5260a2535d7b55173351c0d51533c9bb9d7edb25cddde797e4a380d7489b1",
+      "onek_token": 7776,
+      "etiket_dizisi_sha256": "3d8efb974825f2499526ad68964aa9dc5aec9e1d1794604b58f414aa3d1f845a",
+      "havuz_idx_sha256": "134f5f9998c94c439301deb5e3e102e67f98add58b579d7f5a5aad3589f24090",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 52.75
+    },
+    "baseline_ttc4900_s7": {
+      "onek_sha256": "9d780410c2e7de89494f6a3a37558cd8f96b5d84539268a23ab600948612c5a7",
+      "onek_token": 7563,
+      "etiket_dizisi_sha256": "d5121456462409f7b39b1dffd5620a41c4d2213ddabd6f8ffb4fa9239b13b430",
+      "havuz_idx_sha256": "245d9c148a70cde1bd95f773d39b04a9bb0de7e3c178877289fd387b31ea1a65",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 50.84
+    },
+    "baseline_ttc4900_s8": {
+      "onek_sha256": "e3a6e1fc9eca9fc9551b74c81ef496cd93b8522534528901edc2aad4bd913146",
+      "onek_token": 7731,
+      "etiket_dizisi_sha256": "75163834d7d9fd327d5b5ec7e99dfd66d01b35eddc5cbcfe103a7da7193e8050",
+      "havuz_idx_sha256": "66b326e383a80a6403045799dd1ef52d62a5157d69425fd821257f54ee7bfcb6",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 52.3
+    },
+    "baseline_ttc4900_s9": {
+      "onek_sha256": "ab84a3d5a2c5125fb9315d08ddd78d7ae35d268bf7803ecd028df23400c2e77d",
+      "onek_token": 7711,
+      "etiket_dizisi_sha256": "0ff326fee6ee1f9fa3c5fdd5755f0cf113b5ed1c951a824fdf74a0d585272898",
+      "havuz_idx_sha256": "7252f308ae234c929bde7984ac23b3423a2db8ccbe441427d6dd209d2c450e69",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 53.11
+    },
+    "kmeans_ttc4900_s0": {
+      "onek_sha256": "c3e487249ff4613cb85a510708d994680a6ba1589072f759c7a7f7ee71a97a7a",
+      "onek_token": 7733,
+      "etiket_dizisi_sha256": "6929640af6ab5231bb882cb79a1f80e0ce2a44a2fed8a145e84aa4b997beef93",
+      "havuz_idx_sha256": "9583bd112e5addd7f9abd0f319e530b7718f53961bbf589582886e192165fe6a",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 52.36
+    },
+    "kmeans_ttc4900_s1": {
+      "onek_sha256": "a046d3acc1f8fe15db9472ab8437dcadabe0c0f2fc5cada930f2788437c76bfc",
+      "onek_token": 7688,
+      "etiket_dizisi_sha256": "7814a3ee050c7bc22494ed41db370c2d212f031ffac77080a5b8efa681b08313",
+      "havuz_idx_sha256": "0fd63200904ad67f36bb082912f045d3299b6280695ffcd95867fbd494f34b0f",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 52.48
+    },
+    "kmeans_ttc4900_s2": {
+      "onek_sha256": "55477072f3944c2ac1a17225e707d03b4c8b9ed8f30202fe63f94bc8196be788",
+      "onek_token": 7776,
+      "etiket_dizisi_sha256": "9ef3925064b9881f583e4724573f33eea33a8a590c5225f66b2f1e9cb1425e4e",
+      "havuz_idx_sha256": "88dd5f28be9c3b200d2471ea9cc235d53eb929323d4e4646f144b2f79184d665",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 52.32
+    },
+    "kmeans_ttc4900_s3": {
+      "onek_sha256": "1c0815d7a33f76be377c3391d6db45a1463052dea2271c31e672a66cba9b50dd",
+      "onek_token": 7776,
+      "etiket_dizisi_sha256": "06037347cb7d049286858735bc740c40790d8ba9d926b5838fd9fdab0e14ed81",
+      "havuz_idx_sha256": "a75428083de78104e8f7ddb624817e14eceb651132b696bae3d18a1f65f9e5c4",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 53.88
+    },
+    "kmeans_ttc4900_s4": {
+      "onek_sha256": "af71ed269470fd1217834bfbe9ce5520ec073b5a118b64c61a1f4c7eb0f6c82b",
+      "onek_token": 7776,
+      "etiket_dizisi_sha256": "b0a344d9417cbe35dc8327f00de02b5213849a6b88fab0f2a424bc9081e1a7c3",
+      "havuz_idx_sha256": "6ffde33ac2f86de3aadb9ea5e32809261a92373b8c4cca118fa4f3271f159e26",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 53.21
+    },
+    "kmeans_ttc4900_s5": {
+      "onek_sha256": "e19c59585a5c3f4910c4253787ebeb480beafdf7283893816770b38b8efd46ca",
+      "onek_token": 7775,
+      "etiket_dizisi_sha256": "78a658201e15aad23482463fb6ba7e04e99f4c82d5410037a66c82b5e2fa7dc0",
+      "havuz_idx_sha256": "5344354afe8c03da7df85974257ef02ee5b8a2dd749217f5a6055051e9f6fe20",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 52.89
+    },
+    "kmeans_ttc4900_s6": {
+      "onek_sha256": "f4a997353c006525cb8f251132db72b9023968c7d239a27102b2e1902d9b4be5",
+      "onek_token": 7776,
+      "etiket_dizisi_sha256": "3d8efb974825f2499526ad68964aa9dc5aec9e1d1794604b58f414aa3d1f845a",
+      "havuz_idx_sha256": "b4504010e3f7df8d43b8fd1816f220589a9882d26e083a6fa24866d3439aa8e7",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 52.52
+    },
+    "kmeans_ttc4900_s7": {
+      "onek_sha256": "c78c50bf26eb0b0acc240ddaf3164239cc890bff01a7540947665a110a759f6d",
+      "onek_token": 7774,
+      "etiket_dizisi_sha256": "d5121456462409f7b39b1dffd5620a41c4d2213ddabd6f8ffb4fa9239b13b430",
+      "havuz_idx_sha256": "2fe2ef43c570edf1d56fa0166a72d95ea4dc6f85681ce3e61f98440ba7f7f6f0",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 52.55
+    },
+    "kmeans_ttc4900_s8": {
+      "onek_sha256": "f29dc4e1b2f7b7d24bd6baff748032823020e2d5937f3aa97848ee071b87a810",
+      "onek_token": 7775,
+      "etiket_dizisi_sha256": "75163834d7d9fd327d5b5ec7e99dfd66d01b35eddc5cbcfe103a7da7193e8050",
+      "havuz_idx_sha256": "afb8b3f43759ce60fbbeb3e4134202afcfb6b1fd5c2f17198eb9475ad4536f38",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 52.62
+    },
+    "kmeans_ttc4900_s9": {
+      "onek_sha256": "e9d839b59e5a36c4af19e631e0dc775e4bfd218b6ba31cb2b86f652987e89531",
+      "onek_token": 7775,
+      "etiket_dizisi_sha256": "0ff326fee6ee1f9fa3c5fdd5755f0cf113b5ed1c951a824fdf74a0d585272898",
+      "havuz_idx_sha256": "7ee6e5737ca0229e0269a43a7c522effdc230b56c9f270ab948913c38b7d1edb",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 52.43
+    },
+    "typiclust_ttc4900_s0": {
+      "onek_sha256": "637051079ffebe38a7d13ad10b25bfeccef66f11efb80ddebd25d6e2c4a68861",
+      "onek_token": 7733,
+      "etiket_dizisi_sha256": "6929640af6ab5231bb882cb79a1f80e0ce2a44a2fed8a145e84aa4b997beef93",
+      "havuz_idx_sha256": "38e78b6041b459add04141c220fa453795eb0f2a5cb9487787398f6245c6a6c8",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 52.12
+    },
+    "typiclust_ttc4900_s1": {
+      "onek_sha256": "d77ff4a705600812f661d3570802530f90856732a50e30d87f8a793cd82cf767",
+      "onek_token": 7732,
+      "etiket_dizisi_sha256": "7814a3ee050c7bc22494ed41db370c2d212f031ffac77080a5b8efa681b08313",
+      "havuz_idx_sha256": "8bceee591e643770c32c7228cbec20a8ea296b97376b9dd6497bf824cdd49f16",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 52.16
+    },
+    "typiclust_ttc4900_s2": {
+      "onek_sha256": "4d52cabb7f42ffdd375ee2cc2f05cee06590e5b8d5f8b66997f238f23639a92d",
+      "onek_token": 7776,
+      "etiket_dizisi_sha256": "9ef3925064b9881f583e4724573f33eea33a8a590c5225f66b2f1e9cb1425e4e",
+      "havuz_idx_sha256": "63154e181d5e95e8ab86f667b2b2c279b86e363a7dc5d3406a577875f2cc29be",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 53.66
+    },
+    "typiclust_ttc4900_s3": {
+      "onek_sha256": "6d9cfebe64466b2da41b38868b5eaf2ad7b145fc923d18c88447b65e7edcf3a3",
+      "onek_token": 7776,
+      "etiket_dizisi_sha256": "06037347cb7d049286858735bc740c40790d8ba9d926b5838fd9fdab0e14ed81",
+      "havuz_idx_sha256": "20b81c036859e82c7b9c62aa1e3b0974215fcc06e3c38ff590f1707b9853d7bb",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 53.39
+    },
+    "typiclust_ttc4900_s4": {
+      "onek_sha256": "ff643ad7e5d2731193ee84e1373c91109ee43d4752ff75cea4c9686d229edd2f",
+      "onek_token": 7776,
+      "etiket_dizisi_sha256": "b0a344d9417cbe35dc8327f00de02b5213849a6b88fab0f2a424bc9081e1a7c3",
+      "havuz_idx_sha256": "8c09f70d262baa7bcab9a07a15dffbbb461cb95bf26557748781d793c6f245ed",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 53.21
+    },
+    "typiclust_ttc4900_s5": {
+      "onek_sha256": "3df54f1c2c3cb108ad39cf2a6682fab9693aad156098d3dc11293cfdce91ee74",
+      "onek_token": 7774,
+      "etiket_dizisi_sha256": "78a658201e15aad23482463fb6ba7e04e99f4c82d5410037a66c82b5e2fa7dc0",
+      "havuz_idx_sha256": "896bce991f07d9a71a8536c9d831f2e7727231d5e4934bfe1477b3e785e145a0",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 52.39
+    },
+    "typiclust_ttc4900_s6": {
+      "onek_sha256": "e14d782e78a5ba914f3b8da9f244d2358264a6e27388e95a9ba18309bc090c77",
+      "onek_token": 7742,
+      "etiket_dizisi_sha256": "3d8efb974825f2499526ad68964aa9dc5aec9e1d1794604b58f414aa3d1f845a",
+      "havuz_idx_sha256": "8c7b65a37fdbefd6415d6887bcb35644ac7446365f490be9a9ee55124a587c21",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 52.64
+    },
+    "typiclust_ttc4900_s7": {
+      "onek_sha256": "bb1e5e954971c0a681699fa2ae3e69d73f646305676e605ee2bf75ed68b61767",
+      "onek_token": 7774,
+      "etiket_dizisi_sha256": "d5121456462409f7b39b1dffd5620a41c4d2213ddabd6f8ffb4fa9239b13b430",
+      "havuz_idx_sha256": "e7b8fbc78837c9f0b3846f8752a622f1e89e8bb0012375539918fedd1f3b2493",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 52.32
+    },
+    "typiclust_ttc4900_s8": {
+      "onek_sha256": "d2835cb15ffef01c9d4632a28e409053b97036a08f54b3b9e8b19a31b6320c22",
+      "onek_token": 7774,
+      "etiket_dizisi_sha256": "75163834d7d9fd327d5b5ec7e99dfd66d01b35eddc5cbcfe103a7da7193e8050",
+      "havuz_idx_sha256": "760facdd9b4f92aa6cc2def6294a0986ab3120182a6c1dd219b347a34e2efe49",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 52.21
+    },
+    "typiclust_ttc4900_s9": {
+      "onek_sha256": "afec8fe082cd7bc7556d6961f9b9629a134574292f4b6d9f708211694f2df9b9",
+      "onek_token": 7776,
+      "etiket_dizisi_sha256": "0ff326fee6ee1f9fa3c5fdd5755f0cf113b5ed1c951a824fdf74a0d585272898",
+      "havuz_idx_sha256": "a7955b8330841e97b987bbfe468022275fa2b61137df7a49a5471cebbff07130",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 53.18
+    },
+    "kcenter_ttc4900_s0": {
+      "onek_sha256": "f5401b9c1bbded143ba233a737f74b7947e52bd0cd9fef1c14b63140fe0cac92",
+      "onek_token": 7669,
+      "etiket_dizisi_sha256": "6929640af6ab5231bb882cb79a1f80e0ce2a44a2fed8a145e84aa4b997beef93",
+      "havuz_idx_sha256": "e28621240f6fcdd40cca9a95461298522e5b948409f5bf379ba17cbfddcb6495",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 54.45
+    },
+    "kcenter_ttc4900_s1": {
+      "onek_sha256": "d4d2e9c1a7f7a715f887b8bf44b7f9c84e0b20ec616a4a962cce5c1b98bb2904",
+      "onek_token": 7666,
+      "etiket_dizisi_sha256": "7814a3ee050c7bc22494ed41db370c2d212f031ffac77080a5b8efa681b08313",
+      "havuz_idx_sha256": "71cf6effa6ea377a209f186063fd0aa9e5f4d98f780548e8c6a606b219fd94b4",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 54.2
+    },
+    "kcenter_ttc4900_s2": {
+      "onek_sha256": "6a8c84e003cccfb235072284bf0f4d7e150184da05507a86404ff10cdde6d450",
+      "onek_token": 7776,
+      "etiket_dizisi_sha256": "9ef3925064b9881f583e4724573f33eea33a8a590c5225f66b2f1e9cb1425e4e",
+      "havuz_idx_sha256": "c0983c4cab7ec8c4da590e81dd05ef3d70569e39ddcb28791bbbd9df8764ad9c",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 54.98
+    },
+    "kcenter_ttc4900_s3": {
+      "onek_sha256": "e5c546994385cc70c4847aca78de5850dc4283ca2b5c5fe67c4c103a76214daa",
+      "onek_token": 7734,
+      "etiket_dizisi_sha256": "06037347cb7d049286858735bc740c40790d8ba9d926b5838fd9fdab0e14ed81",
+      "havuz_idx_sha256": "bb27a9372bedd63e0cd26654a1a496b0a9f458c00338e475227188770b7b203f",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 54.75
+    },
+    "kcenter_ttc4900_s4": {
+      "onek_sha256": "f9efa6aee1e298f3fd76b2e864bc798f870e0154676de8ef7c3fd3ff4b038484",
+      "onek_token": 7689,
+      "etiket_dizisi_sha256": "b0a344d9417cbe35dc8327f00de02b5213849a6b88fab0f2a424bc9081e1a7c3",
+      "havuz_idx_sha256": "84208b04c04a836a911c869175f50a053dc51efc5077e8abbbe177a468792faa",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 54.46
+    },
+    "kcenter_ttc4900_s5": {
+      "onek_sha256": "618d1830306ca07d428da1d7ba600ae79250167056d4b31fc4e98b7eb8ae1f8d",
+      "onek_token": 7753,
+      "etiket_dizisi_sha256": "78a658201e15aad23482463fb6ba7e04e99f4c82d5410037a66c82b5e2fa7dc0",
+      "havuz_idx_sha256": "1c03569533ab4489430997d8ec8ca6c5e5978b96edc40ea8529b6514d6e15aec",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 56.18
+    },
+    "kcenter_ttc4900_s6": {
+      "onek_sha256": "d46100c7c1bf8fdd281e67235b55e0cae9f789405ff56cb2a668e2540964e196",
+      "onek_token": 7601,
+      "etiket_dizisi_sha256": "3d8efb974825f2499526ad68964aa9dc5aec9e1d1794604b58f414aa3d1f845a",
+      "havuz_idx_sha256": "ba4680cba8f506d348d5cd43c17046f23cc5128f5d7d32a4861565a56b96e6fb",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 53.55
+    },
+    "kcenter_ttc4900_s7": {
+      "onek_sha256": "c2b8913e30956955cb5e0706aac644cef8a15d692bf4d29cdbcb98a302382252",
+      "onek_token": 7563,
+      "etiket_dizisi_sha256": "d5121456462409f7b39b1dffd5620a41c4d2213ddabd6f8ffb4fa9239b13b430",
+      "havuz_idx_sha256": "3c2e3178b5f7fa59a3c61722d5f0de272749cc7f511752480e9244f5a5d23ead",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 53.04
+    },
+    "kcenter_ttc4900_s8": {
+      "onek_sha256": "4fe9f6bf14e012cecee351bc6a13fcc2823fa796c5671148282332e0279ca2f7",
+      "onek_token": 7746,
+      "etiket_dizisi_sha256": "75163834d7d9fd327d5b5ec7e99dfd66d01b35eddc5cbcfe103a7da7193e8050",
+      "havuz_idx_sha256": "f885c2fbf11434405080a915387b3d6f63bd332f8031880907a0e565d09b7ed9",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 54.5
+    },
+    "kcenter_ttc4900_s9": {
+      "onek_sha256": "65c82f0b557c409fd6414df7a77ac0f76b762a8bda6670f2a4b7d128ba98caf7",
+      "onek_token": 7669,
+      "etiket_dizisi_sha256": "0ff326fee6ee1f9fa3c5fdd5755f0cf113b5ed1c951a824fdf74a0d585272898",
+      "havuz_idx_sha256": "d4a2edd2a08985f1362ba5a2bc9b427abd5c55ff9e046a8a889c00d0bd3ad6cd",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 53.95
+    },
+    "sifir_dbpedia14": {
+      "onek_sha256": "b38c66d6a6b1c471594ea9ce4d2a6e5bc69989815dd539c4dbfafb3e9be67621",
+      "onek_token": 101,
+      "etiket_dizisi_sha256": null,
+      "havuz_idx_sha256": null,
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": null
+    },
+    "baseline_dbpedia14_s0": {
+      "onek_sha256": "82be218545b45f6d483fca621f89c94b3ea84bcb04fde8712cefd19db9a374b8",
+      "onek_token": 9380,
+      "etiket_dizisi_sha256": "0456ee1bfbfa562a656da99fb69ee1ca09bdb15ccf17278f62b6d6b7a4d9faa6",
+      "havuz_idx_sha256": "818e7dc5f16edaec13e402035a70bce407f7da56695155d86b12d9f37b41db54",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 50.21
+    },
+    "baseline_dbpedia14_s1": {
+      "onek_sha256": "be2ab88e830cecaf7a11eb7c8993681cccf7abbceefbab7ffae68a230d2d4bc5",
+      "onek_token": 9390,
+      "etiket_dizisi_sha256": "4d6245c93a02b3a639b64d5d91789cc917b9c1ccb412a0fff9499e3bdb53732f",
+      "havuz_idx_sha256": "7ba270a3e201ed6162bbf5eab18b2033f44de4a5c64d1315068cb6d5b0ceb195",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 50.63
+    },
+    "baseline_dbpedia14_s2": {
+      "onek_sha256": "2812b8f6fdc3d5c11b4e9589dd9dc383ab4ae4ae0b3d69e7551270a376372254",
+      "onek_token": 8900,
+      "etiket_dizisi_sha256": "aeae9fb1c47623fc048cbfd037b7dda7e46617b397e36919a96e2e7e2c133262",
+      "havuz_idx_sha256": "92ad094003eab26679d37ea651112fc5e52e98ec740ccdfe533cd448b489c90f",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 47.21
+    },
+    "baseline_dbpedia14_s3": {
+      "onek_sha256": "071c91403891a410662991df19f0cb983225b59369cc2c2096b5f23c938ea6cc",
+      "onek_token": 8972,
+      "etiket_dizisi_sha256": "a80bb1e621a0fc9aad0d8e383cec80f3a074feec814c41a8e19f3cfd98486f5b",
+      "havuz_idx_sha256": "0218b104b9090e6c25a3614d26af2dfc787464d765b972edfe4284a094e48580",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 47.02
+    },
+    "baseline_dbpedia14_s4": {
+      "onek_sha256": "f5e0b3f94f6338571b14cf7f488c66caf8f8eda6fff0d0db1b7d61fa6a557710",
+      "onek_token": 9070,
+      "etiket_dizisi_sha256": "721c3544b97bd59c568557280097f250a8b781a73ddd7b1b8b9289787cd46162",
+      "havuz_idx_sha256": "e76c98532e0d84f90e0aaea53b5537e4c430a8caf941f3e67a1158d29a2032b6",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 47.71
+    },
+    "baseline_dbpedia14_s5": {
+      "onek_sha256": "c34ec6366b93f16525554adedd4ef80dd25604da3b6e408f59bf0add77beb108",
+      "onek_token": 9442,
+      "etiket_dizisi_sha256": "38057308a36b86b6bd1ab6b7ee783b0577fcb317fe592131224f76f2a7d4344a",
+      "havuz_idx_sha256": "0500ded46ab095531fa75413f9d5862058e130e8cab189fc9bd17243477c4184",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 51.17
+    },
+    "baseline_dbpedia14_s6": {
+      "onek_sha256": "779f39a70a423971a1448e2dc32b9dbaa5660c97a4a86d98357d7fa4e59c573e",
+      "onek_token": 8771,
+      "etiket_dizisi_sha256": "c986be51c5eb5f00f98af0eccef52b50c0e4bbf1bcddd33a1826ce0be358477a",
+      "havuz_idx_sha256": "65c885a47c3f80f1a7d2a2319da64e71e4fecdf270b38322fddf894cc8663f87",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 46.2
+    },
+    "baseline_dbpedia14_s7": {
+      "onek_sha256": "e26cc1dae6de820b1e4364a4afe4b3e111ea2de1ff5f528b7ebdead8a05aa3c9",
+      "onek_token": 9136,
+      "etiket_dizisi_sha256": "c53fa704c2df4d3f5251ae864dba362004201bb77e3db36309048132e9472719",
+      "havuz_idx_sha256": "59786b68e3391a063a43c18a7a3b4cdcf6fecf58101ce9432376e5c144a54f43",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 49.62
+    },
+    "baseline_dbpedia14_s8": {
+      "onek_sha256": "1fb8fb7fd4baf558de7ace9b29e2c16f6bbf61896e5f0cf1fa3f06d373115601",
+      "onek_token": 8930,
+      "etiket_dizisi_sha256": "faf1595d72426f58a4066a6fdfdf5e85548c273112f02ef163eed051a14ac7f9",
+      "havuz_idx_sha256": "6e14935d961ccaa22ffc9962a93ae6cc1038e91f7b07e26c1e3677394a10144a",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 47.23
+    },
+    "baseline_dbpedia14_s9": {
+      "onek_sha256": "ea636c23cce8cac984b94b6e68a45e266e505b0e08e6c035115e88218340afb4",
+      "onek_token": 9173,
+      "etiket_dizisi_sha256": "71f99e6c5abbd5d6f2b85768df2bde2bc628b5defd69c1f49fcb4b1f09262d78",
+      "havuz_idx_sha256": "4cdc11a3ecb8f6827971a64addd4626abd8a9b36f636889bdbf408e170246ef9",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 48.73
+    },
+    "kmeans_dbpedia14_s0": {
+      "onek_sha256": "9c43ec8d88c764756a1f67b2cf18407ccbfa55deaa9353fa33d4d464450e21b1",
+      "onek_token": 11770,
+      "etiket_dizisi_sha256": "0456ee1bfbfa562a656da99fb69ee1ca09bdb15ccf17278f62b6d6b7a4d9faa6",
+      "havuz_idx_sha256": "da84334d522e60c42a493cd5e1b53759792a28cf57b3032f3d77f20801566bf1",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 63.76
+    },
+    "kmeans_dbpedia14_s1": {
+      "onek_sha256": "73a1ef4efe4f7ca8f004c5ae474ef141d8ccaac87eb368031a995511e94b409a",
+      "onek_token": 10894,
+      "etiket_dizisi_sha256": "4d6245c93a02b3a639b64d5d91789cc917b9c1ccb412a0fff9499e3bdb53732f",
+      "havuz_idx_sha256": "ed9d8a4b2dbfd7b17e80919431f615e3c0662ae0b5ce922bd26bbe811f10faed",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 58.46
+    },
+    "kmeans_dbpedia14_s2": {
+      "onek_sha256": "7910ae9ada53e90a2958a1b0903d0d3e208e319f4d94b52b80084234a3677b4c",
+      "onek_token": 11128,
+      "etiket_dizisi_sha256": "aeae9fb1c47623fc048cbfd037b7dda7e46617b397e36919a96e2e7e2c133262",
+      "havuz_idx_sha256": "aa1912f5506296a68e57a825a2fbd76ab2ee3be7605c37e7f40e799bcb35b4ce",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 60.1
+    },
+    "kmeans_dbpedia14_s3": {
+      "onek_sha256": "0601af4a35591df36a6dea3f4171015ca0a8fbfa2a9a614b73bf94d76052d1e2",
+      "onek_token": 11079,
+      "etiket_dizisi_sha256": "a80bb1e621a0fc9aad0d8e383cec80f3a074feec814c41a8e19f3cfd98486f5b",
+      "havuz_idx_sha256": "b01df2f4b43c26f38300a3499521dafe5d5bdc63f26f83110fc46564cd79498e",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 60.06
+    },
+    "kmeans_dbpedia14_s4": {
+      "onek_sha256": "44175cf1d31bbefb9613c89c37567b260e2a15378705b33fd67051d03cb5fed7",
+      "onek_token": 11409,
+      "etiket_dizisi_sha256": "721c3544b97bd59c568557280097f250a8b781a73ddd7b1b8b9289787cd46162",
+      "havuz_idx_sha256": "b5c5b7223c57751ffbf58ea419348429afce6baceee36c58b114fd5210f61190",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 60.54
+    },
+    "kmeans_dbpedia14_s5": {
+      "onek_sha256": "89c790e879bd19c4e18a4d791114c17e32b50e5531827740bef27f2eacc05c5e",
+      "onek_token": 11853,
+      "etiket_dizisi_sha256": "38057308a36b86b6bd1ab6b7ee783b0577fcb317fe592131224f76f2a7d4344a",
+      "havuz_idx_sha256": "b7fa872755b4be6cfc74bc2ab489e778373cf72a5b56d382cac01f0939d95d35",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 64.31
+    },
+    "kmeans_dbpedia14_s6": {
+      "onek_sha256": "0659e50d28231654ad10165f418c57b2b203e37e4f2051b2a01035489b97ce37",
+      "onek_token": 11172,
+      "etiket_dizisi_sha256": "c986be51c5eb5f00f98af0eccef52b50c0e4bbf1bcddd33a1826ce0be358477a",
+      "havuz_idx_sha256": "d05261cc45b39da3c75341dcab5b42d4e662830efe58feb0578153aa78748e8f",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 59.99
+    },
+    "kmeans_dbpedia14_s7": {
+      "onek_sha256": "848001e041fe9a1bc34668b6f2b9e7061fc56b5fa7251a86e445876075c66616",
+      "onek_token": 11060,
+      "etiket_dizisi_sha256": "c53fa704c2df4d3f5251ae864dba362004201bb77e3db36309048132e9472719",
+      "havuz_idx_sha256": "750fe2aecff1ec79bd0bbb19f18e6e91f27628eaa7f7aa643705f13ef84461c2",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 58.88
+    },
+    "kmeans_dbpedia14_s8": {
+      "onek_sha256": "440b59ca4a3ae48ab1abfc6b2a253943b82f74e52b5415d4a0ed120759bc8ef6",
+      "onek_token": 10956,
+      "etiket_dizisi_sha256": "faf1595d72426f58a4066a6fdfdf5e85548c273112f02ef163eed051a14ac7f9",
+      "havuz_idx_sha256": "d7aa927b194c7ca26c8a2e204e0c4eeac92351922a088f158552e887a1eb4251",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 59.05
+    },
+    "kmeans_dbpedia14_s9": {
+      "onek_sha256": "4a5d1f47be7ac43a13086c33c2e3af194a20e896072bccbfdf36ea96f6627a66",
+      "onek_token": 11071,
+      "etiket_dizisi_sha256": "71f99e6c5abbd5d6f2b85768df2bde2bc628b5defd69c1f49fcb4b1f09262d78",
+      "havuz_idx_sha256": "bbdfbe2649a8bbe78d7176af5fdc2748e15c29e456c20b6e553697c8667f10d6",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 59.51
+    },
+    "typiclust_dbpedia14_s0": {
+      "onek_sha256": "3ea96fbbd392a72a473d4375039b878efb3dd250c44d84c698bd9deb65a209d1",
+      "onek_token": 11048,
+      "etiket_dizisi_sha256": "0456ee1bfbfa562a656da99fb69ee1ca09bdb15ccf17278f62b6d6b7a4d9faa6",
+      "havuz_idx_sha256": "6b1988dba58eea30598ad2683957329928e974d677c329df701080054e57c02e",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 59.65
+    },
+    "typiclust_dbpedia14_s1": {
+      "onek_sha256": "33a12d0928ff0b69b529dc6f4b9e4236ac11f6956c5cda71ab902c55380b925e",
+      "onek_token": 11008,
+      "etiket_dizisi_sha256": "4d6245c93a02b3a639b64d5d91789cc917b9c1ccb412a0fff9499e3bdb53732f",
+      "havuz_idx_sha256": "7571bbcd3b556fbc772fd8d023daacb9523d5dbb5b6836faa168bb924a51fc89",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 58.79
+    },
+    "typiclust_dbpedia14_s2": {
+      "onek_sha256": "4663525745932feb47ea1f8f7766dafee1ed3b6f2c67d0e3e7b4a1e99ab1493b",
+      "onek_token": 11275,
+      "etiket_dizisi_sha256": "aeae9fb1c47623fc048cbfd037b7dda7e46617b397e36919a96e2e7e2c133262",
+      "havuz_idx_sha256": "6b53facbd1f148a08b7394cdb7549d12adf65fb3de707f8a883c83a76cb3e8ac",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 60.12
+    },
+    "typiclust_dbpedia14_s3": {
+      "onek_sha256": "443a1f6c5bf3b41e75ea723b3174c6384051c6f3659db907fa65f7f375ae4046",
+      "onek_token": 10691,
+      "etiket_dizisi_sha256": "a80bb1e621a0fc9aad0d8e383cec80f3a074feec814c41a8e19f3cfd98486f5b",
+      "havuz_idx_sha256": "674d0f6ce8286c18148f3235a2f5e3a4725eebe886ed5067ec408319ec49ee2a",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 56.29
+    },
+    "typiclust_dbpedia14_s4": {
+      "onek_sha256": "47e2bf2f295ac1c01dc776d0b3f8e8567d54129dd689d9fe4fe4d5c7c10628f7",
+      "onek_token": 10872,
+      "etiket_dizisi_sha256": "721c3544b97bd59c568557280097f250a8b781a73ddd7b1b8b9289787cd46162",
+      "havuz_idx_sha256": "9e8f481be0dd8d555269b08ef69500dc34ed7a7256d1ed6e866db4baef665849",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 57.42
+    },
+    "typiclust_dbpedia14_s5": {
+      "onek_sha256": "380068ca6bf2d5cf8c9d9854960e4d832bdfd9cc90736797f4a6370f2c28a2cc",
+      "onek_token": 11224,
+      "etiket_dizisi_sha256": "38057308a36b86b6bd1ab6b7ee783b0577fcb317fe592131224f76f2a7d4344a",
+      "havuz_idx_sha256": "4585d320a1d40e97440a905c1e78edf65c484c38b1834d6342a014879b17e03c",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 60.63
+    },
+    "typiclust_dbpedia14_s6": {
+      "onek_sha256": "3b5659a4811ef5faa3cb247cef1695aa883d3872a21bf079525c4a1b642db3a9",
+      "onek_token": 10920,
+      "etiket_dizisi_sha256": "c986be51c5eb5f00f98af0eccef52b50c0e4bbf1bcddd33a1826ce0be358477a",
+      "havuz_idx_sha256": "030c7bb684deba5aa642773e55e390aeee83f4ec82ce2d00f591e0ddccc62edf",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 58.64
+    },
+    "typiclust_dbpedia14_s7": {
+      "onek_sha256": "96207e8878b461f6d587e47b01728d1ae5fba6ac2bd675ab2636e8cabde2c083",
+      "onek_token": 10936,
+      "etiket_dizisi_sha256": "c53fa704c2df4d3f5251ae864dba362004201bb77e3db36309048132e9472719",
+      "havuz_idx_sha256": "0198ef1800f5391c7e00d8293556313bab8b1f5424a370cbdaac0ded2c1db96d",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 57.44
+    },
+    "typiclust_dbpedia14_s8": {
+      "onek_sha256": "4dad302618c87a19ef8f7d8f9947ce934158907b6a2dfbbfcf4ca570272a74a5",
+      "onek_token": 10777,
+      "etiket_dizisi_sha256": "faf1595d72426f58a4066a6fdfdf5e85548c273112f02ef163eed051a14ac7f9",
+      "havuz_idx_sha256": "bd0536b6103cb759851522e1bee5e841a719ced0dd828f0b28c70067a6cc8196",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 58.13
+    },
+    "typiclust_dbpedia14_s9": {
+      "onek_sha256": "7ebe49a3807cfc311808d63d04650bcd41cfea56b292bc377baaf40f880c7a8b",
+      "onek_token": 10969,
+      "etiket_dizisi_sha256": "71f99e6c5abbd5d6f2b85768df2bde2bc628b5defd69c1f49fcb4b1f09262d78",
+      "havuz_idx_sha256": "c828e76cdec7fce4f812d478bfc4fd1c84f091e7fc7b2f7b34c00ae6ffc9c78d",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 59.11
+    },
+    "kcenter_dbpedia14_s0": {
+      "onek_sha256": "c32aeb144fdb3c527b3bbd3812497feab566dc3ed8d7772171b3f89c3e5bea10",
+      "onek_token": 7483,
+      "etiket_dizisi_sha256": "0456ee1bfbfa562a656da99fb69ee1ca09bdb15ccf17278f62b6d6b7a4d9faa6",
+      "havuz_idx_sha256": "97e419f53c009a2ca49d7b9bf7ecc7789de350da945b4d61dea528ea4835dfec",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 38.47
+    },
+    "kcenter_dbpedia14_s1": {
+      "onek_sha256": "6a63793c054fd88e9620618cd793d2ec09a6786dd997da7187fda2e9ce757178",
+      "onek_token": 7679,
+      "etiket_dizisi_sha256": "4d6245c93a02b3a639b64d5d91789cc917b9c1ccb412a0fff9499e3bdb53732f",
+      "havuz_idx_sha256": "85e6062e26b2265000d794d7c27da7574c9b0d1529645b817d3cc7efa7e69afc",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 39.8
+    },
+    "kcenter_dbpedia14_s2": {
+      "onek_sha256": "2a82a1f1cd3f4740374285db97173ecc0200cc267a1de0a90358fd79deb0eb06",
+      "onek_token": 7473,
+      "etiket_dizisi_sha256": "aeae9fb1c47623fc048cbfd037b7dda7e46617b397e36919a96e2e7e2c133262",
+      "havuz_idx_sha256": "369eb810a55728091816beadf195dc59e4f71c1a10d7d62b0c94bd2ed4550c78",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 37.59
+    },
+    "kcenter_dbpedia14_s3": {
+      "onek_sha256": "225ad98d6d6133a8b7d2e5c7a7cd6b5f628f3936bffb5dbf0d8ffb1bc495b7d9",
+      "onek_token": 7485,
+      "etiket_dizisi_sha256": "a80bb1e621a0fc9aad0d8e383cec80f3a074feec814c41a8e19f3cfd98486f5b",
+      "havuz_idx_sha256": "082ce1c9fa339084b7779a8bbaccc8a5d598d1f53020fd00b30a9b6e42b2c8c7",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 38.5
+    },
+    "kcenter_dbpedia14_s4": {
+      "onek_sha256": "3d977d9dc910491048b111b93e4ab2152c603f81faf8eff90242e8922e8baa5c",
+      "onek_token": 7265,
+      "etiket_dizisi_sha256": "721c3544b97bd59c568557280097f250a8b781a73ddd7b1b8b9289787cd46162",
+      "havuz_idx_sha256": "c9772884b60629b74f3de5196a401a07491488b82fac47484c84993627c38383",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 36.08
+    },
+    "kcenter_dbpedia14_s5": {
+      "onek_sha256": "2e416416da86b513f3dbb7be72b25259123aa91c64b6f7e355105406eee7f4b4",
+      "onek_token": 7642,
+      "etiket_dizisi_sha256": "38057308a36b86b6bd1ab6b7ee783b0577fcb317fe592131224f76f2a7d4344a",
+      "havuz_idx_sha256": "54beac959e52866cc907e12f0ed0fbc698ae7f21a40fb322ff9475037619a854",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 38.73
+    },
+    "kcenter_dbpedia14_s6": {
+      "onek_sha256": "c4dd51075b1ccbc86181f95f789a4232ffb9336e7bba4efc2f20c96e126d825f",
+      "onek_token": 7460,
+      "etiket_dizisi_sha256": "c986be51c5eb5f00f98af0eccef52b50c0e4bbf1bcddd33a1826ce0be358477a",
+      "havuz_idx_sha256": "62139fb876c96fc6c9eef5c38c7c4ca54e7f6ac9a1553297d6481053782f2cb4",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 38.42
+    },
+    "kcenter_dbpedia14_s7": {
+      "onek_sha256": "5accd079c2799a9ed30a1f453ec30ca0812aafc89a0d0ff747b9722c42f247e1",
+      "onek_token": 7316,
+      "etiket_dizisi_sha256": "c53fa704c2df4d3f5251ae864dba362004201bb77e3db36309048132e9472719",
+      "havuz_idx_sha256": "7957387976f3f7108a3f46faa830802bef19dc9334f1d64f8c28e44cfb54e65d",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 37.48
+    },
+    "kcenter_dbpedia14_s8": {
+      "onek_sha256": "012b9a524434ec12cd7dfa43c825faeba6229791f79c23b1b193f6428550962e",
+      "onek_token": 7819,
+      "etiket_dizisi_sha256": "faf1595d72426f58a4066a6fdfdf5e85548c273112f02ef163eed051a14ac7f9",
+      "havuz_idx_sha256": "28bd95bef63353e5d1704658b807c4774b4c71618bba7078b6e7acca7ceedd07",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 39.15
+    },
+    "kcenter_dbpedia14_s9": {
+      "onek_sha256": "2196ce8a93aa4c37af4b0c911f04dd508b656c439b227870218ff15f4b701ad9",
+      "onek_token": 7442,
+      "etiket_dizisi_sha256": "71f99e6c5abbd5d6f2b85768df2bde2bc628b5defd69c1f49fcb4b1f09262d78",
+      "havuz_idx_sha256": "7a8f4fbc30d2589a5f55f551a305aae47e459081a04c1529adfd68e49e888f4e",
+      "sablon_sha256": "1ba88a831e6f8672b0a8e45f11f70707e7ebc67c170792c071b99e7331f7da71",
+      "demo_kelime_ort": 37.88
+    }
+  },
+  "hatalar": []
+}

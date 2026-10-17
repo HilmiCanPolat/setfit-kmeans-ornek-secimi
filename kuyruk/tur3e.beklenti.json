@@ -1,0 +1,76 @@
+{
+  "_CR_VAL_TAVANI": {
+    "deger": 0.909,
+    "durum": "KULLANICI ONAYLADI 2026-10-04 (0.909)",
+    "kaynak": "tur2-plan.md + H03b kartı; AG 0.8290 + 5.1 = 0.880 (kullanıcı onaylı). Bu kuyrukta yalnız AG tavanı kullanılır."
+  },
+  "_tur1_2_3_dersleri": "(1) Ortalama tavanı (AG 0.880) YALNIZ aşama 3 n=10 ortalamaya; aşama 3 son aşama → kapı otomatik koşmaz, şef elle koşar; İHLAL kartın (1) İNCELE tetiğidir, kuyruğu durdurmaz. (2) Tek-koşum sınırları '_tek_kosum' alanında (beklenti_kontrol 'aralik'ı ortalamaya uygular): alt = beklenen zararı kapsayan K0 min − 5 puan, ust = AG'deki tüm geçerli koşumların maksimumu 0.876 (kmeans_agnews s14) + 3 puan = 0.906 (sızıntı yakalayıcı). (3) 'farkli_seedler_farkli' KONMADI (tur2b yanlış alarmı: n=338 val'de tesadüfi eşit doğruluk); seed bağlılığı havuz_idx ile koşumdan önce denetlendi (maks Jaccard 0.0), koşum sonrası tek-koşum kapısında (denetim_tur3_kosum.py emsali) havuz_idx ile tekrar. (4) Kapı yalnız config.kuyruk == tur3e koşumlarını okur; varyant adı temizrast10_agnews tur2b-v2 (s0–9) ile ortak, tahlilde seed 10–19 süzülür; kesilip -v2 açılırsa scripts/kapi_birlesik.py --yetim-disla.",
+  "_kartta_olup_betikte_olmayan": "Onay ölçütü (H07 (2')): m_AG(temiz10) − m_AG(temizrast10) ≥ +2.0 ⇔ min(temizrast10_agnews s10–19) ≤ 0.7920 → DOĞRULANDI (B); aksi ZAYIF (tahlil-tur3 §2). Eşli kıyas (temiz10 ve K0 aynı seed), r/m istatistikleri → deney-tahlilci. Seçim düzeyi denetim koşumdan ÖNCE GEÇTİ: varyantlar/_ortak/denetim/secim_denetimi_tur3e_agnews.json (betik varyantlar/_ortak/denetim_tur3e.py; ebeveyn marjı/işaretleri temiz10 s10–19 secim.json'dan, gömme modeli yüklenmedi, GPU yok; yöntem tur2b temizrast10_agnews s0–2 ile birebir): 8/sınıf 10/10, seçilen∩val=∩test=∅, n_degisen = temiz10 n_degisen = n_isaretli (sınıf başına eşit), değişen∩işaretli=∅, s12 işaretli 0 → küme temiz10/K0 ile aynı (determinizm beklenir).",
+  "_aciklama": "ÖN-KAYIT (K4b tur 3, kuyruk tur3e: H07 B yolu onay kolu temizrast10_agnews s10–19 = 10, yalnız aşama 3 — kod değişmedi, H05/tur2b-v2'de aşama 2/3 kapılarını geçti). H07 Sonuç (B-BEKLEMEDE AG) ve tahlil-tur3 §7 öneri 1'den SONRA, hiçbir tur3e koşumundan ÖNCE yazıldı (2026-10-04, deney-yürütücü). Ebeveyn alanı: temiz10_agnews aynı seed (tur3a; temizrast10'un tur 2 tanımı); ikinci kıyas K0 rastgele_taze_agnews aynı seed (tur1-v3). tur3c bitmeden başlatılmaz (GPU tek).",
+  "_tek_kosum": {
+    "temizrast10_agnews": {
+      "alt": 0.705,
+      "ust": 0.906
+    }
+  },
+  "metrik": "val_accuracy",
+  "yon": "max",
+  "asama": {
+    "3": {
+      "aciklama": "TAM — temizrast10_agnews s10–19 = 10. Ortalama üst sınırı AG val-kalibre tavan (kullanıcı onaylı).",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 10
+        },
+        {
+          "tur": "aralik",
+          "varyant": "temizrast10_agnews",
+          "alt": 0.705,
+          "ust": 0.88,
+          "kaynak": "alt: K0 rastgele_taze_agnews s10–19 min 0.755 − 5 puan (H07 Bütçe (iii); kontrol kolunun beklenen zararını kapsar); ust: AG val-kalibre tavan 0.880 (R20 0.8290 + 5.1, Tunstall 2022 T2; kullanıcı onaylı)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "max_vram_mb",
+          "alt": 100,
+          "ust": 4096
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "grad_ckpt",
+          "alt": 1,
+          "ust": 1
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "hizli",
+          "alt": 0,
+          "ust": 0
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "n_egitim",
+          "alt": 16,
+          "ust": 48
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 1,
+          "ust": 414.9,
+          "kaynak": "2 × AG temiz10/temizrast10 egitim_sure_sn maks 207.43 s (temiz10_agnews s18)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "secim_sure_sn",
+          "alt": 0,
+          "ust": 120
+        }
+      ]
+    }
+  }
+}

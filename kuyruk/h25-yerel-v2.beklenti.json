@@ -1,0 +1,343 @@
+{
+  "metrik": "val_accuracy",
+  "yon": "max",
+  "_aciklama": "ÖN-KAYIT H25 (Aile 6; kuyruk h25-yerel; S-D: havuzkm + havuztc × {emotion, ttc4900, ng20, dbpedia14}, s0–9 = 80 + duman 2). hipotezler/H25.md (2026-10-14) mtime'ından SONRA, hiçbir havuz düzeyi seçim koşumundan ÖNCE yazılır. YALNIZ VAL; test_kilitli.json / preds_test_kilitli.csv yazılır ama OKUNMAZ (açılış yok). Ebeveyn kollar (kmeans, baseline, typiclust s0–9) bu kuyrukta KOŞMAZ; U/V/Π ve 'baseline − 10 puan' alt sınırı tahlilde kartın kuralıyla.",
+  "_butce_secenegi": "S-D — KULLANICI KARARI 2026-10-14 07:46 (orkestrasyon_durumu.md; hiçbir H25 sonucu/önizlemesi görülmeden). k = 4 → Holm(8), toplu 40 değer; 6b k_T = 4.",
+  "_sd_uyarlamasi": "Ek A (S-A) birebir; kartın 'Uygulama notu' izniyle yalnız varyant listesi ve min_kosum değişti, sınırlar DEĞİŞMEDİ. Eklenen havuztc_ng20 satırları Ek A'nın ng20 sınırlarıyla aynıdır (kartın (b)/KIRMIZI eşikleri 'herhangi bir havuz kolu' için); _alan egitim_sure_sn üstü Ek A kuralıyla 2 × typiclust_ng20 2039.6 = 4079.2 (aşama 3 genel ikincil sınır 4076.8 değişmedi). _beklenti_merkez'e havuztc_ng20 eklenmedi (kartta merkez yok).",
+  "_dbpedia14_notu": "dbpedia14 satırları eklendi — ŞEF KARARI 2026-10-14 (H25 koşumlarından ÖNCE; kartın emotion/ttc/ng20 için kullandığı kural mekanik uygulandı). _tek_kosum = v2-k-yerel kmeans_dbpedia14 (v2-plan §3) 0.789/0.99; _alan egitim_sure üstü 2 × typiclust_dbpedia14 670.9 = 1341.8; n_egitim 14·8 = 112, govde_adim 2.5·N·C = 280. _beklenti_merkez'e eklenmedi (kartta merkez yok).",
+  "_donanim": "yerel GTX 1650",
+  "_beklenti_merkez": {
+    "havuzkm_emotion": [
+      0.523,
+      0.46,
+      0.6
+    ],
+    "havuzkm_ttc4900": [
+      0.562,
+      0.51,
+      0.62
+    ],
+    "havuzkm_ng20": [
+      0.619,
+      0.59,
+      0.65
+    ],
+    "havuztc_emotion": [
+      0.5,
+      0.43,
+      0.57
+    ],
+    "havuztc_ttc4900": [
+      0.565,
+      0.5,
+      0.62
+    ]
+  },
+  "_tek_kosum": {
+    "duman_havuzkm_emotion": {
+      "alt": 0.0,
+      "ust": 1.0
+    },
+    "duman_havuztc_emotion": {
+      "alt": 0.0,
+      "ust": 1.0
+    },
+    "havuzkm_emotion": {
+      "alt": 0.302,
+      "ust": 0.926
+    },
+    "havuztc_emotion": {
+      "alt": 0.302,
+      "ust": 0.926
+    },
+    "havuzkm_ttc4900": {
+      "alt": 0.1015,
+      "ust": 0.97
+    },
+    "havuztc_ttc4900": {
+      "alt": 0.1015,
+      "ust": 0.97
+    },
+    "havuzkm_ng20": {
+      "alt": 0.004,
+      "ust": 0.85
+    },
+    "havuztc_ng20": {
+      "alt": 0.004,
+      "ust": 0.85
+    },
+    "havuzkm_dbpedia14": {
+      "alt": 0.789,
+      "ust": 0.99
+    },
+    "havuztc_dbpedia14": {
+      "alt": 0.789,
+      "ust": 0.99
+    }
+  },
+  "_alan": {
+    "havuzkm_emotion": {
+      "tani.strateji": "havuzkm",
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 48,
+      "govde_adim": 120,
+      "max_seq_length": 256,
+      "num_iterations": 20,
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "egitim_sure_sn": [
+        1,
+        187.2
+      ]
+    },
+    "havuztc_emotion": {
+      "tani.strateji": "havuztc",
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 48,
+      "govde_adim": 120,
+      "max_seq_length": 256,
+      "num_iterations": 20,
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "egitim_sure_sn": [
+        1,
+        180.4
+      ]
+    },
+    "havuzkm_ttc4900": {
+      "tani.strateji": "havuzkm",
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 56,
+      "govde_adim": 140,
+      "max_seq_length": 256,
+      "num_iterations": 20,
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "egitim_sure_sn": [
+        1,
+        1442.6
+      ]
+    },
+    "havuztc_ttc4900": {
+      "tani.strateji": "havuztc",
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 56,
+      "govde_adim": 140,
+      "max_seq_length": 256,
+      "num_iterations": 20,
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "egitim_sure_sn": [
+        1,
+        1440.4
+      ]
+    },
+    "havuzkm_ng20": {
+      "tani.strateji": "havuzkm",
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 160,
+      "govde_adim": 400,
+      "max_seq_length": 256,
+      "num_iterations": 20,
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "egitim_sure_sn": [
+        1,
+        4076.8
+      ]
+    },
+    "havuztc_ng20": {
+      "tani.strateji": "havuztc",
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 160,
+      "govde_adim": 400,
+      "max_seq_length": 256,
+      "num_iterations": 20,
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "egitim_sure_sn": [
+        1,
+        4079.2
+      ]
+    },
+    "havuzkm_dbpedia14": {
+      "tani.strateji": "havuzkm",
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 112,
+      "govde_adim": 280,
+      "max_seq_length": 256,
+      "num_iterations": 20,
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "egitim_sure_sn": [
+        1,
+        1341.8
+      ]
+    },
+    "havuztc_dbpedia14": {
+      "tani.strateji": "havuztc",
+      "hizli": 0,
+      "grad_ckpt": 1,
+      "n_shot": 8,
+      "n_egitim": 112,
+      "govde_adim": 280,
+      "max_seq_length": 256,
+      "num_iterations": 20,
+      "secim_sure_sn": [
+        0,
+        120
+      ],
+      "egitim_sure_sn": [
+        1,
+        1341.8
+      ]
+    }
+  },
+  "asama": {
+    "3": {
+      "aciklama": "TAM havuzkm_{emotion,ttc4900,ng20,dbpedia14} + havuztc_{emotion,ttc4900,ng20,dbpedia14} s0–9 = 80 (S-D)",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "kollar_farkli"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 46
+        },
+        {
+          "tur": "aralik",
+          "varyant": "havuzkm_emotion",
+          "alt": 0.3853,
+          "ust": 0.762,
+          "kaynak": "alt: baseline_emotion s0–19 val ort 0.4853 − 0.10 (H25 boru hattı alt sınırı); üst: H19 (b) 0.762 SetFit N=64 (İNCELE)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "havuztc_emotion",
+          "alt": 0.3853,
+          "ust": 0.762,
+          "kaynak": "aynı"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "havuzkm_ttc4900",
+          "alt": 0.4415,
+          "ust": 0.934,
+          "kaynak": "alt: baseline_ttc4900 s0–19 val ort 0.5415 − 0.10; üst: H19 (b) 0.934 (İNCELE)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "havuztc_ttc4900",
+          "alt": 0.4415,
+          "ust": 0.934,
+          "kaynak": "aynı"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "havuzkm_ng20",
+          "alt": 0.4788,
+          "ust": 0.77,
+          "kaynak": "alt: baseline_ng20 s0–19 val ort 0.5788 − 0.10; üst: H19 (b) 0.77 (İNCELE)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "havuztc_ng20",
+          "alt": 0.4788,
+          "ust": 0.77,
+          "kaynak": "aynı (havuzkm_ng20 ile aynı kaynak; S-D eklemesi, sınır değişmedi)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "havuzkm_dbpedia14",
+          "alt": 0.8696,
+          "ust": 0.973,
+          "kaynak": "alt: baseline_dbpedia14 s0–19 val ort 0.9696 − 0.10 (H25 boru hattı alt sınırı kuralı); üst: H19 (b) 0.973 (İNCELE). ŞEF KARARI 2026-10-14 (H25 koşumlarından ÖNCE; kartın emotion/ttc/ng20 için kullandığı kural mekanik uygulandı)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "havuztc_dbpedia14",
+          "alt": 0.8696,
+          "ust": 0.973,
+          "kaynak": "alt: baseline_dbpedia14 s0–19 val ort 0.9696 − 0.10 (H25 boru hattı alt sınırı kuralı); üst: H19 (b) 0.973 (İNCELE). ŞEF KARARI 2026-10-14 (H25 koşumlarından ÖNCE; kartın emotion/ttc/ng20 için kullandığı kural mekanik uygulandı)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "grad_ckpt",
+          "alt": 1,
+          "ust": 1
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "max_vram_mb",
+          "alt": 100,
+          "ust": 4096,
+          "kaynak": "v2-plan §3 genel"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "max_seq_length",
+          "alt": 256,
+          "ust": 256
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "hizli",
+          "alt": 0,
+          "ust": 0
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "n_shot",
+          "alt": 8,
+          "ust": 8
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "secim_sure_sn",
+          "alt": 0,
+          "ust": 120,
+          "kaynak": "v2-plan §3"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 1,
+          "ust": 4076.8,
+          "kaynak": "2 × ölçülmüş toplam_sure_sn; veri başına sınır '_alan'da"
+        }
+      ]
+    }
+  },
+  "_aciklama_v2": "h25-yerel KESİNTİ DEVAMI (2026-10-15; bellek baskısıyla kabuk öldürüldü, 36/82 tamam). Kalan 46 aşama-3 satırı h25-yerel.jsonl'dan BİREBİR (yetim havuztc_ttc4900 s4 aynı seed'le dahil). Sınırlar h25-yerel.beklenti.json ile AYNI; yalnız min_kosum ve aşama 1 (duman zaten geçti) değişti. Bu kuyruğun tek başına aralık kuralları kısmi kolları görür; KARAR kapisi scripts/kapi_birlesik.py --kuyruklar h25-yerel h25-yerel-v2 --asama 3 --beklenti kuyruk/h25-yerel.beklenti.json --yetim-disla."
+}

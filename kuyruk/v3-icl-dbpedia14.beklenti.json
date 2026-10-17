@@ -1,0 +1,89 @@
+{
+  "kart": "hipotezler/H24.md",
+  "olusturma": "2026-10-12T23:12:43",
+  "metrik": "val_accuracy",
+  "yon": "max",
+  "kuyruk": "v3-icl-dbpedia14",
+  "not": "Kernel sırası (kart): icl_sifir (a1) → icl_baseline s0–9 (a2) → kapi.py (0a)/(0b)/(0d) (a2, rc=3 → kalan kollar başlamaz) → kmeans/typiclust/kcenter s0–9 (a3) [(0e) teyit ayrı kuyrukta: v3-icl-teyit]. Göreli tavan (a) Δ_v > +7.7 ve yön, baseline aşama 2'de olduğundan aşama 3 kuralı olarak yazılamaz → icl_analiz.py'de (kart 'Öldürme kuralı' (1)).",
+  "asama": {
+    "1": {
+      "aciklama": "icl_sifir: çalışıyor mu (sıfır-atış tek başına öldürme kuralı değil; (0a)'da referans)",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 1
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "tek_degisken_yerel_ok",
+          "alt": 1.0,
+          "ust": 1.0,
+          "kaynak": "kart (0c): önek/etiket dizisi/demo havuz_idx/şablon sha = yerel ön-hesap (beklenen_onek.json)"
+        }
+      ]
+    },
+    "2": {
+      "aciklama": "icl_baseline 10 seed + kapı: işlerlik/biçim kapısı kapi.py'de; burada mekanik + seed bağlantısı + mutlak sınırlar",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 10
+        },
+        {
+          "tur": "farkli_seedler_farkli"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.171,
+          "ust": 0.99,
+          "kaynak": "kart (d) alt sınır çoğunluk+0.10 = 0.171 (boru hattı) · üst: kart (b): [ÖNERİ, kaynak yok] 0.990 (görülmemiş → İNCELE)",
+          "varyant": "icl_baseline_dbpedia14"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "tek_degisken_yerel_ok",
+          "alt": 1.0,
+          "ust": 1.0,
+          "kaynak": "kart (0c): önek/etiket dizisi/demo havuz_idx/şablon sha = yerel ön-hesap (beklenen_onek.json)"
+        }
+      ]
+    },
+    "3": {
+      "aciklama": "kmeans/typiclust/kcenter: mekanik, plasebo kol, mutlak sınırlar",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 30
+        },
+        {
+          "tur": "farkli_seedler_farkli"
+        },
+        {
+          "tur": "kollar_farkli"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.171,
+          "ust": 0.99,
+          "kaynak": "kart (d) alt sınır çoğunluk+0.10 = 0.171 (boru hattı) · üst: kart (b): [ÖNERİ, kaynak yok] 0.990 (görülmemiş → İNCELE)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "tek_degisken_yerel_ok",
+          "alt": 1.0,
+          "ust": 1.0,
+          "kaynak": "kart (0c): önek/etiket dizisi/demo havuz_idx/şablon sha = yerel ön-hesap (beklenen_onek.json)"
+        }
+      ]
+    }
+  }
+}

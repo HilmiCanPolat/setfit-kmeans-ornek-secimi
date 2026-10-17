@@ -1,0 +1,188 @@
+{
+  "zaman": "2026-10-05T09:48:18",
+  "kuru": false,
+  "gecti": true,
+  "beklenen": [
+    "kmeans_sst2-test_s10",
+    "rastgele_taze_sst2-test_s10",
+    "kmeans_cr-test_s10",
+    "rastgele_taze_cr-test_s10",
+    "kmeans_trec-test_s10",
+    "rastgele_taze_trec-test_s10",
+    "kmeans_agnews-test_s10",
+    "rastgele_taze_agnews-test_s10"
+  ],
+  "eksik_teyit": [],
+  "satirlar": [
+    {
+      "teyit_dir": "<WS>\\runs\\20261005-093337_kmeans_sst2-test_s10",
+      "teyit_run": "20261005-093337_kmeans_sst2-test_s10",
+      "varyant": "kmeans_sst2-test",
+      "seed": 10,
+      "kuyruk": "k5-teyit",
+      "asil_run": "20261004-125007_kmeans_sst2_s10",
+      "teyit_rc": 0,
+      "sha_teyit": "96c7b5e2f6571690a86cb85451bf9ba3fa98389d36db3068a81f1e02c43728be",
+      "sha_asil": "96c7b5e2f6571690a86cb85451bf9ba3fa98389d36db3068a81f1e02c43728be",
+      "kontroller": {
+        "rc0": true,
+        "komut_ayni_out_haric": true,
+        "val_accuracy_bitbit": true,
+        "val_macro_f1_bitbit": true,
+        "preds_val_sha256": true,
+        "secim_havuz_idx": true,
+        "preds_test_sha256": true
+      },
+      "durum": "AYNI"
+    },
+    {
+      "teyit_dir": "<WS>\\runs\\20261005-093435_rastgele_taze_sst2-test_s10",
+      "teyit_run": "20261005-093435_rastgele_taze_sst2-test_s10",
+      "varyant": "rastgele_taze_sst2-test",
+      "seed": 10,
+      "kuyruk": "k5-teyit",
+      "asil_run": "20261004-103537_rastgele_taze_sst2_s10",
+      "teyit_rc": 0,
+      "sha_teyit": "99dab08d67eb672ff464220289a4b817efa7ad3d90f8a90b80c99ee3082ccceb",
+      "sha_asil": "99dab08d67eb672ff464220289a4b817efa7ad3d90f8a90b80c99ee3082ccceb",
+      "kontroller": {
+        "rc0": true,
+        "komut_ayni_out_haric": true,
+        "val_accuracy_bitbit": true,
+        "val_macro_f1_bitbit": true,
+        "preds_val_sha256": true,
+        "secim_havuz_idx": true,
+        "preds_test_sha256": true
+      },
+      "durum": "AYNI"
+    },
+    {
+      "teyit_dir": "<WS>\\runs\\20261005-093535_kmeans_cr-test_s10",
+      "teyit_run": "20261005-093535_kmeans_cr-test_s10",
+      "varyant": "kmeans_cr-test",
+      "seed": 10,
+      "kuyruk": "k5-teyit",
+      "asil_run": "20261004-125105_kmeans_cr_s10",
+      "teyit_rc": 0,
+      "sha_teyit": "9e1c71fe6d3b4729fe8c343129dd97f511963918a0356dd93ad4d909ca076462",
+      "sha_asil": "9e1c71fe6d3b4729fe8c343129dd97f511963918a0356dd93ad4d909ca076462",
+      "kontroller": {
+        "rc0": true,
+        "komut_ayni_out_haric": true,
+        "val_accuracy_bitbit": true,
+        "val_macro_f1_bitbit": true,
+        "preds_val_sha256": true,
+        "secim_havuz_idx": true,
+        "preds_test_sha256": true
+      },
+      "durum": "AYNI"
+    },
+    {
+      "teyit_dir": "<WS>\\runs\\20261005-093627_rastgele_taze_cr-test_s10",
+      "teyit_run": "20261005-093627_rastgele_taze_cr-test_s10",
+      "varyant": "rastgele_taze_cr-test",
+      "seed": 10,
+      "kuyruk": "k5-teyit",
+      "asil_run": "20261004-103635_rastgele_taze_cr_s10",
+      "teyit_rc": 0,
+      "sha_teyit": "2f13d448c91608a2eb8ac02c28c096a7dea33e15b8a8c7f972ab4ced0224cdbe",
+      "sha_asil": "2f13d448c91608a2eb8ac02c28c096a7dea33e15b8a8c7f972ab4ced0224cdbe",
+      "kontroller": {
+        "rc0": true,
+        "komut_ayni_out_haric": true,
+        "val_accuracy_bitbit": true,
+        "val_macro_f1_bitbit": true,
+        "preds_val_sha256": true,
+        "secim_havuz_idx": true,
+        "preds_test_sha256": true
+      },
+      "durum": "AYNI"
+    },
+    {
+      "teyit_dir": "<WS>\\runs\\20261005-093717_kmeans_trec-test_s10",
+      "teyit_run": "20261005-093717_kmeans_trec-test_s10",
+      "varyant": "kmeans_trec-test",
+      "seed": 10,
+      "kuyruk": "k5-teyit",
+      "asil_run": "20261004-125155_kmeans_trec_s10",
+      "teyit_rc": 0,
+      "sha_teyit": "9f0573a5878bf59c7385ab0e6b419767d0743d9a88676235b620e73facd9d64e",
+      "sha_asil": "9f0573a5878bf59c7385ab0e6b419767d0743d9a88676235b620e73facd9d64e",
+      "kontroller": {
+        "rc0": true,
+        "komut_ayni_out_haric": true,
+        "val_accuracy_bitbit": true,
+        "val_macro_f1_bitbit": true,
+        "preds_val_sha256": true,
+        "secim_havuz_idx": true,
+        "preds_test_sha256": true
+      },
+      "durum": "AYNI"
+    },
+    {
+      "teyit_dir": "<WS>\\runs\\20261005-093831_rastgele_taze_trec-test_s10",
+      "teyit_run": "20261005-093831_rastgele_taze_trec-test_s10",
+      "varyant": "rastgele_taze_trec-test",
+      "seed": 10,
+      "kuyruk": "k5-teyit",
+      "asil_run": "20261004-103724_rastgele_taze_trec_s10",
+      "teyit_rc": 0,
+      "sha_teyit": "8ce68043386c313899114ccf16e30d9ae8fff90e238a5b30c8dbd09c201152a0",
+      "sha_asil": "8ce68043386c313899114ccf16e30d9ae8fff90e238a5b30c8dbd09c201152a0",
+      "kontroller": {
+        "rc0": true,
+        "komut_ayni_out_haric": true,
+        "val_accuracy_bitbit": true,
+        "val_macro_f1_bitbit": true,
+        "preds_val_sha256": true,
+        "secim_havuz_idx": true,
+        "preds_test_sha256": true
+      },
+      "durum": "AYNI"
+    },
+    {
+      "teyit_dir": "<WS>\\runs\\20261005-093958_kmeans_agnews-test_s10",
+      "teyit_run": "20261005-093958_kmeans_agnews-test_s10",
+      "varyant": "kmeans_agnews-test",
+      "seed": 10,
+      "kuyruk": "k5-teyit",
+      "asil_run": "20261004-125308_kmeans_agnews_s10",
+      "teyit_rc": 0,
+      "sha_teyit": "0989f2a080f91b7a958985aede175d8f8b402ba70fd3e8a911de2f10fecc364a",
+      "sha_asil": "0989f2a080f91b7a958985aede175d8f8b402ba70fd3e8a911de2f10fecc364a",
+      "kontroller": {
+        "rc0": true,
+        "komut_ayni_out_haric": true,
+        "val_accuracy_bitbit": true,
+        "val_macro_f1_bitbit": true,
+        "preds_val_sha256": true,
+        "secim_havuz_idx": true,
+        "preds_test_sha256": true
+      },
+      "durum": "AYNI"
+    },
+    {
+      "teyit_dir": "<WS>\\runs\\20261005-094439_rastgele_taze_agnews-test_s10",
+      "teyit_run": "20261005-094439_rastgele_taze_agnews-test_s10",
+      "varyant": "rastgele_taze_agnews-test",
+      "seed": 10,
+      "kuyruk": "k5-teyit",
+      "asil_run": "20261004-103848_rastgele_taze_agnews_s10",
+      "teyit_rc": 0,
+      "sha_teyit": "a948ca62603329d35afa180ce368295fdeeff4c436794f116139d654b5c8d0f1",
+      "sha_asil": "a948ca62603329d35afa180ce368295fdeeff4c436794f116139d654b5c8d0f1",
+      "kontroller": {
+        "rc0": true,
+        "komut_ayni_out_haric": true,
+        "val_accuracy_bitbit": true,
+        "val_macro_f1_bitbit": true,
+        "preds_val_sha256": true,
+        "secim_havuz_idx": true,
+        "preds_test_sha256": true
+      },
+      "durum": "AYNI"
+    }
+  ],
+  "not_": "Test DEĞERİ hesaplanmadı; preds_test_kilitli.csv yalnız bayt SHA-256 ile karşılaştırıldı.",
+  "betik_sha256": "2af7f101eda84331dbd856aa87af8865c66e1f7c1215611b897c3517453dc8c8"
+}

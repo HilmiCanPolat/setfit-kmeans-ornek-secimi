@@ -1,0 +1,73 @@
+{
+ "aciklama": "H24 motor adayları (YALNIZ b3duman kernelinde, sırayla denenir; ilk motor_denetim GEÇEN seçilir ve motor_secimi.json'a pinlenir; tam koşum yalnız pinli adayla). Kart: vLLM + AWQ birincil; sm75'te çalışmazsa geri dönüş GPTQ-Int4 @e9c932a ya da transformers + elle önek KV (≈3–5× yavaş → bütçe merdiveni). Sunucu ayarları adaydan bağımsız (sunucu.py: fp16, prefix caching, max_model_len 16384, gpu_memory_utilization 0.90, seed 0, max_num_seqs 256, max_logprobs 20). | 2026-10-13: vLLM adaylarına transformers pini eklendi (b3duman-1'de tüm vLLM adayları 'Qwen2Tokenizer has no attribute all_special_tokens_extended' / 'aimv2 already used' ile düştü = transformers sürüm uyumsuzluğu; motor değişikliği değil, yalnız bağımlılık pini; sonuçlar görülmeden).",
+ "adaylar": [
+  {
+   "ad": "vllm0101_awq",
+   "motor": "vllm-sunucu",
+   "vllm": "0.10.1.1",
+   "python": "3.12",
+   "model": "awq",
+   "env": {},
+   "not": "V0 motoru hâlâ pakette (sm<80'de V1 desteklenmezse otomatik V0) | b3duman-1: tokenizer AttributeError (transformers 5.x) → transformers==4.55.4 pinlendi",
+   "paketler": [
+    "vllm==0.10.1.1",
+    "transformers==4.55.4"
+   ]
+  },
+  {
+   "ad": "vllm0110_awq",
+   "motor": "vllm-sunucu",
+   "vllm": "0.11.0",
+   "python": "3.12",
+   "model": "awq",
+   "env": {},
+   "not": "yalnız V1 (Turing için Triton/Flex dikkat arka ucu) | b3duman-1: tokenizer AttributeError (transformers 5.x) → transformers==4.56.2 pinlendi",
+   "paketler": [
+    "vllm==0.11.0",
+    "transformers==4.56.2"
+   ]
+  },
+  {
+   "ad": "vllm092_awq_v0",
+   "motor": "vllm-sunucu",
+   "vllm": "0.9.2",
+   "python": "3.12",
+   "model": "awq",
+   "env": {
+    "VLLM_USE_V1": "0"
+   },
+   "not": "V0 zorlanmış (xformers + Triton önek doldurma) | b3duman-1: tokenizer AttributeError (transformers 5.x) → transformers==4.53.3 pinlendi",
+   "paketler": [
+    "vllm==0.9.2",
+    "transformers==4.53.3"
+   ]
+  },
+  {
+   "ad": "vllm0101_gptq",
+   "motor": "vllm-sunucu",
+   "vllm": "0.10.1.1",
+   "python": "3.12",
+   "model": "gptq",
+   "env": {},
+   "not": "kart geri dönüşü 1: Qwen2.5-7B-Instruct-GPTQ-Int4 @e9c932a | b3duman-1: tokenizer AttributeError (transformers 5.x) → transformers==4.55.4 pinlendi",
+   "paketler": [
+    "vllm==0.10.1.1",
+    "transformers==4.55.4"
+   ]
+  },
+  {
+   "ad": "hf_awq",
+   "motor": "hf",
+   "python": "3.11",
+   "model": "awq",
+   "env": {},
+   "paketler": [
+    "torch==2.6.0",
+    "transformers==4.51.3",
+    "accelerate==1.6.0",
+    "autoawq==0.2.9"
+   ],
+   "not": "kart geri dönüşü 2: transformers + elle önek KV (DynamicCache kopyası), parti 1"
+  }
+ ]
+}

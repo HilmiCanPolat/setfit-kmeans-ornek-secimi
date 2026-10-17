@@ -1,0 +1,20 @@
+cr: tam 0.8979 km 0.8976 R20 0.8901 H +0.03 GA[-0.74,+0.98] t>k 2/10 (esit 1) p_t 0.951 (Holm 1) p_w 0.562 (Holm 1)
+   std tam 1.40 km 1.60 R20 3.12 oran_k 0.87 oran_R20 0.45 BF p 0.548 min tam 0.8669 km 0.8698
+   Jaccard tam 0.303 (maks 0.524) km 0.074; ayni ikili 0; ayni-seed kesisim ort 3.50/16 [3, 7, 4, 1, 2, 4, 4, 1, 5, 4]; benzersiz {'tam': 56, 'kmeans': 97}
+   merkez_cos {'tam': 0.806518625, 'kmeans': 0.7945200625}; f1 {'tam': 0.8922364403493258, 'kmeans': 0.8905633897376269}; ece {'tam': 0.036326984540950624, 'kmeans': 0.047121847769212445}; secim_sn {'tam': 0.45719999999999994, 'kmeans': 0.3637}; egitim_sn {'tam': 26.659999999999997, 'kmeans': 26.97}; vram 2128.0; toplam_sn 436
+   ob {'k': [8], 'oran': [1.0], 'm_eq_P': 10, 'P_ayni': 10, 'tekrarsiz': 10, 'sinif_basina': [8], 'm_kmeans': [553, 973], 'm_tam': [1106, 1945]}; ebeveyn_ok True; R20-fark +0.78
+   sinif neg: 0.917/0.885 (+3.2, p 0.1); poz: 0.887/0.905 (-1.8, p 0.24)
+trec: tam 0.8131 km 0.8129 R20 0.7838 H +0.02 GA[-1.51,+1.55] t>k 4/10 (esit 1) p_t 0.982 (Holm 1) p_w 1 (Holm 1)
+   std tam 1.08 km 1.77 R20 3.22 oran_k 0.61 oran_R20 0.34 BF p 0.202 min tam 0.7966 km 0.7873
+   Jaccard tam 0.303 (maks 0.433) km 0.072; ayni ikili 0; ayni-seed kesisim ort 10.50/48 [14, 15, 6, 12, 11, 10, 8, 10, 8, 11]; benzersiz {'tam': 177, 'kmeans': 308}
+   merkez_cos {'tam': 0.739709125, 'kmeans': 0.7355938958333332}; f1 {'tam': 0.7644507949200934, 'kmeans': 0.7634168118278388}; ece {'tam': 0.06097898320920433, 'kmeans': 0.061280277877378816}; secim_sn {'tam': 0.7678999999999999, 'kmeans': 0.4032}; egitim_sn {'tam': 52.561, 'kmeans': 51.772000000000006}; vram 2105.2; toplam_sn 696
+   ob {'k': [8], 'oran': [1.0], 'm_eq_P': 10, 'P_ayni': 10, 'tekrarsiz': 10, 'sinif_basina': [8], 'm_kmeans': [516, 561, 38, 547, 385, 371], 'm_tam': [1031, 1121, 76, 1094, 770, 741]}; ebeveyn_ok True; R20-fark +2.93
+   sinif DESC: 0.715/0.696 (+1.9, p 0.48); ENTY: 0.755/0.754 (+0.1, p 0.87); ABBR: 0.912/0.938 (-2.5, p 0.75); HUM: 0.792/0.824 (-3.2, p 0.047); NUM: 0.964/0.950 (+1.4, p 0.086); LOC: 0.902/0.894 (+0.9, p 0.46)
+agnews: tam 0.8563 km 0.8614 R20 0.8290 H -0.51 GA[-1.31,+0.31] t>k 3/10 (esit 1) p_t 0.275 (Holm 0.825) p_w 0.262 (Holm 0.785)
+   std tam 1.20 km 1.12 R20 2.46 oran_k 1.07 oran_R20 0.49 BF p 0.809 min tam 0.8400 km 0.8430
+   Jaccard tam 0.311 (maks 0.600) km 0.023; ayni ikili 0; ayni-seed kesisim ort 3.30/32 [2, 2, 1, 6, 8, 4, 4, 1, 4, 1]; benzersiz {'tam': 102, 'kmeans': 266}
+   merkez_cos {'tam': 0.69010490625, 'kmeans': 0.6602119375}; f1 {'tam': 0.8557207988845669, 'kmeans': 0.8607988062469338}; ece {'tam': 0.029670818829536427, 'kmeans': 0.029691235429048547}; secim_sn {'tam': 2.5047, 'kmeans': 0.6969999999999998}; egitim_sn {'tam': 158.991, 'kmeans': 150.33700000000002}; vram 2125.9; toplam_sn 2548
+   ob {'k': [8], 'oran': [1.0], 'm_eq_P': 10, 'P_ayni': 10, 'tekrarsiz': 10, 'sinif_basina': [8], 'm_kmeans': [1000, 1000, 1000, 1000], 'm_tam': [4965, 5020, 4980, 5035]}; ebeveyn_ok True; R20-fark +2.73
+   sinif World: 0.900/0.901 (-0.2, p 0.84); Sports: 0.941/0.946 (-0.4, p 0.42); Business: 0.764/0.812 (-4.8, p 0.031); Sci/Tech: 0.820/0.787 (+3.3, p 0.19)
+TOPLU {'Hbar': -0.0015391916158850642, 'z_wilcoxon_p': np.float64(0.4002989801149266), 'n': 30, 'z_ort': -0.14175799147828386}
+KARAR {'tavan': [], 'BEDELLI': False, 'BEDELSIZ': True, 'YARARLI': False}

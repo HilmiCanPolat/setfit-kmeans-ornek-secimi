@@ -1,0 +1,53 @@
+{
+  "zaman": "2026-10-16T10:50:10",
+  "kuru": false,
+  "gecti": true,
+  "beklenen": [
+    "baseline_enron-test_s10",
+    "kmeans_amzcf-test_s10"
+  ],
+  "satirlar": [
+    {
+      "varyant": "baseline_enron-test",
+      "seed": 10,
+      "sha_teyit": "f68a02f918d47d6f83cf2d6d1d589c94b4f097c4075d5a6d7f749c861bdbcd1e",
+      "sha_asil": "f68a02f918d47d6f83cf2d6d1d589c94b4f097c4075d5a6d7f749c861bdbcd1e",
+      "teyit_run": "20261016-104331_baseline_enron-test_s10",
+      "asil_run": "20261016-021528_baseline_enron_s10",
+      "kontroller": {
+        "rc0": true,
+        "donanim_ayni": true,
+        "komut_ayni_out_haric": true,
+        "val_accuracy_bitbit": true,
+        "val_macro_f1_bitbit": true,
+        "val_mcc_bitbit": true,
+        "preds_val_sha256": true,
+        "secim_havuz_idx": true,
+        "preds_test_sha256": true
+      },
+      "durum": "AYNI"
+    },
+    {
+      "varyant": "kmeans_amzcf-test",
+      "seed": 10,
+      "sha_teyit": "4d8ebb792ca3c28c46f1f58813c8ad27271e2e7135d570a17e28b38fa559c970",
+      "sha_asil": "4d8ebb792ca3c28c46f1f58813c8ad27271e2e7135d570a17e28b38fa559c970",
+      "teyit_run": "20261016-104829_kmeans_amzcf-test_s10",
+      "asil_run": "20261016-074635_kmeans_amzcf_s10",
+      "kontroller": {
+        "rc0": true,
+        "donanim_ayni": true,
+        "komut_ayni_out_haric": true,
+        "val_accuracy_bitbit": true,
+        "val_macro_f1_bitbit": true,
+        "val_mcc_bitbit": true,
+        "preds_val_sha256": true,
+        "secim_havuz_idx": true,
+        "preds_test_sha256": true
+      },
+      "durum": "AYNI"
+    }
+  ],
+  "not_": "Test DEĞERİ hesaplanmadı; preds_test_kilitli.csv yalnız bayt SHA-256 ile karşılaştırıldı.",
+  "betik_sha256": "87fc87c5a4d9fac77e392f0b4fe8e5fca53d59d9d735bb087bcd1695b617192c"
+}

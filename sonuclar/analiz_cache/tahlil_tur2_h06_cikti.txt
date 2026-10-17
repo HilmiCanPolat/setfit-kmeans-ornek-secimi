@@ -1,0 +1,93 @@
+toplam koşum dizini: 409 · metrics.json'da test_* anahtarı olan: 0
+vekil8min kuyrukları: ['tur2c-v2'] · vekil8 kuyrukları: ['tur1-v2']
+ilk vekil8min* koşum dizini (duman dahil): 20261004-123706_duman_vekil8min_cr_s0
+R20 sst2: 0.8858±0.0159 min 0.8509 (dondurulmuş 0.8858)
+R20 cr: 0.8901±0.0312 min 0.7781 (dondurulmuş 0.8901)
+R20 trec: 0.7838±0.0322 min 0.7071 (dondurulmuş 0.7838)
+R20 agnews: 0.8290±0.0246 min 0.7550 (dondurulmuş 0.829)
+
+══ (0b) tani.skorlar birebir + secilen_k = argmin
+  sst2    skorlar=vekil8 True · secilen_k=argmin True · secilen_k≠vekil8 True · min-eşitliği 0 · vekil8min∩vekil8 kesişim [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  cr      skorlar=vekil8 True · secilen_k=argmin True · secilen_k≠vekil8 True · min-eşitliği 0 · vekil8min∩vekil8 kesişim [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  trec    skorlar=vekil8 True · secilen_k=argmin True · secilen_k≠vekil8 True · min-eşitliği 0 · vekil8min∩vekil8 kesişim [0, 2, 0, 1, 0, 1, 2, 0, 1, 0]
+  agnews  skorlar=vekil8 True · secilen_k=argmin True · secilen_k≠vekil8 True · min-eşitliği 0 · vekil8min∩vekil8 kesişim [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+
+══ H06 ölçüm: D_v = vekil8 − vekil8min (s0–9 eşli) · Q_v = vekil8min − R20 (Welch, n=10 ↔ 20)
+  sst2    vekil8min 0.8599±0.0332 (min 0.7982) · vekil8 0.8875±0.0129 | D +2.76 GA[+0.63,+5.08] t p=0.0447 (Holm4 0.0447) W p=0.0371 (Holm4 0.0371) K/E/K 7/0/3 | Q -2.59 Welch p=0.0392 (Holm4 0.0785; tek yönlü 0.0196) MW p=0.0174 | P=vekil8−R20 +0.17 (p=0.754) | vs baseline -2.26 (p=0.094) | std/R20 2.09 | R20 min altı 3/10, R20 %10-kantil altı 5/10
+           değerler [0.7982, 0.8624, 0.8704, 0.8589, 0.8911, 0.8475, 0.8119, 0.9037, 0.883, 0.8716]
+  cr      vekil8min 0.8701±0.0235 (min 0.8314) · vekil8 0.9065±0.0161 | D +3.64 GA[+2.04,+5.27] t p=0.0024 (Holm4 0.0073) W p=0.0059 (Holm4 0.0156) K/E/K 9/0/1 | Q -2.00 Welch p=0.0619 (Holm4 0.0785; tek yönlü 0.0310) MW p=0.0172 | P=vekil8−R20 +1.64 (p=0.067) | vs baseline -1.30 (p=0.396) | std/R20 0.75 | R20 min altı 0/10, R20 %10-kantil altı 4/10
+           değerler [0.8609, 0.8787, 0.8314, 0.8846, 0.8432, 0.8521, 0.8994, 0.9024, 0.8669, 0.8817]
+  trec    vekil8min 0.7323±0.0312 (min 0.6828) · vekil8 0.7925±0.0209 | D +6.03 GA[+3.86,+8.10] t p=0.0005 (Holm4 0.0020) W p=0.0039 (Holm4 0.0156) K/E/K 9/0/1 | Q -5.15 Welch p=0.0005 (Holm4 0.0019; tek yönlü 0.0002) MW p=0.0007 | P=vekil8−R20 +0.87 (p=0.378) | vs baseline -5.43 (p=0.000) | std/R20 0.97 | R20 min altı 2/10, R20 %10-kantil altı 7/10
+           değerler [0.6828, 0.7239, 0.6884, 0.7201, 0.7612, 0.7388, 0.7201, 0.7463, 0.7687, 0.7724]
+  agnews  vekil8min 0.7885±0.0408 (min 0.7040) · vekil8 0.8445±0.0196 | D +5.60 GA[+2.93,+8.49] t p=0.0049 (Holm4 0.0097) W p=0.0039 (Holm4 0.0156) K/E/K 9/0/1 | Q -4.05 Welch p=0.0134 (Holm4 0.0401; tek yönlü 0.0067) MW p=0.0052 | P=vekil8−R20 +1.55 (p=0.074) | vs baseline -4.77 (p=0.003) | std/R20 1.66 | R20 min altı 1/10, R20 %10-kantil altı 6/10
+           değerler [0.815, 0.841, 0.779, 0.704, 0.768, 0.785, 0.82, 0.786, 0.756, 0.831]
+  D̄ +4.507 · Q̄ -3.449 (SE≈0.60) · P̄=vekil8−R20 +1.059 · D̄−(P̄−Q̄) kontrol +0.000
+  toplu 40-çift z-Wilcoxon (D): vekil8 std p=4.81e-07 · R20 std p=6.35e-07 · fark std p=3.62e-07 · ölçeksiz p=4.17e-07 · vekil8 kazanır 34/40
+  Q̄ permütasyon testi (veri içi etiket karıştırma, 20k): tek yönlü p=0.00000 · iki yönlü p=0.00000
+
+══ (1) tavan / görülmemiş
+  min D_v +2.76 (< −3.0?) · CR ort 0.8701 (≥0.909?) · AG ort 0.7885 (≥0.880?) · SST-2 Q -2.59 · TREC Q -5.15 (> +3?) · min std/R20 0.75 (<0.30?)
+
+══ Tanı: vekil skoru ↔ val Spearman (veri içi)
+  sst2    ρ(20 küme: maks+min) +0.395 (p=0.0847) · seçilen-maks içi ρ +0.19 (p=0.60) · seçilen-min içi ρ -0.25 (p=0.49) · skor aralığı ort 9.64 puan, ρ(aralık, D_s) -0.30 (p=0.40) · skor maks ort 0.8403 min ort 0.7439
+  cr      ρ(20 küme: maks+min) +0.675 (p=0.0011) · seçilen-maks içi ρ -0.12 (p=0.74) · seçilen-min içi ρ +0.59 (p=0.07) · skor aralığı ort 8.95 puan, ρ(aralık, D_s) +0.32 (p=0.37) · skor maks ort 0.8664 min ort 0.7769
+  trec    ρ(20 küme: maks+min) +0.744 (p=0.0002) · seçilen-maks içi ρ -0.12 (p=0.75) · seçilen-min içi ρ +0.51 (p=0.13) · skor aralığı ort 5.93 puan, ρ(aralık, D_s) +0.56 (p=0.09) · skor maks ort 0.5874 min ort 0.5281
+  agnews  ρ(20 küme: maks+min) +0.759 (p=0.0001) · seçilen-maks içi ρ +0.43 (p=0.22) · seçilen-min içi ρ +0.37 (p=0.29) · skor aralığı ort 7.71 puan, ρ(aralık, D_s) +0.56 (p=0.09) · skor maks ort 0.7671 min ort 0.6900
+  havuzlanmış (veri içi sıra) 80 küme ρ +0.642 (p=1.44e-10)
+
+══ Asimetri: kazanç (P = vekil8 − R20) ↔ kayıp (−Q = R20 − vekil8min); sıra istatistiği beklentisi simetrik
+  sst2    P +0.17 · −Q +2.59 · oran −Q/P 15.26
+  cr      P +1.64 · −Q +2.00 · oran −Q/P 1.22
+  trec    P +0.87 · −Q +5.15 · oran −Q/P 5.90
+  agnews  P +1.55 · −Q +4.05 · oran −Q/P 2.61
+  4 veri: P̄ +1.06 · −Q̄ +3.45
+  sst2    orta nokta (vekil8+vekil8min)/2 − R20 = -1.21 (Welch p=0.0761); simetride 0
+  cr      orta nokta (vekil8+vekil8min)/2 − R20 = -0.18 (Welch p=0.8335); simetride 0
+  trec    orta nokta (vekil8+vekil8min)/2 − R20 = -2.14 (Welch p=0.0328); simetride 0
+  agnews  orta nokta (vekil8+vekil8min)/2 − R20 = -1.24 (Welch p=0.1675); simetride 0
+  4 veri orta nokta ort -1.19
+  Kusursuz vekil (R20'den 8'li çekiliş, 200k) → E[max]−ort ve ort−E[min]; verim = gözlenen/kusursuz
+  sst2    R20 çarpıklık -1.03 · kusursuz üst +1.49 alt −2.58 · verim üst 0.11 alt 1.01
+  cr      R20 çarpıklık -2.40 · kusursuz üst +2.65 alt −5.09 · verim üst 0.62 alt 0.39
+  trec    R20 çarpıklık -0.03 · kusursuz üst +4.42 alt −4.41 · verim üst 0.20 alt 1.17
+  agnews  R20 çarpıklık -1.36 · kusursuz üst +2.50 alt −3.96 · verim üst 0.62 alt 1.02
+  4 veri: kusursuz üst ort +2.76 alt −4.01 · verim üst 0.38 alt 0.86
+
+══ Sınıf kırılımı (alt_grup ort; vekil8min − vekil8 eşli; vekil8min − R20)
+  sst2    neg      vekil8min 0.830±0.108 · vekil8 0.865 · R20 0.877±0.045 | min−v8 -3.5 (p=0.3469) · min−R20 -4.7 (Welch p=0.2120) · v8−R20 -1.2
+  sst2    pos      vekil8min 0.889±0.071 · vekil8 0.909 · R20 0.894±0.047 | min−v8 -2.0 (p=0.4390) · min−R20 -0.6 (Welch p=0.8273) · v8−R20 +1.5
+  sst2    macro-F1 vekil8min 0.8583 · vekil8 0.8871 · R20 0.8855 (v8−min t p=0.0472) | ECE(15) vekil8min 0.0356 · vekil8 0.0350 · R20 0.0332 (eşli p=0.906)
+           vekil8min baskın-sınıf tahmin payı ort 0.567 max 0.658
+  cr      neg      vekil8min 0.833±0.087 · vekil8 0.861 · R20 0.862±0.042 | min−v8 -2.8 (p=0.4121) · min−R20 -3.0 (Welch p=0.3278) · v8−R20 -0.1
+  cr      pos      vekil8min 0.892±0.050 · vekil8 0.933 · R20 0.906±0.060 | min−v8 -4.1 (p=0.0764) · min−R20 -1.4 (Welch p=0.4944) · v8−R20 +2.7
+  cr      macro-F1 vekil8min 0.8597 · vekil8 0.8985 · R20 0.8822 (v8−min t p=0.0029) | ECE(15) vekil8min 0.0448 · vekil8 0.0407 · R20 0.0416 (eşli p=0.505)
+           vekil8min baskın-sınıf tahmin payı ort 0.628 max 0.734
+  trec    DESC     vekil8min 0.546±0.096 · vekil8 0.615 · R20 0.618±0.121 | min−v8 -6.9 (p=0.2497) · min−R20 -7.2 (Welch p=0.0911) · v8−R20 -0.3
+  trec    ENTY     vekil8min 0.629±0.073 · vekil8 0.740 · R20 0.697±0.102 | min−v8 -11.0 (p=0.0311) · min−R20 -6.8 (Welch p=0.0481) · v8−R20 +4.3
+  trec    ABBR     vekil8min 0.950±0.087 · vekil8 0.887 · R20 0.881±0.118 | min−v8 +6.2 (p=0.2729) · min−R20 +6.9 (Welch p=0.0849) · v8−R20 +0.6
+  trec    HUM      vekil8min 0.795±0.062 · vekil8 0.838 · R20 0.845±0.054 | min−v8 -4.3 (p=0.0408) · min−R20 -5.0 (Welch p=0.0478) · v8−R20 -0.7
+  trec    NUM      vekil8min 0.890±0.079 · vekil8 0.953 · R20 0.927±0.048 | min−v8 -6.4 (p=0.0105) · min−R20 -3.8 (Welch p=0.1915) · v8−R20 +2.6
+  trec    LOC      vekil8min 0.871±0.067 · vekil8 0.877 · R20 0.898±0.058 | min−v8 -0.6 (p=0.8358) · min−R20 -2.7 (Welch p=0.2863) · v8−R20 -2.1
+  trec    macro-F1 vekil8min 0.6903 · vekil8 0.7442 · R20 0.7384 (v8−min t p=0.0017) | ECE(15) vekil8min 0.1099 · vekil8 0.0663 · R20 0.0753 (eşli p=0.001)
+           vekil8min baskın-sınıf tahmin payı ort 0.239 max 0.269
+  agnews  World    vekil8min 0.866±0.046 · vekil8 0.877 · R20 0.875±0.040 | min−v8 -1.0 (p=0.6360) · min−R20 -0.9 (Welch p=0.6031) · v8−R20 +0.1
+  agnews  Sports   vekil8min 0.964±0.021 · vekil8 0.958 · R20 0.963±0.034 | min−v8 +0.6 (p=0.6977) · min−R20 +0.1 (Welch p=0.9075) · v8−R20 -0.5
+  agnews  Business vekil8min 0.694±0.155 · vekil8 0.780 · R20 0.776±0.089 | min−v8 -8.6 (p=0.2153) · min−R20 -8.2 (Welch p=0.1457) · v8−R20 +0.4
+  agnews  Sci/Tech vekil8min 0.629±0.158 · vekil8 0.763 · R20 0.701±0.089 | min−v8 -13.4 (p=0.0742) · min−R20 -7.2 (Welch p=0.2075) · v8−R20 +6.2
+  agnews  macro-F1 vekil8min 0.7822 · vekil8 0.8429 · R20 0.8267 (v8−min t p=0.0042) | ECE(15) vekil8min 0.0521 · vekil8 0.0294 · R20 0.0375 (eşli p=0.009)
+           vekil8min baskın-sınıf tahmin payı ort 0.307 max 0.339
+
+══ Sızıntı: seçilen ∩ val (normalize tam + alfanümerik), etiket = havuz
+  sst2    tekil 159 ∩val tam=0 alnum=0 etiket=havuz True
+  cr      tekil 159 ∩val tam=0 alnum=0 etiket=havuz True
+  trec    tekil 436 ∩val tam=0 alnum=1 etiket=havuz True
+  agnews  tekil 319 ∩val tam=0 alnum=0 etiket=havuz True
+
+══ Süre / bütçe (tur2c, tur2c-v2, kuyruksuz H06 dumanı)
+  kuyruk tur2c: 12 koşum (rc=0 12), .done sure 0.244 sa
+  kuyruk tur2c-v2: 40 koşum (rc=0 40), .done sure 1.080 sa
+  kuyruksuz vekil8min dumanı: ['20261004-123706_duman_vekil8min_cr_s0'] 0.012 sa (tahlil-tur2 §7 'kuyruksuz tur 2 dumanları'nda zaten sayıldı)
+  sst2: eğitim sn vekil8min 32 · vekil8 29 · VRAM max 2126 · seçim sn ort 0.18
+  cr: eğitim sn vekil8min 27 · vekil8 33 · VRAM max 2126 · seçim sn ort 0.15
+  trec: eğitim sn vekil8min 54 · vekil8 53 · VRAM max 2105 · seçim sn ort 0.26
+  agnews: eğitim sn vekil8min 111 · vekil8 107 · VRAM max 2139 · seçim sn ort 6.89
