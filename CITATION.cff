@@ -6,6 +6,9 @@ authors:
   - family-names: POLAT
     given-names: Hilmi Can
     affiliation: "OSTİM Teknik Üniversitesi (Ostim Technical University)"
+  - family-names: ASIL
+    given-names: Ufuk
+    affiliation: "OSTİM Teknik Üniversitesi (Ostim Technical University)"
 repository-code: "https://github.com/HilmiCanPolat/setfit-kmeans-ornek-secimi"
 license: MIT
 version: "1.0.0"
