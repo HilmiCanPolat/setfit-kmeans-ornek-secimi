@@ -3,7 +3,7 @@ message: "If you use this code or these results, please cite the article (prefer
 title: "SetFit k-means example selection: code, pre-registration records and results"
 type: software
 authors:
-  - family-names: Polat
+  - family-names: POLAT
     given-names: Hilmi Can
     affiliation: "OSTİM Teknik Üniversitesi (Ostim Technical University)"
 repository-code: "https://github.com/HilmiCanPolat/setfit-kmeans-ornek-secimi"
@@ -20,10 +20,10 @@ preferred-citation:
   type: article
   title: "Text Classification with SetFit and Eight Examples per Class: Are Examples Chosen by Class-Conditional k-Means Better than Random Ones?"
   authors:
-    - family-names: Polat
+    - family-names: POLAT
       given-names: Hilmi Can
       affiliation: "OSTİM Teknik Üniversitesi (Ostim Technical University)"
-    - family-names: Asil
+    - family-names: ASIL
       given-names: Ufuk
       affiliation: "OSTİM Teknik Üniversitesi (Ostim Technical University)"
   year: 2026
