@@ -4,7 +4,7 @@ Makale: **"Text Classification with SetFit and Eight Examples per Class: Are Exa
 Class-Conditional k-Means Better than Random Ones?"** — Hilmi Can POLAT, Ufuk ASIL (OSTİM Teknik Üniversitesi).
 
 Bu depo makalenin kodunu, ön-kayıt kayıtlarını (`hipotezler/`, `kuyruk/*.beklenti.json`, `PREREG_MANIFEST.tsv`)
-ve sonuç özetlerini (`sonuclar/`) içerir. Ham veri, koşum klasörleri (`runs/`), gömme önbellekleri, model
+ve sonuç özetlerini (`sonuclar/`) içerir. Makale hakem değerlendirmesindedir; PDF'i yayımlandıktan sonra eklenecektir. Ham veri, koşum klasörleri (`runs/`), gömme önbellekleri, model
 ağırlıkları ve kilitli test dosyaları **yoktur**; veri HF Hub'dan sabit commit'lerle `scripts/veri_hazirla*.py`
 ile yeniden kurulur, bölmeler `data/*/splits.json` indeksleriyle doğrulanır.
 

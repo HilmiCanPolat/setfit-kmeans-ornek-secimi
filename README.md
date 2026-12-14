@@ -7,6 +7,8 @@ Code, pre-registration records and result summaries for the article
 
 DOI: _to be added after the Zenodo release_ (see `CITATION.cff`).
 
+The manuscript is under review; its PDF will be added after publication.
+
 ## Summary
 
 With eight labelled examples per class, *which* examples are used can matter as much as how many.
