@@ -1,6 +1,6 @@
 {
   "zaman": "2026-10-12T23:36:10",
-  "onay": "Kullanıcı (Hilmi Can POLAT), 2026-10-12 ~23:00, Claude Code terminal: kararlar '1 bırak 2 evet 3 ayrı açılış 4 ayrı açılış 5 evet 6 hayır' + 'teyit biter bitmez aç' önerisine 'bekliyorum'",
+  "onay": "Kullanıcı (ad gizli), 2026-10-12 ~23:00, Claude Code terminal: kararlar '1 bırak 2 evet 3 ayrı açılış 4 ayrı açılış 5 evet 6 hayır' + 'teyit biter bitmez aç' önerisine 'bekliyorum'",
   "ng20_bos": "birak",
   "ng20_maske": {
     "kaynak": "test.parquet text sütunu (manifest normalizasyonu)",

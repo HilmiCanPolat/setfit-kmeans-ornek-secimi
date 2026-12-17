@@ -1,7 +1,6 @@
 # SetFit k-means örnek seçimi — yeniden üretim paketi
 
-Makale: **"Text Classification with SetFit and Eight Examples per Class: Are Examples Chosen by
-Class-Conditional k-Means Better than Random Ones?"** — Hilmi Can POLAT, Ufuk ASIL (OSTİM Teknik Üniversitesi).
+Makalenin başlığı ve yazar adları çift kör hakemlik süresince verilmemiştir; yayımdan sonra eklenecektir.
 
 Bu depo makalenin kodunu, ön-kayıt kayıtlarını (`hipotezler/`, `kuyruk/*.beklenti.json`, `PREREG_MANIFEST.tsv`)
 ve sonuç özetlerini (`sonuclar/`) içerir. Makale hakem değerlendirmesindedir; PDF'i yayımlandıktan sonra eklenecektir. Ham veri, koşum klasörleri (`runs/`), gömme önbellekleri, model

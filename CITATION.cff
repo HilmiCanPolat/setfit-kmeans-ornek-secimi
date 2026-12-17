@@ -1,14 +1,9 @@
 cff-version: 1.2.0
-message: "If you use this code or these results, please cite the article (preferred-citation) and this repository."
+message: "If you use this code or these results, please cite this repository. Article details will be added after publication."
 title: "SetFit k-means example selection: code, pre-registration records and results"
 type: software
 authors:
-  - family-names: POLAT
-    given-names: Hilmi Can
-    affiliation: "OSTİM Teknik Üniversitesi (Ostim Technical University)"
-  - family-names: ASIL
-    given-names: Ufuk
-    affiliation: "OSTİM Teknik Üniversitesi (Ostim Technical University)"
+  - name: "The authors (names withheld during double-blind review)"
 repository-code: "https://github.com/HilmiCanPolat/setfit-kmeans-ornek-secimi"
 license: MIT
 version: "1.0.0"
@@ -19,14 +14,3 @@ keywords:
   - training example selection
   - class-conditional k-means
   - pre-registration
-preferred-citation:
-  type: article
-  title: "Text Classification with SetFit and Eight Examples per Class: Are Examples Chosen by Class-Conditional k-Means Better than Random Ones?"
-  authors:
-    - family-names: POLAT
-      given-names: Hilmi Can
-      affiliation: "OSTİM Teknik Üniversitesi (Ostim Technical University)"
-    - family-names: ASIL
-      given-names: Ufuk
-      affiliation: "OSTİM Teknik Üniversitesi (Ostim Technical University)"
-  year: 2026

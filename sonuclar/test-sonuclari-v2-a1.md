@@ -1,6 +1,6 @@
 # Test sonuçları v2 — açılış-1 (H19 + H20; kilit TEK SEFER açıldı)
 
-*2026-10-12T23:36:10 · scripts/v2_test_ac.py ac · onay: Kullanıcı (Hilmi Can POLAT), 2026-10-12 ~23:00, Claude Code terminal: kararlar '1 bırak 2 evet 3 ayrı açılış 4 ayrı açılış 5 evet 6 hayır' + 'teyit biter bitmez aç' önerisine 'bekliyorum' · 20NG boş: birak (137 boş satır, test.parquet text sütunu (manifest normalizasyonu)) · kapısız kabul: evet · aktif veri k = 6 (banking77, clinc150, dbpedia14, emotion, ng20, ttc4900); dışlanan: yok · "anlamlı" = Holm p < 0.05 VE Δ ≥ 0.5 puan.*
+*2026-10-12T23:36:10 · scripts/v2_test_ac.py ac · onay: Kullanıcı (ad gizli), 2026-10-12 ~23:00, Claude Code terminal: kararlar '1 bırak 2 evet 3 ayrı açılış 4 ayrı açılış 5 evet 6 hayır' + 'teyit biter bitmez aç' önerisine 'bekliyorum' · 20NG boş: birak (137 boş satır, test.parquet text sütunu (manifest normalizasyonu)) · kapısız kabul: evet · aktif veri k = 6 (banking77, clinc150, dbpedia14, emotion, ng20, ttc4900); dışlanan: yok · "anlamlı" = Holm p < 0.05 VE Δ ≥ 0.5 puan.*
 
 - Protokol: 20NG/TTC4900: kapısız (i)–(iii) geçti, kullanıcı onayıyla SARI-eşdeğeri.
 

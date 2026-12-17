@@ -1,9 +1,9 @@
 {
   "title": "SetFit k-means example selection: code, pre-registration records and results",
   "upload_type": "software",
-  "description": "Reproduction package for the article \"Text Classification with SetFit and Eight Examples per Class: Are Examples Chosen by Class-Conditional k-Means Better than Random Ones?\". Contains the selection variants (random, class-conditional k-means, TypiClust, k-center and ablations), the SetFit bridge, data-preparation scripts with fixed Hugging Face commits and split indices (no raw text), Kaggle and in-context-learning (vLLM) runners, the pre-registered hypothesis cards and expectation files with a SHA-256/mtime manifest, gate and test-opening scripts, and result summaries.",
+  "description": "Reproduction package for an article under double-blind review. Contains the selection variants (random, class-conditional k-means, TypiClust, k-center and ablations), the SetFit bridge, data-preparation scripts with fixed Hugging Face commits and split indices (no raw text), Kaggle and in-context-learning (vLLM) runners, the pre-registered hypothesis cards and expectation files with a SHA-256/mtime manifest, gate and test-opening scripts, and result summaries.",
   "creators": [
-    {"name": "POLAT, Hilmi Can", "affiliation": "OSTİM Teknik Üniversitesi (Ostim Technical University)"}
+    {"name": "Withheld during double-blind review"}
   ],
   "license": "MIT",
   "keywords": ["few-shot text classification", "SetFit", "training example selection", "class-conditional k-means", "pre-registration", "backbone transfer", "in-context learning"],

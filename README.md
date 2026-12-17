@@ -1,13 +1,11 @@
 # SetFit k-means example selection — reproduction package
 
-Code, pre-registration records and result summaries for the article
-
-> **Text Classification with SetFit and Eight Examples per Class: Are Examples Chosen by Class-Conditional k-Means Better than Random Ones?**
-> Hilmi Can POLAT, Ufuk ASIL — OSTİM Teknik Üniversitesi (Ostim Technical University), Ankara, Türkiye.
+Code, pre-registration records and result summaries for an article under review. The article title and author
+names are withheld during double-blind review and will be added after publication.
 
 DOI: _to be added after the Zenodo release_ (see `CITATION.cff`).
 
-The manuscript is under review; its PDF will be added after publication.
+The manuscript PDF will be added after publication.
 
 ## Summary
 
